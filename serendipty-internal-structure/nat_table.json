@@ -1,0 +1,5178 @@
+{
+ "0x983430": {
+  "name": "PLAY_SOUND_FRONTEND",
+  "conf": "exact",
+  "proto": "void PLAY_SOUND_FRONTEND(int soundId, char* audioName, char* audioRef, BOOL p3)",
+  "hash": "0x67C540AA08E4A6F5",
+  "alt": null
+ },
+ "0x985350": {
+  "name": "SET_AMBIENT_ZONE_LIST_STATE_PERSISTENT__guess",
+  "conf": "interp",
+  "proto": "void SET_AMBIENT_ZONE_LIST_STATE_PERSISTENT(char* ambientZone, BOOL p1, BOOL p2)",
+  "hash": "0xF3638DAE8C4045E1",
+  "alt": [
+   "SET_AMBIENT_ZONE_STATE_PERSISTENT",
+   "OVERRIDE_VEH_HORN"
+  ]
+ },
+ "0x985600": {
+  "name": "SET_AGGRESSIVE_HORNS__guess",
+  "conf": "interp",
+  "proto": "void SET_AGGRESSIVE_HORNS(BOOL toggle)",
+  "hash": "0x395BF71085D1B1D9",
+  "alt": [
+   "_0x02E93C796ABD3A97",
+   "IS_HORN_ACTIVE"
+  ]
+ },
+ "0x987300": {
+  "name": "SET_AUDIO_FLAG__guess",
+  "conf": "interp",
+  "proto": "void SET_AUDIO_FLAG(char* flagName, BOOL toggle)",
+  "hash": "0xB9EFD5C25018725A",
+  "alt": [
+   "PREPARE_SYNCHRONIZED_AUDIO_EVENT",
+   "PREPARE_SYNCHRONIZED_AUDIO_EVENT_FOR_SCENE"
+  ]
+ },
+ "0x987690": {
+  "name": "_0x0150B6FF25A9E2E5__guess",
+  "conf": "interp",
+  "proto": "void _0x0150B6FF25A9E2E5()",
+  "hash": "0x0150B6FF25A9E2E5",
+  "alt": [
+   "_0x3A48AB4445D499BE",
+   "_0xE4E6DD5566D28C82"
+  ]
+ },
+ "0x990e50": {
+  "name": "RENDER_SCRIPT_CAMS",
+  "conf": "exact",
+  "proto": "void RENDER_SCRIPT_CAMS(BOOL render, BOOL ease, int easeTime, BOOL p3, BOOL p4)",
+  "hash": "0x07E5B515DB0636FC",
+  "alt": null
+ },
+ "0x9913c0": {
+  "name": "DESTROY_ALL_CAMS__guess",
+  "conf": "interp",
+  "proto": "void DESTROY_ALL_CAMS(BOOL thisScriptCheck)",
+  "hash": "0x8E5FB15663F79120",
+  "alt": [
+   "DOES_CAM_EXIST",
+   "IS_CAM_ACTIVE"
+  ]
+ },
+ "0x993ff0": {
+  "name": "IS_SCREEN_FADING_IN__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_SCREEN_FADING_IN()",
+  "hash": "0x5C544BC6C57AC575",
+  "alt": [
+   "IS_SCREEN_FADING_OUT",
+   "IS_SCREEN_FADED_IN"
+  ]
+ },
+ "0x994010": {
+  "name": "IS_SCREEN_FADING_IN__guess_2",
+  "conf": "interp",
+  "proto": "BOOL IS_SCREEN_FADING_IN()",
+  "hash": "0x5C544BC6C57AC575",
+  "alt": [
+   "IS_SCREEN_FADING_OUT",
+   "IS_SCREEN_FADED_IN"
+  ]
+ },
+ "0x994030": {
+  "name": "IS_SCREEN_FADING_IN__guess_3",
+  "conf": "interp",
+  "proto": "BOOL IS_SCREEN_FADING_IN()",
+  "hash": "0x5C544BC6C57AC575",
+  "alt": [
+   "IS_SCREEN_FADING_OUT",
+   "IS_SCREEN_FADED_IN"
+  ]
+ },
+ "0x994050": {
+  "name": "IS_SCREEN_FADING_IN__guess_4",
+  "conf": "interp",
+  "proto": "BOOL IS_SCREEN_FADING_IN()",
+  "hash": "0x5C544BC6C57AC575",
+  "alt": [
+   "IS_SCREEN_FADING_OUT",
+   "IS_SCREEN_FADED_IN"
+  ]
+ },
+ "0x994070": {
+  "name": "DO_SCREEN_FADE_OUT__guess",
+  "conf": "interp",
+  "proto": "void DO_SCREEN_FADE_OUT(int duration)",
+  "hash": "0x891B5B39AC6302AF",
+  "alt": [
+   "DO_SCREEN_FADE_IN",
+   "_0x5C48A1D6E3B33179"
+  ]
+ },
+ "0x994080": {
+  "name": "DO_SCREEN_FADE_OUT__guess_2",
+  "conf": "interp",
+  "proto": "void DO_SCREEN_FADE_OUT(int duration)",
+  "hash": "0x891B5B39AC6302AF",
+  "alt": [
+   "DO_SCREEN_FADE_IN",
+   "_0x5C48A1D6E3B33179"
+  ]
+ },
+ "0x994270": {
+  "name": "GET_GAMEPLAY_CAM_RELATIVE_HEADING__guess",
+  "conf": "interp",
+  "proto": "float GET_GAMEPLAY_CAM_RELATIVE_HEADING()",
+  "hash": "0x743607648ADD4587",
+  "alt": [
+   "GET_GAMEPLAY_CAM_FOV"
+  ]
+ },
+ "0x9942b0": {
+  "name": "GET_GAMEPLAY_CAM_RELATIVE_PITCH",
+  "conf": "exact",
+  "proto": "float GET_GAMEPLAY_CAM_RELATIVE_PITCH()",
+  "hash": "0x3A6867B4845BEDA2",
+  "alt": null
+ },
+ "0x9969b0": {
+  "name": "SET_CLOCK_TIME",
+  "conf": "exact",
+  "proto": "void SET_CLOCK_TIME(int hour, int minute, int second)",
+  "hash": "0x47C3B5848C3E45D8",
+  "alt": null
+ },
+ "0x9969e0": {
+  "name": "PAUSE_CLOCK__guess",
+  "conf": "interp",
+  "proto": "void PAUSE_CLOCK(BOOL toggle)",
+  "hash": "0x4055E40BD2DBEC1D",
+  "alt": [
+   "HAS_THIS_CUTSCENE_LOADED",
+   "_0x8D9DF6ECA8768583"
+  ]
+ },
+ "0x996a40": {
+  "name": "GET_CLOCK_HOURS__guess",
+  "conf": "interp",
+  "proto": "int GET_CLOCK_HOURS()",
+  "hash": "0x25223CA6B4D20B7F",
+  "alt": [
+   "GET_CLOCK_MINUTES",
+   "GET_CLOCK_SECONDS"
+  ]
+ },
+ "0x996a50": {
+  "name": "GET_CLOCK_HOURS__guess_2",
+  "conf": "interp",
+  "proto": "int GET_CLOCK_HOURS()",
+  "hash": "0x25223CA6B4D20B7F",
+  "alt": [
+   "GET_CLOCK_MINUTES",
+   "GET_CLOCK_SECONDS"
+  ]
+ },
+ "0x996ae0": {
+  "name": "GET_POSIX_TIME__guess",
+  "conf": "interp",
+  "proto": "void GET_POSIX_TIME(int* year, int* month, int* day, int* hour, int* minute, int* second)",
+  "hash": "0xDA488F299A5B164E",
+  "alt": [
+   "_GET_UTC_TIME",
+   "GET_LOCAL_TIME"
+  ]
+ },
+ "0x9990b0": {
+  "name": "REMOVE_CUTSCENE__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_CUTSCENE()",
+  "hash": "0x440AF51A3462B86F",
+  "alt": [
+   "HAS_CUTSCENE_LOADED",
+   "_0xB56BBBCC2955D9CB"
+  ]
+ },
+ "0x9993f0": {
+  "name": "HAS_THIS_CUTSCENE_LOADED__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_THIS_CUTSCENE_LOADED(char* cutsceneName)",
+  "hash": "0x228D3D94F8A11C3C",
+  "alt": [
+   "_0x8D9DF6ECA8768583",
+   "_0x71B74D2AE19338D0"
+  ]
+ },
+ "0x999430": {
+  "name": "_0xB56BBBCC2955D9CB__guess",
+  "conf": "interp",
+  "proto": "BOOL _0xB56BBBCC2955D9CB()",
+  "hash": "0xB56BBBCC2955D9CB",
+  "alt": [
+   "HAS_CUTSCENE_LOADED",
+   "REMOVE_CUTSCENE"
+  ]
+ },
+ "0x999490": {
+  "name": "_0xB56BBBCC2955D9CB__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _0xB56BBBCC2955D9CB()",
+  "hash": "0xB56BBBCC2955D9CB",
+  "alt": [
+   "HAS_CUTSCENE_LOADED",
+   "REMOVE_CUTSCENE"
+  ]
+ },
+ "0x9994f0": {
+  "name": "_0xB56BBBCC2955D9CB__guess_3",
+  "conf": "interp",
+  "proto": "BOOL _0xB56BBBCC2955D9CB()",
+  "hash": "0xB56BBBCC2955D9CB",
+  "alt": [
+   "HAS_CUTSCENE_LOADED",
+   "REMOVE_CUTSCENE"
+  ]
+ },
+ "0x999600": {
+  "name": "STOP_CUTSCENE_IMMEDIATELY__guess",
+  "conf": "interp",
+  "proto": "void STOP_CUTSCENE_IMMEDIATELY()",
+  "hash": "0xD220BDD222AC4A1E",
+  "alt": [
+   "GET_CUTSCENE_TIME",
+   "_0xB56BBBCC2955D9CB"
+  ]
+ },
+ "0x999630": {
+  "name": "STOP_CUTSCENE_IMMEDIATELY__guess_2",
+  "conf": "interp",
+  "proto": "void STOP_CUTSCENE_IMMEDIATELY()",
+  "hash": "0xD220BDD222AC4A1E",
+  "alt": [
+   "GET_CUTSCENE_TIME",
+   "GET_CUTSCENE_TOTAL_DURATION"
+  ]
+ },
+ "0x9a0220": {
+  "name": "DECOR_SET_INT__guess",
+  "conf": "interp",
+  "proto": "BOOL DECOR_SET_INT(Entity entity, char* propertyName, int value)",
+  "hash": "0x0CE3AA5E1CA19E10",
+  "alt": [
+   "_DECOR_SET_FLOAT",
+   "DECOR_SET_BOOL"
+  ]
+ },
+ "0x9a0480": {
+  "name": "DECOR_GET_INT__guess",
+  "conf": "interp",
+  "proto": "int DECOR_GET_INT(Entity entity, char* propertyName)",
+  "hash": "0xA06C969B02A97298",
+  "alt": [
+   "_DECOR_GET_FLOAT",
+   "DECOR_EXIST_ON"
+  ]
+ },
+ "0x9a0540": {
+  "name": "DECOR_EXIST_ON__guess",
+  "conf": "interp",
+  "proto": "BOOL DECOR_EXIST_ON(Entity entity, char* propertyName)",
+  "hash": "0x05661B80A8C9165F",
+  "alt": [
+   "DECOR_GET_INT",
+   "DECOR_REMOVE"
+  ]
+ },
+ "0x9a23b0": {
+  "name": "_0xC17AD0E5752BECDA__guess",
+  "conf": "interp",
+  "proto": "int _0xC17AD0E5752BECDA(Hash componentHash)",
+  "hash": "0xC17AD0E5752BECDA",
+  "alt": [
+   "_GET_NUM_FORCED_COMPONENTS",
+   "_0x017568A8182D98A6"
+  ]
+ },
+ "0x9a23e0": {
+  "name": "_0x341DE7ED1D2A1BFD__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x341DE7ED1D2A1BFD(Hash componentHash, Hash drawableSlotHash, int componentId)",
+  "hash": "0x341DE7ED1D2A1BFD",
+  "alt": [
+   "_0xA9F9C2E0FDE11CBB",
+   "_GET_PROP_FROM_OUTFIT"
+  ]
+ },
+ "0x9a2cf0": {
+  "name": "GET_NUM_DLC_WEAPONS__guess",
+  "conf": "interp",
+  "proto": "int GET_NUM_DLC_WEAPONS()",
+  "hash": "0xEE47635F352DA367",
+  "alt": [
+   "GET_NUM_DLC_VEHICLES",
+   "DECOR_REGISTER_LOCK"
+  ]
+ },
+ "0x9a2d40": {
+  "name": "GET_DLC_WEAPON_DATA__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_DLC_WEAPON_DATA(int dlcWeaponIndex, int* outData)",
+  "hash": "0x79923CD21BECE14E",
+  "alt": [
+   "GET_DLC_VEHICLE_DATA",
+   "GET_SHOP_PED_OUTFIT"
+  ]
+ },
+ "0x9a2dc0": {
+  "name": "_0xC098810437312FFF__guess",
+  "conf": "interp",
+  "proto": "int _0xC098810437312FFF(int modData)",
+  "hash": "0xC098810437312FFF",
+  "alt": [
+   "IS_DLC_VEHICLE_MOD",
+   "_IS_DLC_DATA_EMPTY"
+  ]
+ },
+ "0x9a2e20": {
+  "name": "GET_DLC_WEAPON_COMPONENT_DATA__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_DLC_WEAPON_COMPONENT_DATA(int dlcWeaponIndex, int dlcWeapCompIndex, Any* ComponentDataPtr)",
+  "hash": "0x6CF598A2957C2BF8",
+  "alt": [
+   "_GET_PROP_FROM_OUTFIT",
+   "_0xA9F9C2E0FDE11CBB"
+  ]
+ },
+ "0x9b2290": {
+  "name": "DOES_ENTITY_EXIST",
+  "conf": "exact",
+  "proto": "BOOL DOES_ENTITY_EXIST(Object entity)",
+  "hash": "0x7239B21A38F536BA",
+  "alt": null
+ },
+ "0x9b25b0": {
+  "name": "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_PED__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_ENTITY_BEEN_DAMAGED_BY_ANY_PED(Entity entity)",
+  "hash": "0x605F5A140F202491",
+  "alt": [
+   "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_VEHICLE",
+   "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_OBJECT"
+  ]
+ },
+ "0x9b2610": {
+  "name": "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_ENTITY_BEEN_DAMAGED_BY_ANY_VEHICLE(Entity entity)",
+  "hash": "0xDFD5033FDBA0A9C8",
+  "alt": [
+   "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_PED",
+   "HAS_ENTITY_BEEN_DAMAGED_BY_ANY_OBJECT"
+  ]
+ },
+ "0x9b26a0": {
+  "name": "HAS_ENTITY_CLEAR_LOS_TO_ENTITY__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_ENTITY_CLEAR_LOS_TO_ENTITY(Entity entity1, Entity entity2, int traceType)",
+  "hash": "0xFCDFF7B72D23A1AC",
+  "alt": [
+   "HAS_ENTITY_BEEN_DAMAGED_BY_ENTITY"
+  ]
+ },
+ "0x9b2b30": {
+  "name": "GET_ENTITY_ATTACHED_TO__guess",
+  "conf": "interp",
+  "proto": "Entity GET_ENTITY_ATTACHED_TO(Entity entity)",
+  "hash": "0x48C2BED9180FE123",
+  "alt": [
+   "FORCE_ENTITY_AI_AND_ANIMATION_UPDATE",
+   "GET_COLLISION_NORMAL_OF_LAST_HIT_FOR_ENTITY"
+  ]
+ },
+ "0x9b2df0": {
+  "name": "GET_ENTITY_HEADING",
+  "conf": "exact",
+  "proto": "float GET_ENTITY_HEADING(Entity entity)",
+  "hash": "0xE83D4F9BA2A38914",
+  "alt": null
+ },
+ "0x9b3010": {
+  "name": "GET_ENTITY_HEALTH",
+  "conf": "exact",
+  "proto": "int GET_ENTITY_HEALTH(Entity entity)",
+  "hash": "0xEEF059FAD016D209",
+  "alt": null
+ },
+ "0x9b3060": {
+  "name": "GET_ENTITY_MAX_HEALTH",
+  "conf": "exact",
+  "proto": "int GET_ENTITY_MAX_HEALTH(Entity entity)",
+  "hash": "0x15D757606D170C3C",
+  "alt": null
+ },
+ "0x9b3160": {
+  "name": "GET_ENTITY_HEIGHT_ABOVE_GROUND",
+  "conf": "exact",
+  "proto": "float GET_ENTITY_HEIGHT_ABOVE_GROUND(Entity entity)",
+  "hash": "0x1DD55701034110E5",
+  "alt": null
+ },
+ "0x9b3330": {
+  "name": "GET_ENTITY_MODEL",
+  "conf": "exact",
+  "proto": "Hash GET_ENTITY_MODEL(Entity entity)",
+  "hash": "0x9F47B058362C84B5",
+  "alt": null
+ },
+ "0x9b3980": {
+  "name": "GET_ENTITY_SPEED",
+  "conf": "exact",
+  "proto": "float GET_ENTITY_SPEED(Entity entity)",
+  "hash": "0xD5037BA82E12416F",
+  "alt": null
+ },
+ "0x9b3d30": {
+  "name": "GET_NEAREST_PLAYER_TO_ENTITY__guess",
+  "conf": "interp",
+  "proto": "Player GET_NEAREST_PLAYER_TO_ENTITY(Entity entity)",
+  "hash": "0x7196842CB375CDB3",
+  "alt": [
+   "GET_VEHICLE_INDEX_FROM_ENTITY_INDEX",
+   "GET_PED_INDEX_FROM_ENTITY_INDEX"
+  ]
+ },
+ "0x9b3dd0": {
+  "name": "GET_ENTITY_TYPE__guess",
+  "conf": "interp",
+  "proto": "int GET_ENTITY_TYPE(Entity entity)",
+  "hash": "0x8ACD366038D14505",
+  "alt": [
+   "_GET_ENTITY_POPULATION_TYPE",
+   "GET_NEAREST_PLAYER_TO_ENTITY"
+  ]
+ },
+ "0x9b3ef0": {
+  "name": "IS_ENTITY_A_PED__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_A_PED(Entity entity)",
+  "hash": "0x524AC5ECEA15343E",
+  "alt": [
+   "IS_AN_ENTITY",
+   "IS_ENTITY_A_MISSION_ENTITY"
+  ]
+ },
+ "0x9b3f50": {
+  "name": "IS_ENTITY_A_MISSION_ENTITY__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_A_MISSION_ENTITY(Entity entity)",
+  "hash": "0x0A7B270912999B3C",
+  "alt": [
+   "IS_ENTITY_A_PED",
+   "IS_AN_ENTITY"
+  ]
+ },
+ "0x9b3fb0": {
+  "name": "IS_ENTITY_A_VEHICLE",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_A_VEHICLE(Entity entity)",
+  "hash": "0x6AC7003FA6E5575E",
+  "alt": null
+ },
+ "0x9b4010": {
+  "name": "IS_ENTITY_AN_OBJECT",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_AN_OBJECT(Entity entity)",
+  "hash": "0x8D68C8FD0FACA94E",
+  "alt": null
+ },
+ "0x9b4110": {
+  "name": "IS_ENTITY_ATTACHED",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_ATTACHED(Entity entity)",
+  "hash": "0xB346476EF1A64897",
+  "alt": null
+ },
+ "0x9b41a0": {
+  "name": "IS_ENTITY_ATTACHED_TO_ANY_OBJECT__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_ATTACHED_TO_ANY_OBJECT(Entity entity)",
+  "hash": "0xCF511840CEEDE0CC",
+  "alt": [
+   "IS_ENTITY_ATTACHED_TO_ANY_PED",
+   "IS_ENTITY_ATTACHED_TO_ANY_VEHICLE"
+  ]
+ },
+ "0x9b4230": {
+  "name": "IS_ENTITY_ATTACHED_TO_ANY_PED__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_ATTACHED_TO_ANY_PED(Entity entity)",
+  "hash": "0xB1632E9A5F988D11",
+  "alt": [
+   "IS_ENTITY_ATTACHED_TO_ANY_OBJECT",
+   "IS_ENTITY_ATTACHED_TO_ANY_VEHICLE"
+  ]
+ },
+ "0x9b4350": {
+  "name": "IS_ENTITY_ATTACHED_TO_ENTITY",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_ATTACHED_TO_ENTITY(Entity from, Entity to)",
+  "hash": "0xEFBE71898A993728",
+  "alt": null
+ },
+ "0x9b4380": {
+  "name": "IS_ENTITY_DEAD",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_DEAD(Entity entity)",
+  "hash": "0x5F9532F3B5CC2551",
+  "alt": null
+ },
+ "0x9b4440": {
+  "name": "IS_ENTITY_IN_AIR",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_IN_AIR(Entity entity)",
+  "hash": "0x886E37EC497200B6",
+  "alt": null
+ },
+ "0x9b4830": {
+  "name": "IS_ENTITY_TOUCHING_ENTITY__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_TOUCHING_ENTITY(Entity entity, Entity targetEntity)",
+  "hash": "0x17FFC1B2BA35A494",
+  "alt": [
+   "IS_ENTITY_TOUCHING_MODEL",
+   "IS_ENTITY_UPRIGHT"
+  ]
+ },
+ "0x9b4860": {
+  "name": "IS_ENTITY_TOUCHING_MODEL__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_ENTITY_TOUCHING_MODEL(Entity entity, Hash modelHash)",
+  "hash": "0x0F42323798A58C8C",
+  "alt": [
+   "IS_ENTITY_UPRIGHT",
+   "IS_ENTITY_TOUCHING_ENTITY"
+  ]
+ },
+ "0x9b4980": {
+  "name": "IS_ENTITY_VISIBLE",
+  "conf": "exact",
+  "proto": "BOOL IS_ENTITY_VISIBLE(Entity entity)",
+  "hash": "0x47D6F43D77935C75",
+  "alt": null
+ },
+ "0x9b5100": {
+  "name": "CLEAR_ENTITY_LAST_DAMAGE_ENTITY__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_ENTITY_LAST_DAMAGE_ENTITY(Entity entity)",
+  "hash": "0xA72CD9CA74A5ECBA",
+  "alt": [
+   "PROCESS_ENTITY_ATTACHMENTS"
+  ]
+ },
+ "0x9b5160": {
+  "name": "DELETE_ENTITY",
+  "conf": "exact",
+  "proto": "void DELETE_ENTITY(Entity* entity)",
+  "hash": "0xAE3CBE5BF394C9C9",
+  "alt": null
+ },
+ "0x9b5170": {
+  "name": "DETACH_ENTITY",
+  "conf": "exact",
+  "proto": "void DETACH_ENTITY(Entity entity, BOOL p1, BOOL collision)",
+  "hash": "0x961AC54BF0613F5D",
+  "alt": null
+ },
+ "0x9b5190": {
+  "name": "FREEZE_ENTITY_POSITION",
+  "conf": "exact",
+  "proto": "void FREEZE_ENTITY_POSITION(Entity entity, BOOL toggle)",
+  "hash": "0x428CA6DBD1094446",
+  "alt": null
+ },
+ "0x9b51b0": {
+  "name": "_SET_ENTITY_SOMETHING__guess",
+  "conf": "interp",
+  "proto": "void _SET_ENTITY_SOMETHING(Entity entity, BOOL toggle)",
+  "hash": "0x3910051CCECDB00C",
+  "alt": [
+   "HAS_ANIM_EVENT_FIRED"
+  ]
+ },
+ "0x9b5600": {
+  "name": "SET_ENTITY_AS_MISSION_ENTITY",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_AS_MISSION_ENTITY(Entity entity, BOOL p1, BOOL p2)",
+  "hash": "0xAD738C3085FE7E11",
+  "alt": null
+ },
+ "0x9b56e0": {
+  "name": "SET_OBJECT_AS_NO_LONGER_NEEDED__guess",
+  "conf": "interp",
+  "proto": "void SET_OBJECT_AS_NO_LONGER_NEEDED(Object* object)",
+  "hash": "0x3AE22DEB5BA5A3E6",
+  "alt": [
+   "SET_VEHICLE_AS_NO_LONGER_NEEDED",
+   "SET_PED_AS_NO_LONGER_NEEDED"
+  ]
+ },
+ "0x9b57a0": {
+  "name": "SET_ENTITY_CAN_BE_DAMAGED__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_CAN_BE_DAMAGED(Entity entity, BOOL toggle)",
+  "hash": "0x1760FFA8AB074D66",
+  "alt": [
+   "SET_ENTITY_CAN_BE_TARGETED_WITHOUT_LOS"
+  ]
+ },
+ "0x9b5830": {
+  "name": "SET_OBJECT_AS_NO_LONGER_NEEDED__guess_2",
+  "conf": "interp",
+  "proto": "void SET_OBJECT_AS_NO_LONGER_NEEDED(Object* object)",
+  "hash": "0x3AE22DEB5BA5A3E6",
+  "alt": [
+   "SET_VEHICLE_AS_NO_LONGER_NEEDED",
+   "SET_PED_AS_NO_LONGER_NEEDED"
+  ]
+ },
+ "0x9b5ae0": {
+  "name": "SET_ENTITY_COLLISION",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_COLLISION(Entity entity, BOOL toggle, BOOL keepPhysics)",
+  "hash": "0x1A9205C1B9EE827F",
+  "alt": null
+ },
+ "0x9b5b70": {
+  "name": "_SET_ENTITY_COLLISION_2__guess",
+  "conf": "interp",
+  "proto": "void _SET_ENTITY_COLLISION_2(Entity entity, BOOL p1, BOOL p2)",
+  "hash": "0x9EBC85ED0FFFE51C",
+  "alt": []
+ },
+ "0x9b5c70": {
+  "name": "SET_ENTITY_DYNAMIC__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_DYNAMIC(Entity entity, BOOL toggle)",
+  "hash": "0x1718DE8E3F2823CA",
+  "alt": []
+ },
+ "0x9b5d00": {
+  "name": "SET_ENTITY_HEALTH",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_HEALTH(Entity entity, int health)",
+  "hash": "0x6B76DC1F3AE6E6A3",
+  "alt": null
+ },
+ "0x9b5d20": {
+  "name": "SET_ENTITY_INVINCIBLE",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_INVINCIBLE(Entity entity, BOOL toggle)",
+  "hash": "0x3882114BDE571AD4",
+  "alt": null
+ },
+ "0x9b5f90": {
+  "name": "SET_ENTITY_IS_TARGET_PRIORITY__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_IS_TARGET_PRIORITY(Entity entity, BOOL p1, float p2)",
+  "hash": "0xEA02E132F5C68722",
+  "alt": [
+   "SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP"
+  ]
+ },
+ "0x9b6210": {
+  "name": "SET_ENTITY_PROOFS",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_PROOFS(Entity entity, BOOL bulletProof, BOOL fireProof, BOOL explosionProof, BOOL collisionProof, BOOL meleeProof, BOOL p6, BOOL p7, BOOL drownProof)",
+  "hash": "0xFAEE099C6F890BB8",
+  "alt": null
+ },
+ "0x9b6350": {
+  "name": "SET_ENTITY_QUATERNION__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_QUATERNION(Entity entity, float x, float y, float z, float w)",
+  "hash": "0x77B21BE7AC540F07",
+  "alt": [
+   "SET_ENTITY_RECORDS_COLLISIONS"
+  ]
+ },
+ "0x9b66c0": {
+  "name": "SET_ENTITY_VISIBLE",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_VISIBLE(Entity entity, BOOL toggle, BOOL unk)",
+  "hash": "0xEA1C610A04DB6BBB",
+  "alt": null
+ },
+ "0x9b68e0": {
+  "name": "SET_ENTITY_HAS_GRAVITY__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_HAS_GRAVITY(Entity entity, BOOL toggle)",
+  "hash": "0x4A4722448F18EEF5",
+  "alt": []
+ },
+ "0x9b6a00": {
+  "name": "SET_ENTITY_LOD_DIST",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_LOD_DIST(Entity entity, int value)",
+  "hash": "0x5927F96A78577363",
+  "alt": null
+ },
+ "0x9b6ab0": {
+  "name": "SET_ENTITY_ALPHA",
+  "conf": "exact",
+  "proto": "void SET_ENTITY_ALPHA(Entity entity, int alphaLevel, int skin)",
+  "hash": "0x44A0870B7E92D7C0",
+  "alt": null
+ },
+ "0x9b6b10": {
+  "name": "GET_ENTITY_ALPHA",
+  "conf": "exact",
+  "proto": "int GET_ENTITY_ALPHA(Entity entity)",
+  "hash": "0x5A47B3B5E63E94C6",
+  "alt": null
+ },
+ "0x9b6b70": {
+  "name": "RESET_ENTITY_ALPHA__guess",
+  "conf": "interp",
+  "proto": "void RESET_ENTITY_ALPHA(Entity entity)",
+  "hash": "0x9B1E824FFBB7027A",
+  "alt": []
+ },
+ "0x9bb0c0": {
+  "name": "REMOVE_SCRIPT_FIRE__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_SCRIPT_FIRE(int fireHandle)",
+  "hash": "0x7FF548385680673F",
+  "alt": [
+   "START_ENTITY_FIRE",
+   "SUPPRESS_SHOCKING_EVENT_TYPE_NEXT_FRAME"
+  ]
+ },
+ "0x9cc930": {
+  "name": "_0x22A249A53034450A__guess",
+  "conf": "interp",
+  "proto": "void _0x22A249A53034450A(BOOL p0)",
+  "hash": "0x22A249A53034450A",
+  "alt": [
+   "_0xDC459CFA0CCE245B",
+   "DELETE_CHECKPOINT"
+  ]
+ },
+ "0x9ce250": {
+  "name": "_0x302C91AB2D477F7E__guess",
+  "conf": "interp",
+  "proto": "void _0x302C91AB2D477F7E()",
+  "hash": "0x302C91AB2D477F7E",
+  "alt": [
+   "_0x03FC694AE06C5A20",
+   "_0x27CB772218215325"
+  ]
+ },
+ "0x9cfb80": {
+  "name": "USE_PARTICLE_FX_ASSET",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0x9cfe80": {
+  "name": "REMOVE_DECALS_FROM_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_DECALS_FROM_VEHICLE(Vehicle vehicle)",
+  "hash": "0xE91F1B65F2B48D57",
+  "alt": [
+   "_0x99AC7F0D8B9C893D",
+   "REMOVE_DECALS_FROM_OBJECT"
+  ]
+ },
+ "0x9d06b0": {
+  "name": "_SET_FORCE_PED_FOOTSTEPS_TRACKS__guess",
+  "conf": "interp",
+  "proto": "void _SET_FORCE_PED_FOOTSTEPS_TRACKS(BOOL toggle)",
+  "hash": "0xAEEDAD1420C65CC0",
+  "alt": [
+   "_SET_FORCE_VEHICLE_TRAILS",
+   "_0x03300B57FCAC6DDB"
+  ]
+ },
+ "0x9d06f0": {
+  "name": "_SET_FORCE_VEHICLE_TRAILS__guess",
+  "conf": "interp",
+  "proto": "void _SET_FORCE_VEHICLE_TRAILS(BOOL toggle)",
+  "hash": "0x4CC7F0FEA5283FE0",
+  "alt": [
+   "_0xD7021272EB0A451E",
+   "_SET_FORCE_PED_FOOTSTEPS_TRACKS"
+  ]
+ },
+ "0x9d2c00": {
+  "name": "_STOP_ALL_SCREEN_EFFECTS__guess",
+  "conf": "interp",
+  "proto": "void _STOP_ALL_SCREEN_EFFECTS()",
+  "hash": "0xB4EDDC19532BFB85",
+  "alt": [
+   "_0x7A42B2E236E71415",
+   "_0xD3A10FC7FD8D98CD"
+  ]
+ },
+ "0x9d2c20": {
+  "name": "_STOP_ALL_SCREEN_EFFECTS__guess_2",
+  "conf": "interp",
+  "proto": "void _STOP_ALL_SCREEN_EFFECTS()",
+  "hash": "0xB4EDDC19532BFB85",
+  "alt": [
+   "_0x7A42B2E236E71415",
+   "_0xD3A10FC7FD8D98CD"
+  ]
+ },
+ "0x9dfd30": {
+  "name": "_0xFDD85225B2DEA55E__guess",
+  "conf": "interp",
+  "proto": "void _0xFDD85225B2DEA55E()",
+  "hash": "0xFDD85225B2DEA55E",
+  "alt": [
+   "_0xFDEC055AB549E328",
+   "_0x80FE4F3AB4E1B62A"
+  ]
+ },
+ "0x9e0630": {
+  "name": "BEGIN_TEXT_COMMAND_PRINT",
+  "conf": "exact",
+  "proto": "void BEGIN_TEXT_COMMAND_PRINT(char* GxtEntry)",
+  "hash": "0xB87A37EEB7FAA67D",
+  "alt": null
+ },
+ "0x9e0640": {
+  "name": "END_TEXT_COMMAND_PRINT",
+  "conf": "exact",
+  "proto": "void END_TEXT_COMMAND_PRINT(int duration, BOOL drawImmediately)",
+  "hash": "0x9D77056A530643F6",
+  "alt": null
+ },
+ "0x9e0690": {
+  "name": "BEGIN_TEXT_COMMAND_DISPLAY_TEXT",
+  "conf": "exact",
+  "proto": "void BEGIN_TEXT_COMMAND_DISPLAY_TEXT(char* text)",
+  "hash": "0x25FBB336DF1804CB",
+  "alt": null
+ },
+ "0x9e0790": {
+  "name": "BEGIN_TEXT_COMMAND_DISPLAY_HELP",
+  "conf": "exact",
+  "proto": "void BEGIN_TEXT_COMMAND_DISPLAY_HELP(char* inputType)",
+  "hash": "0x8509B634FBE7DA11",
+  "alt": null
+ },
+ "0x9e07a0": {
+  "name": "END_TEXT_COMMAND_DISPLAY_HELP",
+  "conf": "exact",
+  "proto": "void END_TEXT_COMMAND_DISPLAY_HELP(Any p0, BOOL loop, BOOL beep, int shape)",
+  "hash": "0x238FFE5C7B0498A6",
+  "alt": null
+ },
+ "0x9e0810": {
+  "name": "BEGIN_TEXT_COMMAND_SET_BLIP_NAME",
+  "conf": "exact",
+  "proto": "void BEGIN_TEXT_COMMAND_SET_BLIP_NAME(char* gxtentry)",
+  "hash": "0xF9113A30DE5C6670",
+  "alt": null
+ },
+ "0x9e0820": {
+  "name": "END_TEXT_COMMAND_SET_BLIP_NAME",
+  "conf": "exact",
+  "proto": "void END_TEXT_COMMAND_SET_BLIP_NAME(Blip blip)",
+  "hash": "0xBC38B49BCB83BC9B",
+  "alt": null
+ },
+ "0x9e08f0": {
+  "name": "ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME",
+  "conf": "exact",
+  "proto": "void ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(char* text)",
+  "hash": "0x6C188BE134E074AA",
+  "alt": null
+ },
+ "0x9e0a80": {
+  "name": "_GET_LABEL_TEXT__guess",
+  "conf": "interp",
+  "proto": "char* _GET_LABEL_TEXT(char* labelName)",
+  "hash": "0x7B5280EBA9840C72",
+  "alt": [
+   "_SET_NOTIFICATION_COLOR_NEXT",
+   "_ADD_TEXT_COMPONENT_SCALEFORM"
+  ]
+ },
+ "0x9e0b40": {
+  "name": "CLEAR_ALL_HELP_MESSAGES__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_ALL_HELP_MESSAGES()",
+  "hash": "0x6178F68A87A4D3A0",
+  "alt": [
+   "CLEAR_SMALL_PRINTS",
+   "IS_MESSAGE_BEING_DISPLAYED"
+  ]
+ },
+ "0x9e0e30": {
+  "name": "DOES_TEXT_LABEL_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL DOES_TEXT_LABEL_EXIST(char* gxt)",
+  "hash": "0xAC09CA973C564252",
+  "alt": [
+   "IS_STREAMING_ADDITIONAL_TEXT",
+   "GET_LENGTH_OF_STRING_WITH_THIS_TEXT_LABEL"
+  ]
+ },
+ "0x9e0f80": {
+  "name": "GET_STREET_NAME_FROM_HASH_KEY__guess",
+  "conf": "interp",
+  "proto": "char* GET_STREET_NAME_FROM_HASH_KEY(Hash hash)",
+  "hash": "0xD0EF8A959B8A4CB9",
+  "alt": [
+   "_GET_LENGTH_OF_STRING",
+   "GET_LENGTH_OF_LITERAL_STRING"
+  ]
+ },
+ "0x9e10a0": {
+  "name": "DISPLAY_HUD__guess",
+  "conf": "interp",
+  "proto": "void DISPLAY_HUD(BOOL toggle)",
+  "hash": "0xA6294919E56FF02A",
+  "alt": [
+   "DISPLAY_RADAR",
+   "GET_STREET_NAME_FROM_HASH_KEY"
+  ]
+ },
+ "0x9e1110": {
+  "name": "DISPLAY_RADAR__guess",
+  "conf": "interp",
+  "proto": "void DISPLAY_RADAR(BOOL Toggle)",
+  "hash": "0xA0EBB943C300E693",
+  "alt": [
+   "DISPLAY_HUD",
+   "GET_STREET_NAME_FROM_HASH_KEY"
+  ]
+ },
+ "0x9e15f0": {
+  "name": "GET_HUD_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void GET_HUD_COLOUR(int hudColorIndex, int* r, int* g, int* b, int* a)",
+  "hash": "0x7C9C91AB74A0360F",
+  "alt": [
+   "_SET_HUD_COLOUR"
+  ]
+ },
+ "0x9e16d0": {
+  "name": "_SET_HUD_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void _SET_HUD_COLOUR(int hudColorIndex, int r, int g, int b, int a)",
+  "hash": "0xF314CF4F0211894E",
+  "alt": [
+   "GET_HUD_COLOUR"
+  ]
+ },
+ "0x9e18f0": {
+  "name": "SET_TEXT_COLOUR",
+  "conf": "exact",
+  "proto": "void SET_TEXT_COLOUR(int red, int green, int blue, int alpha)",
+  "hash": "0xBE6B23FFA53FB442",
+  "alt": null
+ },
+ "0x9e1930": {
+  "name": "SET_TEXT_CENTRE",
+  "conf": "exact",
+  "proto": "void SET_TEXT_CENTRE(BOOL align)",
+  "hash": "0xC02F4DBFB51D988B",
+  "alt": null
+ },
+ "0x9e1950": {
+  "name": "SET_TEXT_RIGHT_JUSTIFY",
+  "conf": "exact",
+  "proto": "void SET_TEXT_RIGHT_JUSTIFY(BOOL toggle)",
+  "hash": "0x6B3C4650BC8BEE47",
+  "alt": null
+ },
+ "0x9e19f0": {
+  "name": "SET_TEXT_FONT",
+  "conf": "exact",
+  "proto": "void SET_TEXT_FONT(int fontType)",
+  "hash": "0x66E0276CC5F6B9DA",
+  "alt": null
+ },
+ "0x9e1a20": {
+  "name": "SET_TEXT_DROPSHADOW",
+  "conf": "exact",
+  "proto": "void SET_TEXT_DROPSHADOW(int distance, int r, int g, int b, int a)",
+  "hash": "0x465C84BC39F1C351",
+  "alt": null
+ },
+ "0x9e1a40": {
+  "name": "SET_TEXT_OUTLINE",
+  "conf": "exact",
+  "proto": "void SET_TEXT_OUTLINE()",
+  "hash": "0x2513DFB0FB8400FE",
+  "alt": null
+ },
+ "0x9e1dd0": {
+  "name": "CLEAR_HELP__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_HELP(BOOL toggle)",
+  "hash": "0x8DFCED7A656F8802",
+  "alt": [
+   "IS_NAMED_RENDERTARGET_LINKED",
+   "GET_NAMED_RENDERTARGET_RENDER_ID"
+  ]
+ },
+ "0x9e1ee0": {
+  "name": "_GET_BLIP_INFO_ID_ITERATOR__guess",
+  "conf": "interp",
+  "proto": "int _GET_BLIP_INFO_ID_ITERATOR()",
+  "hash": "0x186E5D252FA50E7D",
+  "alt": [
+   "_0x4A9923385BDB9DAD",
+   "GET_NUMBER_OF_ACTIVE_BLIPS"
+  ]
+ },
+ "0x9e1f60": {
+  "name": "GET_NEXT_BLIP_INFO_ID__guess",
+  "conf": "interp",
+  "proto": "Blip GET_NEXT_BLIP_INFO_ID(int blipSprite)",
+  "hash": "0x14F96AA50D6FBEA7",
+  "alt": [
+   "CLEAR_HELP",
+   "IS_NAMED_RENDERTARGET_LINKED"
+  ]
+ },
+ "0x9e1f80": {
+  "name": "GET_FIRST_BLIP_INFO_ID",
+  "conf": "exact",
+  "proto": "Blip GET_FIRST_BLIP_INFO_ID(int blipSprite)",
+  "hash": "0x1BEDE233E6CD2A1F",
+  "alt": null
+ },
+ "0x9e2080": {
+  "name": "GET_BLIP_INFO_ID_DISPLAY__guess",
+  "conf": "interp",
+  "proto": "int GET_BLIP_INFO_ID_DISPLAY(Blip blip)",
+  "hash": "0x1E314167F701DC3B",
+  "alt": [
+   "GET_BLIP_INFO_ID_TYPE",
+   "GET_BLIP_INFO_ID_ENTITY_INDEX"
+  ]
+ },
+ "0x9e20c0": {
+  "name": "GET_BLIP_INFO_ID_TYPE__guess",
+  "conf": "interp",
+  "proto": "int GET_BLIP_INFO_ID_TYPE(Blip blip)",
+  "hash": "0xBE9B0959FFD0779B",
+  "alt": [
+   "GET_BLIP_INFO_ID_DISPLAY",
+   "GET_BLIP_INFO_ID_ENTITY_INDEX"
+  ]
+ },
+ "0x9e2560": {
+  "name": "SET_BLIP_SPRITE",
+  "conf": "exact",
+  "proto": "void SET_BLIP_SPRITE(Blip blip, int spriteId)",
+  "hash": "0xDF735600A4696DAF",
+  "alt": null
+ },
+ "0x9e2820": {
+  "name": "SET_BLIP_COLOUR",
+  "conf": "exact",
+  "proto": "void SET_BLIP_COLOUR(Blip blip, int color)",
+  "hash": "0x03D7FB09E75D6B7E",
+  "alt": null
+ },
+ "0x9e28c0": {
+  "name": "GET_BLIP_COLOUR__guess",
+  "conf": "interp",
+  "proto": "int GET_BLIP_COLOUR(Blip blip)",
+  "hash": "0xDF729E8D20CF7327",
+  "alt": [
+   "GET_BLIP_HUD_COLOUR",
+   "IS_BLIP_SHORT_RANGE"
+  ]
+ },
+ "0x9e29e0": {
+  "name": "IS_BLIP_SHORT_RANGE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_BLIP_SHORT_RANGE(Blip blip)",
+  "hash": "0xDA5F8727EB75B926",
+  "alt": [
+   "IS_BLIP_ON_MINIMAP",
+   "_0xDD2238F57B977751"
+  ]
+ },
+ "0x9e2d40": {
+  "name": "SET_BLIP_AS_SHORT_RANGE__guess",
+  "conf": "interp",
+  "proto": "void SET_BLIP_AS_SHORT_RANGE(Blip blip, BOOL toggle)",
+  "hash": "0xBE8BE4FE60E27B72",
+  "alt": [
+   "SET_BLIP_FLASHES_ALTERNATE",
+   "SET_BLIP_SCALE"
+  ]
+ },
+ "0x9e2df0": {
+  "name": "SET_BLIP_CATEGORY__guess",
+  "conf": "interp",
+  "proto": "void SET_BLIP_CATEGORY(Blip blip, int index)",
+  "hash": "0x234CDD44D996FD9A",
+  "alt": [
+   "SET_BLIP_DISPLAY",
+   "SET_BLIP_PRIORITY"
+  ]
+ },
+ "0x9e2e10": {
+  "name": "SET_BLIP_CATEGORY__guess_2",
+  "conf": "interp",
+  "proto": "void SET_BLIP_CATEGORY(Blip blip, int index)",
+  "hash": "0x234CDD44D996FD9A",
+  "alt": [
+   "SET_BLIP_DISPLAY",
+   "SET_BLIP_PRIORITY"
+  ]
+ },
+ "0x9e2e50": {
+  "name": "REMOVE_BLIP__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_BLIP(Blip* blip)",
+  "hash": "0x86A652570E5F25DD",
+  "alt": [
+   "PULSE_BLIP",
+   "HIDE_NUMBER_ON_BLIP"
+  ]
+ },
+ "0x9e30f0": {
+  "name": "DOES_BLIP_EXIST",
+  "conf": "exact",
+  "proto": "BOOL DOES_BLIP_EXIST(Blip blip)",
+  "hash": "0xA6DB27D19ECBB7DA",
+  "alt": null
+ },
+ "0x9e3160": {
+  "name": "IS_WAYPOINT_ACTIVE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_WAYPOINT_ACTIVE()",
+  "hash": "0x1DD1F58F493F1DA5",
+  "alt": [
+   "REFRESH_WAYPOINT",
+   "_0xD8E694757BCEA8E9"
+  ]
+ },
+ "0x9e35c0": {
+  "name": "SET_WIDESCREEN_FORMAT__guess",
+  "conf": "interp",
+  "proto": "void SET_WIDESCREEN_FORMAT(Any p0)",
+  "hash": "0xC3B07BA00A83B0F1",
+  "alt": [
+   "DISPLAY_AREA_NAME",
+   "DISPLAY_CASH"
+  ]
+ },
+ "0x9e3890": {
+  "name": "_0xA48931185F0536FE__guess",
+  "conf": "interp",
+  "proto": "Hash _0xA48931185F0536FE()",
+  "hash": "0xA48931185F0536FE",
+  "alt": [
+   "_BLOCK_WEAPON_WHEEL_THIS_FRAME",
+   "HIDE_HELP_TEXT_THIS_FRAME"
+  ]
+ },
+ "0x9e3900": {
+  "name": "_0xA13E93403F26C812__guess",
+  "conf": "interp",
+  "proto": "Any _0xA13E93403F26C812(Any p0)",
+  "hash": "0xA13E93403F26C812",
+  "alt": [
+   "_0x72C1056D678BB7D8",
+   "_0x14C9FDCC41F81F63"
+  ]
+ },
+ "0x9e3d70": {
+  "name": "_SET_NORTH_YANKTON_MAP__guess",
+  "conf": "interp",
+  "proto": "void _SET_NORTH_YANKTON_MAP(BOOL toggle)",
+  "hash": "0x9133955F1A2DA957",
+  "alt": [
+   "SET_MINIMAP_BLOCK_WAYPOINT",
+   "_SET_MINIMAP_REVEALED"
+  ]
+ },
+ "0x9e3da0": {
+  "name": "_SET_MINIMAP_REVEALED__guess",
+  "conf": "interp",
+  "proto": "void _SET_MINIMAP_REVEALED(BOOL toggle)",
+  "hash": "0xF8DEE0A5600CBB93",
+  "alt": [
+   "_SET_NORTH_YANKTON_MAP",
+   "SET_MINIMAP_BLOCK_WAYPOINT"
+  ]
+ },
+ "0x9e3fe0": {
+  "name": "_0x06A320535F5F0248__guess",
+  "conf": "interp",
+  "proto": "void _0x06A320535F5F0248(Any p0)",
+  "hash": "0x06A320535F5F0248",
+  "alt": [
+   "_0x975D66A0BC17064C",
+   "IS_HUD_COMPONENT_ACTIVE"
+  ]
+ },
+ "0x9e4150": {
+  "name": "RESET_HUD_COMPONENT_VALUES__guess",
+  "conf": "interp",
+  "proto": "void RESET_HUD_COMPONENT_VALUES(int id)",
+  "hash": "0x450930E616475D0D",
+  "alt": [
+   "SHOW_HUD_COMPONENT_THIS_FRAME",
+   "GET_HUD_COMPONENT_POSITION"
+  ]
+ },
+ "0x9e5270": {
+  "name": "SET_FRONTEND_ACTIVE__guess",
+  "conf": "interp",
+  "proto": "void SET_FRONTEND_ACTIVE(BOOL active)",
+  "hash": "0x745711A75AB09277",
+  "alt": [
+   "SET_PAUSE_MENU_ACTIVE",
+   "_LOG_DEBUG_INFO"
+  ]
+ },
+ "0x9e5290": {
+  "name": "_0x5BFF36D6ED83E0AE__guess",
+  "conf": "interp",
+  "proto": "Vector3 _0x5BFF36D6ED83E0AE()",
+  "hash": "0x5BFF36D6ED83E0AE",
+  "alt": [
+   "GET_PAUSE_MENU_STATE",
+   "_0x2F057596F2BD0061"
+  ]
+ },
+ "0x9e82c0": {
+  "name": "IS_INTERIOR_SCENE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_INTERIOR_SCENE()",
+  "hash": "0xBC72B5D7A1CBD54D",
+  "alt": [
+   "_GET_ROOM_KEY_FROM_GAMEPLAY_CAM",
+   "_0x23B59D8912F94246"
+  ]
+ },
+ "0x9e82d0": {
+  "name": "GET_INTERIOR_GROUP_ID__guess",
+  "conf": "interp",
+  "proto": "int GET_INTERIOR_GROUP_ID(int interiorID)",
+  "hash": "0xE4A84ABF135EF91A",
+  "alt": [
+   "IS_VALID_INTERIOR",
+   "CLEAR_ROOM_FOR_ENTITY"
+  ]
+ },
+ "0x9e83a0": {
+  "name": "GET_INTERIOR_GROUP_ID__guess_2",
+  "conf": "interp",
+  "proto": "int GET_INTERIOR_GROUP_ID(int interiorID)",
+  "hash": "0xE4A84ABF135EF91A",
+  "alt": [
+   "IS_VALID_INTERIOR",
+   "CLEAR_ROOM_FOR_ENTITY"
+  ]
+ },
+ "0x9e8450": {
+  "name": "GET_INTERIOR_GROUP_ID__guess_3",
+  "conf": "interp",
+  "proto": "int GET_INTERIOR_GROUP_ID(int interiorID)",
+  "hash": "0xE4A84ABF135EF91A",
+  "alt": [
+   "IS_VALID_INTERIOR",
+   "CLEAR_ROOM_FOR_ENTITY"
+  ]
+ },
+ "0x9e88f0": {
+  "name": "_0x405DC2AEF6AF95B9__guess",
+  "conf": "interp",
+  "proto": "void _0x405DC2AEF6AF95B9(Hash roomHashKey)",
+  "hash": "0x405DC2AEF6AF95B9",
+  "alt": [
+   "_0xAF348AFCB575A441",
+   "GET_INTERIOR_FROM_ENTITY"
+  ]
+ },
+ "0x9e89a0": {
+  "name": "_LOAD_INTERIOR__guess",
+  "conf": "interp",
+  "proto": "void _LOAD_INTERIOR(int interiorID)",
+  "hash": "0x2CA429C029CCF247",
+  "alt": [
+   "UNPIN_INTERIOR",
+   "_0x405DC2AEF6AF95B9"
+  ]
+ },
+ "0x9e8ce0": {
+  "name": "_ENABLE_INTERIOR_PROP__guess",
+  "conf": "interp",
+  "proto": "void _ENABLE_INTERIOR_PROP(int interiorID, char* propName)",
+  "hash": "0x55E86AF2712B36A1",
+  "alt": [
+   "ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME",
+   "_DISABLE_INTERIOR_PROP"
+  ]
+ },
+ "0x9e8d70": {
+  "name": "_ENABLE_INTERIOR_PROP__guess_2",
+  "conf": "interp",
+  "proto": "void _ENABLE_INTERIOR_PROP(int interiorID, char* propName)",
+  "hash": "0x55E86AF2712B36A1",
+  "alt": [
+   "_DISABLE_INTERIOR_PROP",
+   "_IS_INTERIOR_PROP_ENABLED"
+  ]
+ },
+ "0x9e8e00": {
+  "name": "_ENABLE_INTERIOR_PROP__guess_3",
+  "conf": "interp",
+  "proto": "void _ENABLE_INTERIOR_PROP(int interiorID, char* propName)",
+  "hash": "0x55E86AF2712B36A1",
+  "alt": [
+   "_DISABLE_INTERIOR_PROP",
+   "_IS_INTERIOR_PROP_ENABLED"
+  ]
+ },
+ "0x9e8f50": {
+  "name": "REFRESH_INTERIOR__guess",
+  "conf": "interp",
+  "proto": "void REFRESH_INTERIOR(int interiorID)",
+  "hash": "0x41F37C3427C75AE0",
+  "alt": [
+   "_HIDE_MAP_OBJECT_THIS_FRAME",
+   "IS_INTERIOR_DISABLED"
+  ]
+ },
+ "0x9e9020": {
+  "name": "_IS_INTERIOR_PROP_ENABLED__guess",
+  "conf": "interp",
+  "proto": "BOOL _IS_INTERIOR_PROP_ENABLED(int interiorID, char* propName)",
+  "hash": "0x35F7DD45E8C0A16D",
+  "alt": [
+   "_DISABLE_INTERIOR_PROP",
+   "_ENABLE_INTERIOR_PROP"
+  ]
+ },
+ "0x9e90c0": {
+  "name": "REFRESH_INTERIOR__guess_2",
+  "conf": "interp",
+  "proto": "void REFRESH_INTERIOR(int interiorID)",
+  "hash": "0x41F37C3427C75AE0",
+  "alt": [
+   "_HIDE_MAP_OBJECT_THIS_FRAME",
+   "IS_INTERIOR_DISABLED"
+  ]
+ },
+ "0x9e9110": {
+  "name": "DISABLE_INTERIOR__guess",
+  "conf": "interp",
+  "proto": "void DISABLE_INTERIOR(int interiorID, BOOL toggle)",
+  "hash": "0x6170941419D7D8EC",
+  "alt": [
+   "_IS_INTERIOR_PROP_ENABLED",
+   "CAP_INTERIOR"
+  ]
+ },
+ "0x9f5800": {
+  "name": "SET_MISSION_FLAG__guess",
+  "conf": "interp",
+  "proto": "void SET_MISSION_FLAG(BOOL toggle)",
+  "hash": "0xC4301E5121A0ED73",
+  "alt": [
+   "SET_TIME_SCALE",
+   "SET_RANDOM_SEED"
+  ]
+ },
+ "0x9f5c60": {
+  "name": "SET_WEATHER_TYPE_PERSIST__guess",
+  "conf": "interp",
+  "proto": "void SET_WEATHER_TYPE_PERSIST(char* weatherType)",
+  "hash": "0x704983DF373B198F",
+  "alt": [
+   "SET_WEATHER_TYPE_NOW_PERSIST",
+   "IS_NEXT_WEATHER_TYPE"
+  ]
+ },
+ "0x9f5cb0": {
+  "name": "SET_WEATHER_TYPE_NOW_PERSIST__guess",
+  "conf": "interp",
+  "proto": "void SET_WEATHER_TYPE_NOW_PERSIST(char* weatherType)",
+  "hash": "0xED712CA327900C8A",
+  "alt": [
+   "SET_WEATHER_TYPE_NOW",
+   "SET_WEATHER_TYPE_PERSIST"
+  ]
+ },
+ "0x9f5d00": {
+  "name": "SET_WEATHER_TYPE_NOW__guess",
+  "conf": "interp",
+  "proto": "void SET_WEATHER_TYPE_NOW(char* weatherType)",
+  "hash": "0x29B487C359E19889",
+  "alt": [
+   "SET_WEATHER_TYPE_NOW_PERSIST",
+   "SET_WEATHER_TYPE_PERSIST"
+  ]
+ },
+ "0x9f5dc0": {
+  "name": "CLEAR_WEATHER_TYPE_PERSIST__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_WEATHER_TYPE_PERSIST()",
+  "hash": "0xCCC39339BEF76CF5",
+  "alt": [
+   "SET_RANDOM_WEATHER_TYPE",
+   "GET_NEXT_WEATHER_TYPE_HASH_NAME"
+  ]
+ },
+ "0x9f5ee0": {
+  "name": "SET_OVERRIDE_WEATHER",
+  "conf": "exact",
+  "proto": "void SET_OVERRIDE_WEATHER(char* weatherType)",
+  "hash": "0xA43D5C6FE51ADBEF",
+  "alt": null
+ },
+ "0x9f5f80": {
+  "name": "CLEAR_OVERRIDE_WEATHER__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_OVERRIDE_WEATHER()",
+  "hash": "0x338D2E3477711050",
+  "alt": [
+   "GET_WIND_SPEED",
+   "GET_WIND_DIRECTION"
+  ]
+ },
+ "0x9f62d0": {
+  "name": "_CREATE_LIGHTNING_THUNDER__guess",
+  "conf": "interp",
+  "proto": "void _CREATE_LIGHTNING_THUNDER()",
+  "hash": "0xF6062E089251C898",
+  "alt": [
+   "GET_SNOW_LEVEL",
+   "GET_RAIN_LEVEL"
+  ]
+ },
+ "0x9f63e0": {
+  "name": "GET_GAME_TIMER",
+  "conf": "exact",
+  "proto": "int GET_GAME_TIMER()",
+  "hash": "0x9CD27B0045628463",
+  "alt": null
+ },
+ "0x9f63f0": {
+  "name": "GET_FRAME_TIME",
+  "conf": "exact",
+  "proto": "float GET_FRAME_TIME()",
+  "hash": "0x15C40837039FFAF7",
+  "alt": null
+ },
+ "0x9f6430": {
+  "name": "GET_FRAME_COUNT",
+  "conf": "exact",
+  "proto": "int GET_FRAME_COUNT()",
+  "hash": "0xFC8202EFC642E6F2",
+  "alt": null
+ },
+ "0x9f64a0": {
+  "name": "GET_RANDOM_INT_IN_RANGE",
+  "conf": "exact",
+  "proto": "int GET_RANDOM_INT_IN_RANGE(int startRange, int endRange)",
+  "hash": "0xD53343AA4FB7DD28",
+  "alt": null
+ },
+ "0x9f6de0": {
+  "name": "GET_HASH_KEY",
+  "conf": "exact",
+  "proto": "Hash GET_HASH_KEY(char* string)",
+  "hash": "0xD24D37CC275948CC",
+  "alt": null
+ },
+ "0x9f7810": {
+  "name": "TERMINATE_ALL_SCRIPTS_WITH_THIS_NAME__guess",
+  "conf": "interp",
+  "proto": "void TERMINATE_ALL_SCRIPTS_WITH_THIS_NAME(char* scriptName)",
+  "hash": "0x9DC711BC69C548DF",
+  "alt": [
+   "_0xB51B9AB9EF81868C",
+   "SET_CREDITS_ACTIVE"
+  ]
+ },
+ "0x9f7850": {
+  "name": "NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME()",
+  "hash": "0x9243BAC96D64C050",
+  "alt": [
+   "_0x075F1D57402C93BA",
+   "_0x397BAA01068BAA96"
+  ]
+ },
+ "0x9f86e0": {
+  "name": "GET_PROFILE_SETTING__guess",
+  "conf": "interp",
+  "proto": "int GET_PROFILE_SETTING(int profileSetting)",
+  "hash": "0xC488FF2356EA7791",
+  "alt": [
+   "SET_MINIGAME_IN_PROGRESS",
+   "_0xDEA36202FC3382DF"
+  ]
+ },
+ "0x9f9220": {
+  "name": "IS_STRING_NULL_OR_EMPTY__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_STRING_NULL_OR_EMPTY(char* string)",
+  "hash": "0xCA042B6957743895",
+  "alt": [
+   "IS_STRING_NULL",
+   "DELETE_STUNT_JUMP"
+  ]
+ },
+ "0x9f9830": {
+  "name": "SET_GRAVITY_LEVEL",
+  "conf": "exact",
+  "proto": "void SET_GRAVITY_LEVEL(int level)",
+  "hash": "0x740E14FAD5842351",
+  "alt": null
+ },
+ "0x9fa880": {
+  "name": "SET_RIOT_MODE_ENABLED",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0x9fa910": {
+  "name": "DISPLAY_ONSCREEN_KEYBOARD",
+  "conf": "exact",
+  "proto": "void DISPLAY_ONSCREEN_KEYBOARD(int p0, char* windowTitle, char* p2, char* defaultText, char* defaultConcat1, char* defaultConcat2, char* defaultConcat3, int maxInputLength)",
+  "hash": "0x00DC833F2568DBF6",
+  "alt": null
+ },
+ "0x9fa970": {
+  "name": "UPDATE_ONSCREEN_KEYBOARD",
+  "conf": "exact",
+  "proto": "int UPDATE_ONSCREEN_KEYBOARD()",
+  "hash": "0x0CF2B696BBF945AE",
+  "alt": null
+ },
+ "0x9fa990": {
+  "name": "GET_ONSCREEN_KEYBOARD_RESULT",
+  "conf": "exact",
+  "proto": "char* GET_ONSCREEN_KEYBOARD_RESULT()",
+  "hash": "0x8362B09B91893647",
+  "alt": null
+ },
+ "0x9fa9c0": {
+  "name": "_0x3ED1438C1F5C6612__guess",
+  "conf": "interp",
+  "proto": "void _0x3ED1438C1F5C6612(int p0)",
+  "hash": "0x3ED1438C1F5C6612",
+  "alt": [
+   "_REMOVE_STEALTH_KILL",
+   "_0x1EAE0A6E978894A2"
+  ]
+ },
+ "0x9faae0": {
+  "name": "SET_EXPLOSIVE_MELEE_THIS_FRAME",
+  "conf": "exact",
+  "proto": "void SET_EXPLOSIVE_MELEE_THIS_FRAME(Player player)",
+  "hash": "0xFF1BED81BFDC0FE0",
+  "alt": null
+ },
+ "0x9fab20": {
+  "name": "SET_SUPER_JUMP_THIS_FRAME",
+  "conf": "exact",
+  "proto": "void SET_SUPER_JUMP_THIS_FRAME(Player player)",
+  "hash": "0x57FFF03E423A4C0B",
+  "alt": null
+ },
+ "0x9fac10": {
+  "name": "_0x6FDDF453C0C756EC__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x6FDDF453C0C756EC()",
+  "hash": "0x6FDDF453C0C756EC",
+  "alt": [
+   "_0xFB00CA71DA386228",
+   "_0x5AA3BEFA29F03AD4"
+  ]
+ },
+ "0xa1dcf0": {
+  "name": "NETWORK_EARN_FROM_IMPORT_EXPORT__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_EARN_FROM_IMPORT_EXPORT(Any p0, Any p1)",
+  "hash": "0xF92A014A634442D6",
+  "alt": [
+   "NETWORK_EARN_FROM_MISSION_H",
+   "NETWORK_EARN_FROM_JOB"
+  ]
+ },
+ "0xa1fdf0": {
+  "name": "NETWORK_BUY_HEALTHCARE__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_BUY_HEALTHCARE(int cost, BOOL p1, BOOL p2)",
+  "hash": "0xD9B067E55253E3DD",
+  "alt": [
+   "NETWORK_BUY_AIRSTRIKE",
+   "NETWORK_PAY_UTILITY_BILL"
+  ]
+ },
+ "0xa26fc0": {
+  "name": "NETWORK_GET_VC_BANK_BALANCE",
+  "conf": "exact",
+  "proto": "int NETWORK_GET_VC_BANK_BALANCE()",
+  "hash": "0x76EF28DA05EA395A",
+  "alt": null
+ },
+ "0xa26ff0": {
+  "name": "NETWORK_GET_VC_WALLET_BALANCE",
+  "conf": "exact",
+  "proto": "int NETWORK_GET_VC_WALLET_BALANCE(int character)",
+  "hash": "0xA40F9C2623F6A8B5",
+  "alt": null
+ },
+ "0xa27370": {
+  "name": "_0xF70EFA14FE091429__guess",
+  "conf": "interp",
+  "proto": "Any _0xF70EFA14FE091429(Any p0)",
+  "hash": "0xF70EFA14FE091429",
+  "alt": [
+   "_0xE260E0BB9CD995AC",
+   "_0xE154B48B68EF72BC"
+  ]
+ },
+ "0xa28320": {
+  "name": "_LOAD_MP_DLC_MAPS__guess",
+  "conf": "interp",
+  "proto": "void _LOAD_MP_DLC_MAPS()",
+  "hash": "0x0888C3502DBBEEF5",
+  "alt": [
+   "_0xD7C10C4A637992C9",
+   "GET_IS_LOADING_SCREEN_ACTIVE"
+  ]
+ },
+ "0xa28450": {
+  "name": "_NULLIFY__guess",
+  "conf": "interp",
+  "proto": "BOOL _NULLIFY(Any* variable, Any unused)",
+  "hash": "0x46E2B844905BC5F0",
+  "alt": [
+   "_0x35A1B3E1D1315CFA",
+   "_0x897433D292B44130"
+  ]
+ },
+ "0xa28460": {
+  "name": "NET_GAMESERVER_TRANSACTION_IN_PROGRESS",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0xa28470": {
+  "name": "_NULLIFY__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _NULLIFY(Any* variable, Any unused)",
+  "hash": "0x46E2B844905BC5F0",
+  "alt": [
+   "_0x35A1B3E1D1315CFA",
+   "_0x897433D292B44130"
+  ]
+ },
+ "0xa28560": {
+  "name": "_NULLIFY__guess_3",
+  "conf": "interp",
+  "proto": "BOOL _NULLIFY(Any* variable, Any unused)",
+  "hash": "0x46E2B844905BC5F0",
+  "alt": [
+   "_0x35A1B3E1D1315CFA",
+   "_0x897433D292B44130"
+  ]
+ },
+ "0xa28580": {
+  "name": "_LOAD_MP_DLC_MAPS__guess_2",
+  "conf": "interp",
+  "proto": "void _LOAD_MP_DLC_MAPS()",
+  "hash": "0x0888C3502DBBEEF5",
+  "alt": [
+   "_0xD7C10C4A637992C9",
+   "_0x3C4487461E9B0DCB"
+  ]
+ },
+ "0xa28590": {
+  "name": "_LOAD_MP_DLC_MAPS__guess_3",
+  "conf": "interp",
+  "proto": "void _LOAD_MP_DLC_MAPS()",
+  "hash": "0x0888C3502DBBEEF5",
+  "alt": [
+   "_0xD7C10C4A637992C9",
+   "_0x3C4487461E9B0DCB"
+  ]
+ },
+ "0xa49f70": {
+  "name": "_0x67A5589628E0CFF6__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x67A5589628E0CFF6()",
+  "hash": "0x67A5589628E0CFF6",
+  "alt": [
+   "_0xBA9775570DB788CF"
+  ]
+ },
+ "0xa49fd0": {
+  "name": "NETWORK_IS_HOST",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_HOST()",
+  "hash": "0x8DB296B814EDDA07",
+  "alt": null
+ },
+ "0xa49ff0": {
+  "name": "NETWORK_GET_HOST_PLAYER_INDEX",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0xa4ab80": {
+  "name": "_NETWORK_SESSION_IS_PLAYER_VOTED_TO_KICK__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_SESSION_IS_PLAYER_VOTED_TO_KICK(Player player)",
+  "hash": "0xD6D09A6F32F49EF1",
+  "alt": [
+   "NETWORK_SESSION_KICK_PLAYER",
+   "_NETWORK_SCTV_SLOTS"
+  ]
+ },
+ "0xa4b650": {
+  "name": "NETWORK_IS_GAME_IN_PROGRESS",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_GAME_IN_PROGRESS()",
+  "hash": "0x10FAB35428CCC9D7",
+  "alt": null
+ },
+ "0xa4b660": {
+  "name": "NETWORK_IS_SESSION_ACTIVE",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_SESSION_ACTIVE()",
+  "hash": "0xD83C2B94E7508980",
+  "alt": null
+ },
+ "0xa4b680": {
+  "name": "NETWORK_IS_IN_SESSION__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_IS_IN_SESSION()",
+  "hash": "0xCA97246103B63917",
+  "alt": []
+ },
+ "0xa4b6b0": {
+  "name": "NETWORK_IS_SESSION_STARTED",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_SESSION_STARTED()",
+  "hash": "0x9DE624D2FC4B603F",
+  "alt": null
+ },
+ "0xa4b6d0": {
+  "name": "NETWORK_IS_SESSION_BUSY",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_SESSION_BUSY()",
+  "hash": "0xF4435D66A8E2905E",
+  "alt": null
+ },
+ "0xa4c750": {
+  "name": "NETWORK_IS_TRANSITION_HOST__guess",
+  "conf": "interp",
+  "proto": "Any NETWORK_IS_TRANSITION_HOST()",
+  "hash": "0x0B824797C9BF2159",
+  "alt": [
+   "NETWORK_IS_IN_TRANSITION",
+   "NETWORK_IS_TRANSITION_STARTED"
+  ]
+ },
+ "0xa4cc70": {
+  "name": "NETWORK_IS_ACTIVITY_SESSION__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_IS_ACTIVITY_SESSION()",
+  "hash": "0x05095437424397FA",
+  "alt": [
+   "_0xD0A484CB2F829FBE",
+   "_0x37A4494483B9F5C9"
+  ]
+ },
+ "0xa4e0a0": {
+  "name": "NETWORK_PLAYER_IS_BADSPORT__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_PLAYER_IS_BADSPORT()",
+  "hash": "0x19D8DA0E5A68045A",
+  "alt": [
+   "_NETWORK_PLAYER_IS_UNK",
+   "NETWORK_PLAYER_IS_CHEATER"
+  ]
+ },
+ "0xa4e660": {
+  "name": "NETWORK_GET_PLAYER_INDEX_FROM_PED__guess",
+  "conf": "interp",
+  "proto": "Player NETWORK_GET_PLAYER_INDEX_FROM_PED(Ped ped)",
+  "hash": "0x6C0E2E0125610278",
+  "alt": [
+   "NETWORK_GET_PARTICIPANT_INDEX",
+   "NETWORK_IS_PLAYER_CONNECTED"
+  ]
+ },
+ "0xa4e6f0": {
+  "name": "NETWORK_GET_NUM_CONNECTED_PLAYERS__guess",
+  "conf": "interp",
+  "proto": "int NETWORK_GET_NUM_CONNECTED_PLAYERS()",
+  "hash": "0xA4A79DD2D9600654",
+  "alt": [
+   "_0xCF61D4B4702EE9EB",
+   "_0x5D10B3795F3FC886"
+  ]
+ },
+ "0xa4e7d0": {
+  "name": "NETWORK_IS_PLAYER_ACTIVE",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_IS_PLAYER_ACTIVE(Player player)",
+  "hash": "0xB8DFD30D6973E135",
+  "alt": null
+ },
+ "0xa4e8b0": {
+  "name": "NETWORK_GET_HOST_OF_SCRIPT__guess",
+  "conf": "interp",
+  "proto": "int NETWORK_GET_HOST_OF_SCRIPT(char* scriptName, int p1, int p2)",
+  "hash": "0x1D6A14F1F9A736FC",
+  "alt": [
+   "NETWORK_GET_NUM_SCRIPT_PARTICIPANTS",
+   "_0x1AD5B71586B94820"
+  ]
+ },
+ "0xa4edc0": {
+  "name": "PARTICIPANT_ID__guess",
+  "conf": "interp",
+  "proto": "Player PARTICIPANT_ID()",
+  "hash": "0x90986E8876CE0A83",
+  "alt": [
+   "_0x741A3D8380319A81",
+   "PARTICIPANT_ID_TO_INT"
+  ]
+ },
+ "0xa4f190": {
+  "name": "NETWORK_DISABLE_INVINCIBLE_FLASHING__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_DISABLE_INVINCIBLE_FLASHING(int player, BOOL p1)",
+  "hash": "0x9DD368BF06983221",
+  "alt": [
+   "NETWORK_GET_ENTITY_KILLER_OF_PLAYER",
+   "NETWORK_GET_DESTROYER_OF_NETWORK_ID"
+  ]
+ },
+ "0xa4f2e0": {
+  "name": "NETWORK_GET_ENTITY_FROM_NETWORK_ID__guess",
+  "conf": "interp",
+  "proto": "Entity NETWORK_GET_ENTITY_FROM_NETWORK_ID(int netId)",
+  "hash": "0xCE4E5D9B0A4FF560",
+  "alt": [
+   "NETWORK_GET_NETWORK_ID_FROM_ENTITY",
+   "_0xB07D3185E11657A5"
+  ]
+ },
+ "0xa4f380": {
+  "name": "NETWORK_GET_ENTITY_IS_NETWORKED",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_GET_ENTITY_IS_NETWORKED(Entity entity)",
+  "hash": "0xC7827959479DCC78",
+  "alt": null
+ },
+ "0xa4f450": {
+  "name": "NETWORK_REGISTER_ENTITY_AS_NETWORKED__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_REGISTER_ENTITY_AS_NETWORKED(Entity entity)",
+  "hash": "0x06FAACD625D80CAA",
+  "alt": [
+   "NETWORK_GET_ENTITY_IS_LOCAL",
+   "NETWORK_UNREGISTER_NETWORKED_ENTITY"
+  ]
+ },
+ "0xa4f5c0": {
+  "name": "NETWORK_DOES_NETWORK_ID_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_DOES_NETWORK_ID_EXIST(int netID)",
+  "hash": "0x38CE16C96BD11344",
+  "alt": [
+   "NETWORK_DOES_ENTITY_EXIST_WITH_NETWORK_ID",
+   "NETWORK_REQUEST_CONTROL_OF_NETWORK_ID"
+  ]
+ },
+ "0xa4f640": {
+  "name": "NETWORK_REQUEST_CONTROL_OF_NETWORK_ID__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_REQUEST_CONTROL_OF_NETWORK_ID(int netId)",
+  "hash": "0xA670B3662FAFFBD0",
+  "alt": [
+   "NETWORK_DOES_ENTITY_EXIST_WITH_NETWORK_ID",
+   "NETWORK_HAS_CONTROL_OF_NETWORK_ID"
+  ]
+ },
+ "0xa4f6b0": {
+  "name": "NETWORK_HAS_CONTROL_OF_NETWORK_ID__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_HAS_CONTROL_OF_NETWORK_ID(int netId)",
+  "hash": "0x4D36070FE0215186",
+  "alt": [
+   "NETWORK_REQUEST_CONTROL_OF_NETWORK_ID",
+   "NETWORK_DOES_ENTITY_EXIST_WITH_NETWORK_ID"
+  ]
+ },
+ "0xa4f780": {
+  "name": "NETWORK_REQUEST_CONTROL_OF_ENTITY",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_REQUEST_CONTROL_OF_ENTITY(Entity entity)",
+  "hash": "0xB69317BF5E782347",
+  "alt": null
+ },
+ "0xa4f820": {
+  "name": "NETWORK_HAS_CONTROL_OF_ENTITY",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_HAS_CONTROL_OF_ENTITY(Entity entity)",
+  "hash": "0x01BF60A500E28887",
+  "alt": null
+ },
+ "0xa4f950": {
+  "name": "_NETWORK_HAS_CONTROL_OF_PAVEMENT_STATS__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_HAS_CONTROL_OF_PAVEMENT_STATS(Hash doorHash)",
+  "hash": "0xC01E93FAC20C3346",
+  "alt": [
+   "VEH_TO_NET",
+   "NETWORK_HAS_CONTROL_OF_DOOR"
+  ]
+ },
+ "0xa4f9b0": {
+  "name": "VEH_TO_NET__guess",
+  "conf": "interp",
+  "proto": "int VEH_TO_NET(Vehicle vehicle)",
+  "hash": "0xB4C94523F023419C",
+  "alt": [
+   "PED_TO_NET",
+   "_NETWORK_HAS_CONTROL_OF_PAVEMENT_STATS"
+  ]
+ },
+ "0xa4fa10": {
+  "name": "PED_TO_NET__guess",
+  "conf": "interp",
+  "proto": "int PED_TO_NET(Ped ped)",
+  "hash": "0x0EDEC3C276198689",
+  "alt": [
+   "VEH_TO_NET",
+   "OBJ_TO_NET"
+  ]
+ },
+ "0xa4fa70": {
+  "name": "OBJ_TO_NET__guess",
+  "conf": "interp",
+  "proto": "int OBJ_TO_NET(Object object)",
+  "hash": "0x99BFDC94A603E541",
+  "alt": [
+   "PED_TO_NET",
+   "NET_TO_VEH"
+  ]
+ },
+ "0xa4fcb0": {
+  "name": "NETWORK_HANDLE_FROM_USER_ID__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_HANDLE_FROM_USER_ID(char* userId, int* networkHandle, int bufferSize)",
+  "hash": "0xDCD51DD8F87AEC5C",
+  "alt": [
+   "NETWORK_HANDLE_FROM_MEMBER_ID",
+   "NETWORK_HANDLE_FROM_PLAYER"
+  ]
+ },
+ "0xa4fd20": {
+  "name": "NET_TO_ENT__guess",
+  "conf": "interp",
+  "proto": "Entity NET_TO_ENT(int netHandle)",
+  "hash": "0xBFFEAB45A9A9094A",
+  "alt": [
+   "_NETWORK_HASH_FROM_PLAYER_HANDLE",
+   "_NETWORK_HASH_FROM_GAMER_HANDLE"
+  ]
+ },
+ "0xa51860": {
+  "name": "NETWORK_PLAYER_HAS_HEADSET",
+  "conf": "exact",
+  "proto": "BOOL NETWORK_PLAYER_HAS_HEADSET(Player player)",
+  "hash": "0x3FB99A8B08D18FD6",
+  "alt": null
+ },
+ "0xa52960": {
+  "name": "NETWORK_GET_PRIMARY_CLAN_DATA_START__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_GET_PRIMARY_CLAN_DATA_START(Any* p0, Any p1)",
+  "hash": "0xCE86D8191B762107",
+  "alt": [
+   "NETWORK_GET_PRIMARY_CLAN_DATA_NEW",
+   "SET_NETWORK_ID_CAN_MIGRATE"
+  ]
+ },
+ "0xa52980": {
+  "name": "NETWORK_GET_PRIMARY_CLAN_DATA_START__guess_2",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_GET_PRIMARY_CLAN_DATA_START(Any* p0, Any p1)",
+  "hash": "0xCE86D8191B762107",
+  "alt": [
+   "NETWORK_GET_PRIMARY_CLAN_DATA_NEW",
+   "SET_NETWORK_ID_CAN_MIGRATE"
+  ]
+ },
+ "0xa529a0": {
+  "name": "_SET_NETWORK_ID_SYNC_TO_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void _SET_NETWORK_ID_SYNC_TO_PLAYER(int netId, Player player, BOOL toggle)",
+  "hash": "0xA8A024587329F36A",
+  "alt": [
+   "SET_NETWORK_ID_VISIBLE_IN_CUTSCENE",
+   "NETWORK_CLAN_GET_MEMBERSHIP"
+  ]
+ },
+ "0xa52ab0": {
+  "name": "NETWORK_SET_ENTITY_CAN_BLEND__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_SET_ENTITY_CAN_BLEND(Entity entity, BOOL toggle)",
+  "hash": "0xD830567D88A1E873",
+  "alt": [
+   "SET_NETWORK_ID_EXISTS_ON_ALL_MACHINES",
+   "SET_NETWORK_ID_CAN_MIGRATE"
+  ]
+ },
+ "0xa53090": {
+  "name": "NETWORK_FADE_OUT_ENTITY__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_FADE_OUT_ENTITY(Entity entity, BOOL normal, BOOL slow)",
+  "hash": "0xDE564951F95E09ED",
+  "alt": [
+   "SET_ENTITY_VISIBLE_IN_CUTSCENE",
+   "SET_NETWORK_ID_VISIBLE_IN_CUTSCENE"
+  ]
+ },
+ "0xa53150": {
+  "name": "_0x422F32CC7E56ABAD__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x422F32CC7E56ABAD(Any p0)",
+  "hash": "0x422F32CC7E56ABAD",
+  "alt": [
+   "IS_PLAYER_IN_CUTSCENE",
+   "_0x631DC5DFF4B110E3"
+  ]
+ },
+ "0xa53230": {
+  "name": "SET_ENTITY_VISIBLE_IN_CUTSCENE__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_VISIBLE_IN_CUTSCENE(Any p0, BOOL p1, BOOL p2)",
+  "hash": "0xE0031D3C8F36AB82",
+  "alt": [
+   "NETWORK_FADE_OUT_ENTITY",
+   "SET_NETWORK_ID_VISIBLE_IN_CUTSCENE"
+  ]
+ },
+ "0xa532e0": {
+  "name": "SET_ENTITY_LOCALLY_INVISIBLE__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_LOCALLY_INVISIBLE(Entity entity)",
+  "hash": "0xE135A9FF3F5D05D8",
+  "alt": [
+   "SET_ENTITY_LOCALLY_VISIBLE",
+   "IS_PLAYER_IN_CUTSCENE"
+  ]
+ },
+ "0xa53340": {
+  "name": "SET_ENTITY_LOCALLY_VISIBLE__guess",
+  "conf": "interp",
+  "proto": "void SET_ENTITY_LOCALLY_VISIBLE(Entity entity)",
+  "hash": "0x241E289B5C059EDC",
+  "alt": [
+   "SET_ENTITY_LOCALLY_INVISIBLE",
+   "IS_DAMAGE_TRACKER_ACTIVE_ON_NETWORK_ID"
+  ]
+ },
+ "0xa53650": {
+  "name": "RESERVE_NETWORK_MISSION_OBJECTS__guess",
+  "conf": "interp",
+  "proto": "void RESERVE_NETWORK_MISSION_OBJECTS(int amount)",
+  "hash": "0x4E5C93BD0C32FBF8",
+  "alt": [
+   "RESERVE_NETWORK_MISSION_PEDS",
+   "RESERVE_NETWORK_MISSION_VEHICLES"
+  ]
+ },
+ "0xa53660": {
+  "name": "RESERVE_NETWORK_MISSION_OBJECTS__guess_2",
+  "conf": "interp",
+  "proto": "void RESERVE_NETWORK_MISSION_OBJECTS(int amount)",
+  "hash": "0x4E5C93BD0C32FBF8",
+  "alt": [
+   "RESERVE_NETWORK_MISSION_PEDS",
+   "RESERVE_NETWORK_MISSION_VEHICLES"
+  ]
+ },
+ "0xa53670": {
+  "name": "RESERVE_NETWORK_MISSION_OBJECTS__guess_3",
+  "conf": "interp",
+  "proto": "void RESERVE_NETWORK_MISSION_OBJECTS(int amount)",
+  "hash": "0x4E5C93BD0C32FBF8",
+  "alt": [
+   "RESERVE_NETWORK_MISSION_PEDS",
+   "RESERVE_NETWORK_MISSION_VEHICLES"
+  ]
+ },
+ "0xa536b0": {
+  "name": "RESERVE_NETWORK_MISSION_OBJECTS__guess_4",
+  "conf": "interp",
+  "proto": "void RESERVE_NETWORK_MISSION_OBJECTS(int amount)",
+  "hash": "0x4E5C93BD0C32FBF8",
+  "alt": [
+   "RESERVE_NETWORK_MISSION_PEDS",
+   "RESERVE_NETWORK_MISSION_VEHICLES"
+  ]
+ },
+ "0xa53730": {
+  "name": "CAN_REGISTER_MISSION_OBJECTS__guess",
+  "conf": "interp",
+  "proto": "BOOL CAN_REGISTER_MISSION_OBJECTS(int amount)",
+  "hash": "0x800DD4721A8B008B",
+  "alt": [
+   "RESERVE_NETWORK_MISSION_VEHICLES",
+   "RESERVE_NETWORK_MISSION_PEDS"
+  ]
+ },
+ "0xa537b0": {
+  "name": "CAN_REGISTER_MISSION_PEDS__guess",
+  "conf": "interp",
+  "proto": "BOOL CAN_REGISTER_MISSION_PEDS(int amount)",
+  "hash": "0xBCBF4FEF9FA5D781",
+  "alt": [
+   "CAN_REGISTER_MISSION_VEHICLES",
+   "CAN_REGISTER_MISSION_OBJECTS"
+  ]
+ },
+ "0xa540d0": {
+  "name": "_0x89023FBBF9200E9F__guess",
+  "conf": "interp",
+  "proto": "int _0x89023FBBF9200E9F()",
+  "hash": "0x89023FBBF9200E9F",
+  "alt": [
+   "GET_NETWORK_TIME",
+   "_0xA72835064DD63E4C"
+  ]
+ },
+ "0xa54650": {
+  "name": "NETWORK_IS_IN_SPECTATOR_MODE__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_IS_IN_SPECTATOR_MODE()",
+  "hash": "0x048746E388762E11",
+  "alt": [
+   "NETWORK_IS_IN_MP_CUTSCENE",
+   "_GET_POSIX_TIME"
+  ]
+ },
+ "0xa54660": {
+  "name": "NETWORK_IS_PLAYER_IN_MP_CUTSCENE__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_IS_PLAYER_IN_MP_CUTSCENE(Player player)",
+  "hash": "0x63F9EE203C3619F2",
+  "alt": [
+   "_0xFC18DB55AE19E046",
+   "USE_PLAYER_COLOUR_INSTEAD_OF_TEAM_COLOUR"
+  ]
+ },
+ "0xa55a20": {
+  "name": "NETWORK_OVERRIDE_CLOCK_TIME",
+  "conf": "exact",
+  "proto": "void NETWORK_OVERRIDE_CLOCK_TIME(int Hours, int Minutes, int Seconds)",
+  "hash": "0xE679E3E06E363892",
+  "alt": null
+ },
+ "0xa55a50": {
+  "name": "NETWORK_CLEAR_CLOCK_TIME_OVERRIDE__guess",
+  "conf": "interp",
+  "proto": "void NETWORK_CLEAR_CLOCK_TIME_OVERRIDE()",
+  "hash": "0xD972DF67326F966E",
+  "alt": [
+   "NETWORK_IS_CLOCK_TIME_OVERRIDDEN",
+   "_NETWORK_REQUEST_CLOUD_BACKGROUND_SCRIPTS"
+  ]
+ },
+ "0xa55ec0": {
+  "name": "_0x10BD227A753B0D84__guess",
+  "conf": "interp",
+  "proto": "Any _0x10BD227A753B0D84()",
+  "hash": "0x10BD227A753B0D84",
+  "alt": [
+   "_HAS_TUNABLES_BEEN_DOWNLOADED",
+   "NETWORK_REQUEST_CLOUD_TUNABLES"
+  ]
+ },
+ "0xa55ed0": {
+  "name": "_0x10BD227A753B0D84__guess_2",
+  "conf": "interp",
+  "proto": "Any _0x10BD227A753B0D84()",
+  "hash": "0x10BD227A753B0D84",
+  "alt": [
+   "_HAS_TUNABLES_BEEN_DOWNLOADED",
+   "NETWORK_REQUEST_CLOUD_TUNABLES"
+  ]
+ },
+ "0xa55f00": {
+  "name": "_0x10BD227A753B0D84__guess_3",
+  "conf": "interp",
+  "proto": "Any _0x10BD227A753B0D84()",
+  "hash": "0x10BD227A753B0D84",
+  "alt": [
+   "_HAS_TUNABLES_BEEN_DOWNLOADED",
+   "NETWORK_REQUEST_CLOUD_TUNABLES"
+  ]
+ },
+ "0xa55f20": {
+  "name": "_0x4A2D4E8BF4265B0F__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x4A2D4E8BF4265B0F(Any p0)",
+  "hash": "0x4A2D4E8BF4265B0F",
+  "alt": [
+   "_0x4DF7CFFF471A7FB1",
+   "_0xE64A3CA08DFA37A9"
+  ]
+ },
+ "0xa55f30": {
+  "name": "_0x10BD227A753B0D84__guess_4",
+  "conf": "interp",
+  "proto": "Any _0x10BD227A753B0D84()",
+  "hash": "0x10BD227A753B0D84",
+  "alt": [
+   "_HAS_TUNABLES_BEEN_DOWNLOADED",
+   "NETWORK_REQUEST_CLOUD_TUNABLES"
+  ]
+ },
+ "0xa55f40": {
+  "name": "NETWORK_DOES_TUNABLE_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_DOES_TUNABLE_EXIST(char* tunableContext, char* tunableName)",
+  "hash": "0x85E5F8B9B898B20A",
+  "alt": [
+   "NETWORK_ACCESS_TUNABLE_BOOL",
+   "_NETWORK_DOES_TUNABLE_EXIST_HASH"
+  ]
+ },
+ "0xa56010": {
+  "name": "NETWORK_ACCESS_TUNABLE_BOOL__guess",
+  "conf": "interp",
+  "proto": "BOOL NETWORK_ACCESS_TUNABLE_BOOL(char* tunableContext, char* tunableName)",
+  "hash": "0xAA6A47A573ABB75A",
+  "alt": [
+   "_NETWORK_DOES_TUNABLE_EXIST_HASH",
+   "NETWORK_DOES_TUNABLE_EXIST"
+  ]
+ },
+ "0xa561b0": {
+  "name": "_NETWORK_DOES_TUNABLE_EXIST_HASH__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_DOES_TUNABLE_EXIST_HASH(Hash tunableContext, Hash tunableName)",
+  "hash": "0xE4E53E1419D81127",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_BOOL_HASH",
+   "NETWORK_ACCESS_TUNABLE_BOOL"
+  ]
+ },
+ "0xa56220": {
+  "name": "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_FLOAT_HASH(Hash tunableContext, Hash tunableName, float* value)",
+  "hash": "0x972BC203BBC4C4D5",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL"
+  ]
+ },
+ "0xa562a0": {
+  "name": "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_FLOAT_HASH(Hash tunableContext, Hash tunableName, float* value)",
+  "hash": "0x972BC203BBC4C4D5",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa56320": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH(Hash tunableContext, Hash tunableName)",
+  "hash": "0xEA16B69D93D71A45",
+  "alt": [
+   "_NETWORK_DOES_TUNABLE_EXIST_HASH",
+   "_0x0EDE326D47CD0F3E"
+  ]
+ },
+ "0xa563c0": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH(Hash tunableContext, Hash tunableName)",
+  "hash": "0xEA16B69D93D71A45",
+  "alt": [
+   "_0x0EDE326D47CD0F3E",
+   "_NETWORK_DOES_TUNABLE_EXIST_HASH"
+  ]
+ },
+ "0xa56410": {
+  "name": "_0x7DB53B37A2F211A0__guess",
+  "conf": "interp",
+  "proto": "Any _0x7DB53B37A2F211A0()",
+  "hash": "0x7DB53B37A2F211A0",
+  "alt": [
+   "NETWORK_RESET_BODY_TRACKER",
+   "_0xD38C4A6D047C019D"
+  ]
+ },
+ "0xa56440": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL__guess",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL(Hash tunableContext, Hash tunableName, BOOL defaultValue)",
+  "hash": "0xC7420099936CE286",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa564a0": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL(Hash tunableContext, Hash tunableName, BOOL defaultValue)",
+  "hash": "0xC7420099936CE286",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa564e0": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL__guess_3",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL(Hash tunableContext, Hash tunableName, BOOL defaultValue)",
+  "hash": "0xC7420099936CE286",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa56540": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL__guess_4",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL(Hash tunableContext, Hash tunableName, BOOL defaultValue)",
+  "hash": "0xC7420099936CE286",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa56580": {
+  "name": "_0x0EDE326D47CD0F3E__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x0EDE326D47CD0F3E(Ped ped, Player player)",
+  "hash": "0x0EDE326D47CD0F3E",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_BOOL_HASH",
+   "_NETWORK_DOES_TUNABLE_EXIST_HASH"
+  ]
+ },
+ "0xa56600": {
+  "name": "_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL__guess_5",
+  "conf": "interp",
+  "proto": "BOOL _NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL(Hash tunableContext, Hash tunableName, BOOL defaultValue)",
+  "hash": "0xC7420099936CE286",
+  "alt": [
+   "_NETWORK_ACCESS_TUNABLE_FLOAT_HASH",
+   "_NETWORK_ACCESS_TUNABLE_INT_HASH"
+  ]
+ },
+ "0xa56c70": {
+  "name": "_0xCA94551B50B4932C__guess",
+  "conf": "interp",
+  "proto": "Any _0xCA94551B50B4932C(Any p0)",
+  "hash": "0xCA94551B50B4932C",
+  "alt": [
+   "_0x2A7776C709904AB0",
+   "_0xB4271092CA7EDF48"
+  ]
+ },
+ "0xa63b20": {
+  "name": "DELETE_OBJECT",
+  "conf": "exact",
+  "proto": "void DELETE_OBJECT(Object* object)",
+  "hash": "0x539E0AE3E6634B9F",
+  "alt": null
+ },
+ "0xa63b30": {
+  "name": "PLACE_OBJECT_ON_GROUND_PROPERLY__guess",
+  "conf": "interp",
+  "proto": "BOOL PLACE_OBJECT_ON_GROUND_PROPERLY(Object object)",
+  "hash": "0x58A850EAEE20FAA3",
+  "alt": [
+   "HAS_OBJECT_BEEN_BROKEN",
+   "REMOVE_DOOR_FROM_SYSTEM"
+  ]
+ },
+ "0xa65dc0": {
+  "name": "_0x78857FC65CADB909__guess",
+  "conf": "interp",
+  "proto": "void _0x78857FC65CADB909(BOOL p0)",
+  "hash": "0x78857FC65CADB909",
+  "alt": [
+   "GET_PICKUP_COORDS",
+   "DETACH_PORTABLE_PICKUP_FROM_PED"
+  ]
+ },
+ "0xa660f0": {
+  "name": "REMOVE_PICKUP__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_PICKUP(Pickup pickup)",
+  "hash": "0x3288D8ACAECD2AB2",
+  "alt": [
+   "HAS_PICKUP_BEEN_COLLECTED",
+   "DOES_PICKUP_EXIST"
+  ]
+ },
+ "0xa66120": {
+  "name": "DOES_PICKUP_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL DOES_PICKUP_EXIST(Pickup pickup)",
+  "hash": "0xAFC1CA75AD4074D1",
+  "alt": [
+   "REMOVE_PICKUP",
+   "HAS_PICKUP_BEEN_COLLECTED"
+  ]
+ },
+ "0xa661a0": {
+  "name": "DOES_PICKUP_OBJECT_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL DOES_PICKUP_OBJECT_EXIST(Object pickupObject)",
+  "hash": "0xD9EFB6DBF7DAAEA3",
+  "alt": [
+   "GET_PICKUP_OBJECT",
+   "DOES_PICKUP_EXIST"
+  ]
+ },
+ "0xa66420": {
+  "name": "_0x616093EC6B139DD9__guess",
+  "conf": "interp",
+  "proto": "void _0x616093EC6B139DD9(Player player, Hash pickupHash, BOOL p2)",
+  "hash": "0x616093EC6B139DD9",
+  "alt": [
+   "SET_TEAM_PICKUP_OBJECT",
+   "_0x92AEFB5F6E294023"
+  ]
+ },
+ "0xa664d0": {
+  "name": "_0x0378C08504160D0D__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x0378C08504160D0D(Any p0)",
+  "hash": "0x0378C08504160D0D",
+  "alt": [
+   "GET_PICKUP_OBJECT",
+   "DOES_PICKUP_OBJECT_EXIST"
+  ]
+ },
+ "0xa66580": {
+  "name": "SET_TEAM_PICKUP_OBJECT__guess",
+  "conf": "interp",
+  "proto": "void SET_TEAM_PICKUP_OBJECT(Object object, Any p1, BOOL p2)",
+  "hash": "0x53E0DF1A2A3CF0CA",
+  "alt": [
+   "_0x92AEFB5F6E294023",
+   "_0x616093EC6B139DD9"
+  ]
+ },
+ "0xa66c00": {
+  "name": "_0xF92099527DB8E2A7__guess",
+  "conf": "interp",
+  "proto": "void _0xF92099527DB8E2A7(Any p0, Any p1)",
+  "hash": "0xF92099527DB8E2A7",
+  "alt": [
+   "_0xB2D0BDE54F0E8E5A",
+   "_SET_OBJECT_TEXTURE_VARIANT"
+  ]
+ },
+ "0xa66cd0": {
+  "name": "_0xF92099527DB8E2A7__guess_2",
+  "conf": "interp",
+  "proto": "void _0xF92099527DB8E2A7(Any p0, Any p1)",
+  "hash": "0xF92099527DB8E2A7",
+  "alt": [
+   "_0xB2D0BDE54F0E8E5A",
+   "_SET_OBJECT_TEXTURE_VARIANT"
+  ]
+ },
+ "0xa670c0": {
+  "name": "SET_OBJECT_TINT_INDEX",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0xa6a450": {
+  "name": "IS_CONTROL_PRESSED",
+  "conf": "exact",
+  "proto": "BOOL IS_CONTROL_PRESSED(int inputGroup, int control)",
+  "hash": "0xF3A21BCD95725A4A",
+  "alt": null
+ },
+ "0xa6a530": {
+  "name": "IS_CONTROL_JUST_PRESSED",
+  "conf": "exact",
+  "proto": "BOOL IS_CONTROL_JUST_PRESSED(int inputGroup, int control)",
+  "hash": "0x580417101DDB492F",
+  "alt": null
+ },
+ "0xa6a720": {
+  "name": "GET_CONTROL_NORMAL",
+  "conf": "exact",
+  "proto": "float GET_CONTROL_NORMAL(int inputGroup, int control)",
+  "hash": "0xEC3C9B8D5327B563",
+  "alt": null
+ },
+ "0xa6a880": {
+  "name": "IS_DISABLED_CONTROL_PRESSED",
+  "conf": "exact",
+  "proto": "BOOL IS_DISABLED_CONTROL_PRESSED(int inputGroup, int control)",
+  "hash": "0xE2587F8CBBD87B1D",
+  "alt": null
+ },
+ "0xa6a9c0": {
+  "name": "IS_DISABLED_CONTROL_JUST_PRESSED",
+  "conf": "exact",
+  "proto": "BOOL IS_DISABLED_CONTROL_JUST_PRESSED(int inputGroup, int control)",
+  "hash": "0x91AEF906BCA88877",
+  "alt": null
+ },
+ "0xa6ab00": {
+  "name": "GET_DISABLED_CONTROL_NORMAL",
+  "conf": "exact",
+  "proto": "float GET_DISABLED_CONTROL_NORMAL(int inputGroup, int control)",
+  "hash": "0x11E65974A982637C",
+  "alt": null
+ },
+ "0xa6b1d0": {
+  "name": "SET_INPUT_EXCLUSIVE",
+  "conf": "exact",
+  "proto": "void SET_INPUT_EXCLUSIVE(int inputGroup, int control)",
+  "hash": "0xEDE476E5EE29EDB1",
+  "alt": null
+ },
+ "0xa6b220": {
+  "name": "DISABLE_CONTROL_ACTION",
+  "conf": "exact",
+  "proto": "void DISABLE_CONTROL_ACTION(int inputGroup, int control, BOOL disable)",
+  "hash": "0xFE99B66D079CF6BC",
+  "alt": null
+ },
+ "0xa6b2b0": {
+  "name": "ENABLE_CONTROL_ACTION__guess",
+  "conf": "interp",
+  "proto": "void ENABLE_CONTROL_ACTION(int inputGroup, int control, BOOL enable)",
+  "hash": "0x351220255D64C155",
+  "alt": [
+   "ADD_NAVMESH_REQUIRED_REGION"
+  ]
+ },
+ "0xa6b390": {
+  "name": "ENABLE_ALL_CONTROL_ACTIONS__guess",
+  "conf": "interp",
+  "proto": "void ENABLE_ALL_CONTROL_ACTIONS(int inputGroup)",
+  "hash": "0xA5FFE9B05F199DE7",
+  "alt": [
+   "_0x3D42B92563939375",
+   "DISABLE_ALL_CONTROL_ACTIONS"
+  ]
+ },
+ "0xa70110": {
+  "name": "_0x228E5C6AD4D74BFD__guess",
+  "conf": "interp",
+  "proto": "void _0x228E5C6AD4D74BFD(BOOL p0)",
+  "hash": "0x228E5C6AD4D74BFD",
+  "alt": [
+   "_0x0B919E1FB47CC4E0",
+   "_GET_IS_SLOW_ROAD_FLAG"
+  ]
+ },
+ "0xa8fc40": {
+  "name": "DELETE_PED",
+  "conf": "exact",
+  "proto": "void DELETE_PED(Ped* ped)",
+  "hash": "0x9614299DCB53E54B",
+  "alt": null
+ },
+ "0xa8fc50": {
+  "name": "CLONE_PED",
+  "conf": "exact",
+  "proto": "Ped CLONE_PED(Ped ped, float heading, BOOL isNetwork, BOOL thisScriptCheck)",
+  "hash": "0xEF29A16337FACADB",
+  "alt": null
+ },
+ "0xa8fe30": {
+  "name": "IS_PED_IN_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_IN_VEHICLE(Ped ped, Vehicle vehicle, BOOL atGetIn)",
+  "hash": "0xA3EE4A07279BB9DB",
+  "alt": []
+ },
+ "0xa8ff40": {
+  "name": "IS_PED_IN_ANY_VEHICLE",
+  "conf": "exact",
+  "proto": "BOOL IS_PED_IN_ANY_VEHICLE(Ped ped, BOOL atGetIn)",
+  "hash": "0x997ABD671D25CA0B",
+  "alt": null
+ },
+ "0xa90140": {
+  "name": "IS_PED_DEAD_OR_DYING__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_DEAD_OR_DYING(Ped ped, BOOL p1)",
+  "hash": "0x3317DEDB88C95038",
+  "alt": []
+ },
+ "0xa902c0": {
+  "name": "IS_PED_A_PLAYER",
+  "conf": "exact",
+  "proto": "BOOL IS_PED_A_PLAYER(Ped ped)",
+  "hash": "0x12534C348C6CB68B",
+  "alt": null
+ },
+ "0xa905e0": {
+  "name": "IS_PED_SHOOTING",
+  "conf": "exact",
+  "proto": "BOOL IS_PED_SHOOTING(Ped ped)",
+  "hash": "0x34616828CD07F1A1",
+  "alt": null
+ },
+ "0xa90850": {
+  "name": "ADD_ARMOUR_TO_PED__guess",
+  "conf": "interp",
+  "proto": "void ADD_ARMOUR_TO_PED(Ped ped, int amount)",
+  "hash": "0x5BA652A0CD14DF2F",
+  "alt": [
+   "EXPLODE_PED_HEAD",
+   "IS_PED_MODEL"
+  ]
+ },
+ "0xa90930": {
+  "name": "SET_PED_ARMOUR",
+  "conf": "exact",
+  "proto": "void SET_PED_ARMOUR(Ped ped, int amount)",
+  "hash": "0xCEA04D83135264CC",
+  "alt": null
+ },
+ "0xa90a10": {
+  "name": "SET_PED_INTO_VEHICLE",
+  "conf": "exact",
+  "proto": "void SET_PED_INTO_VEHICLE(Ped ped, Vehicle vehicle, int seatIndex)",
+  "hash": "0xF75B0D629E1C063D",
+  "alt": null
+ },
+ "0xa90a90": {
+  "name": "CAN_CREATE_RANDOM_PED__guess",
+  "conf": "interp",
+  "proto": "BOOL CAN_CREATE_RANDOM_PED(BOOL unk)",
+  "hash": "0x3E8349C08E4B82E4",
+  "alt": [
+   "SET_PED_MOVE_ANIMS_BLEND_OUT"
+  ]
+ },
+ "0xa90e80": {
+  "name": "GET_VEHICLE_PED_IS_IN",
+  "conf": "exact",
+  "proto": "Vehicle GET_VEHICLE_PED_IS_IN(Ped ped, BOOL lastVehicle)",
+  "hash": "0x9A9112A0FE9A4713",
+  "alt": null
+ },
+ "0xa913c0": {
+  "name": "IS_PED_SITTING_IN_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_SITTING_IN_VEHICLE(Ped ped, Vehicle vehicle)",
+  "hash": "0xA808AA1D79230FC2",
+  "alt": [
+   "_0xAFC976FD0580C7B3",
+   "SET_PED_DIES_IN_WATER"
+  ]
+ },
+ "0xa91be0": {
+  "name": "SET_PED_CAN_BE_TARGETTED",
+  "conf": "exact",
+  "proto": "void SET_PED_CAN_BE_TARGETTED(Ped ped, BOOL toggle)",
+  "hash": "0x63F58F7C80513AAD",
+  "alt": null
+ },
+ "0xa91cc0": {
+  "name": "SET_PED_CAN_BE_TARGETTED_BY_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_CAN_BE_TARGETTED_BY_PLAYER(Ped ped, Player player, BOOL toggle)",
+  "hash": "0x66B57B72E0836A76",
+  "alt": [
+   "SET_PED_CAN_BE_TARGETTED_BY_TEAM"
+  ]
+ },
+ "0xa91ed0": {
+  "name": "IS_PED_IN_PARACHUTE_FREE_FALL__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_IN_PARACHUTE_FREE_FALL(Ped ped)",
+  "hash": "0x7DCE8BDA0F1C1200",
+  "alt": [
+   "FORCE_PED_TO_OPEN_PARACHUTE",
+   "IS_PED_IN_ANY_POLICE_VEHICLE"
+  ]
+ },
+ "0xa92310": {
+  "name": "GET_PED_PARACHUTE_STATE",
+  "conf": "exact",
+  "proto": "int GET_PED_PARACHUTE_STATE(Ped ped)",
+  "hash": "0x79CFD9827CC979B6",
+  "alt": null
+ },
+ "0xa92e50": {
+  "name": "SET_PED_AS_GROUP_MEMBER",
+  "conf": "exact",
+  "proto": "void SET_PED_AS_GROUP_MEMBER(Ped ped, int groupId)",
+  "hash": "0x9F3480FE65DB31B5",
+  "alt": null
+ },
+ "0xa92e90": {
+  "name": "REMOVE_PED_FROM_GROUP",
+  "conf": "exact",
+  "proto": "void REMOVE_PED_FROM_GROUP(Ped ped)",
+  "hash": "0xED74007FFB146BC2",
+  "alt": null
+ },
+ "0xa92ea0": {
+  "name": "IS_PED_GROUP_MEMBER__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_GROUP_MEMBER(Ped ped, int groupId)",
+  "hash": "0x9BB01E3834671191",
+  "alt": [
+   "SET_GROUP_SEPARATION_RANGE",
+   "SET_PED_MIN_GROUND_TIME_FOR_STUNGUN"
+  ]
+ },
+ "0xa93880": {
+  "name": "SET_PED_RELATIONSHIP_GROUP_HASH",
+  "conf": "exact",
+  "proto": "void SET_PED_RELATIONSHIP_GROUP_HASH(Ped ped, Hash hash)",
+  "hash": "0xC80A74AC829DDD92",
+  "alt": null
+ },
+ "0xa93a00": {
+  "name": "GET_RELATIONSHIP_BETWEEN_PEDS__guess",
+  "conf": "interp",
+  "proto": "int GET_RELATIONSHIP_BETWEEN_PEDS(Ped ped1, Ped ped2)",
+  "hash": "0xEBA5AD3A0EAF7121",
+  "alt": [
+   "ADD_RELATIONSHIP_GROUP"
+  ]
+ },
+ "0xa93b10": {
+  "name": "GET_PED_RELATIONSHIP_GROUP_HASH",
+  "conf": "exact",
+  "proto": "Hash GET_PED_RELATIONSHIP_GROUP_HASH(Ped ped)",
+  "hash": "0x7DBDD04862D95F04",
+  "alt": null
+ },
+ "0xa94710": {
+  "name": "SET_PED_NEVER_LEAVES_GROUP",
+  "conf": "exact",
+  "proto": "void SET_PED_NEVER_LEAVES_GROUP(Ped ped, BOOL toggle)",
+  "hash": "0x3DBFC55D5C9BB447",
+  "alt": null
+ },
+ "0xa94b00": {
+  "name": "SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE",
+  "conf": "exact",
+  "proto": "void SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE(Ped ped, int state)",
+  "hash": "0x7A6535691B477C48",
+  "alt": null
+ },
+ "0xa94db0": {
+  "name": "SET_PED_KEEP_TASK__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_KEEP_TASK(Ped ped, BOOL toggle)",
+  "hash": "0x971D38760FBC02EF",
+  "alt": [
+   "_0x49E50BDB8BA4DAB2",
+   "GET_PED_AS_GROUP_MEMBER"
+  ]
+ },
+ "0xa95020": {
+  "name": "SET_CREATE_RANDOM_COPS__guess",
+  "conf": "interp",
+  "proto": "void SET_CREATE_RANDOM_COPS(BOOL toggle)",
+  "hash": "0x102E68B2024D536D",
+  "alt": [
+   "SET_CREATE_RANDOM_COPS_NOT_ON_SCENARIOS",
+   "SET_CREATE_RANDOM_COPS_ON_SCENARIOS"
+  ]
+ },
+ "0xa950b0": {
+  "name": "SET_PED_AS_ENEMY__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_AS_ENEMY(Ped ped, BOOL toggle)",
+  "hash": "0x02A0C9720B854BFA",
+  "alt": [
+   "SET_PED_DIES_IN_VEHICLE",
+   "SET_ENABLE_HANDCUFFS"
+  ]
+ },
+ "0xa951f0": {
+  "name": "IS_PED_GETTING_INTO_A_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_GETTING_INTO_A_VEHICLE(Ped ped)",
+  "hash": "0xBB062B2B5722478E",
+  "alt": [
+   "IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE",
+   "IS_PED_IN_ANY_TRAIN"
+  ]
+ },
+ "0xa95db0": {
+  "name": "GET_PED_DRAWABLE_VARIATION",
+  "conf": "exact",
+  "proto": "int GET_PED_DRAWABLE_VARIATION(Ped ped, int componentId)",
+  "hash": "0x67F3780DD425D4FC",
+  "alt": null
+ },
+ "0xa95e20": {
+  "name": "GET_NUMBER_OF_PED_DRAWABLE_VARIATIONS__guess",
+  "conf": "interp",
+  "proto": "int GET_NUMBER_OF_PED_DRAWABLE_VARIATIONS(Ped ped, int componentId)",
+  "hash": "0x27561561732A7842",
+  "alt": []
+ },
+ "0xa95e50": {
+  "name": "GET_PED_TEXTURE_VARIATION",
+  "conf": "exact",
+  "proto": "int GET_PED_TEXTURE_VARIATION(Ped ped, int componentId)",
+  "hash": "0x04A355E041E004E6",
+  "alt": null
+ },
+ "0xa95ec0": {
+  "name": "GET_NUMBER_OF_PED_TEXTURE_VARIATIONS__guess",
+  "conf": "interp",
+  "proto": "int GET_NUMBER_OF_PED_TEXTURE_VARIATIONS(Ped ped, int componentId, int drawableId)",
+  "hash": "0x8F7156A3142A6BAD",
+  "alt": []
+ },
+ "0xa95ef0": {
+  "name": "GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS",
+  "conf": "exact",
+  "proto": "int GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS(Ped ped, int propId)",
+  "hash": "0x5FAF9754E789FB47",
+  "alt": null
+ },
+ "0xa95f20": {
+  "name": "GET_NUMBER_OF_PED_PROP_TEXTURE_VARIATIONS",
+  "conf": "exact",
+  "proto": "int GET_NUMBER_OF_PED_PROP_TEXTURE_VARIATIONS(Ped ped, int propId, int drawableId)",
+  "hash": "0xA6E7F1CEB523E171",
+  "alt": null
+ },
+ "0xa960a0": {
+  "name": "SET_PED_COMPONENT_VARIATION",
+  "conf": "exact",
+  "proto": "void SET_PED_COMPONENT_VARIATION(Ped ped, int componentId, int drawableId, int textureId, int paletteId)",
+  "hash": "0x262B14F48D29DE80",
+  "alt": null
+ },
+ "0xa96160": {
+  "name": "SET_PED_RANDOM_COMPONENT_VARIATION__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_RANDOM_COMPONENT_VARIATION(Ped ped, BOOL p1)",
+  "hash": "0xC8A9481A01E63C28",
+  "alt": [
+   "_GET_PED_HEAD_BLEND_DATA",
+   "_SET_PED_EYE_COLOR"
+  ]
+ },
+ "0xa962b0": {
+  "name": "SET_PED_DEFAULT_COMPONENT_VARIATION__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_DEFAULT_COMPONENT_VARIATION(Ped ped)",
+  "hash": "0x45EEE61580806D63",
+  "alt": [
+   "SET_PED_RANDOM_PROPS",
+   "_GET_NUM_HEAD_OVERLAY_VALUES"
+  ]
+ },
+ "0xa973f0": {
+  "name": "GET_PED_PROP_INDEX",
+  "conf": "exact",
+  "proto": "int GET_PED_PROP_INDEX(Ped ped, int componentId)",
+  "hash": "0x898CC20EA75BACD8",
+  "alt": null
+ },
+ "0xa97450": {
+  "name": "SET_PED_PROP_INDEX",
+  "conf": "exact",
+  "proto": "void SET_PED_PROP_INDEX(Ped ped, int componentId, int drawableId, int TextureId, BOOL attach)",
+  "hash": "0x93376B65A266EB5F",
+  "alt": null
+ },
+ "0xa97520": {
+  "name": "CLEAR_PED_PROP",
+  "conf": "exact",
+  "proto": "void CLEAR_PED_PROP(Ped ped, int propId)",
+  "hash": "0x0943E5B8E078E76E",
+  "alt": null
+ },
+ "0xa97660": {
+  "name": "GET_PED_PROP_TEXTURE_INDEX",
+  "conf": "exact",
+  "proto": "int GET_PED_PROP_TEXTURE_INDEX(Ped ped, int componentId)",
+  "hash": "0xE131A28626F81AB2",
+  "alt": null
+ },
+ "0xa97810": {
+  "name": "SET_BLOCKING_OF_NON_TEMPORARY_EVENTS",
+  "conf": "exact",
+  "proto": "void SET_BLOCKING_OF_NON_TEMPORARY_EVENTS(Ped ped, BOOL toggle)",
+  "hash": "0x9F8AA94D6D97DBF4",
+  "alt": null
+ },
+ "0xa978d0": {
+  "name": "REGISTER_TARGET__guess",
+  "conf": "interp",
+  "proto": "void REGISTER_TARGET(Ped ped, Ped target)",
+  "hash": "0x2F25D9AEFA34FBA2",
+  "alt": [
+   "REGISTER_HATED_TARGETS_AROUND_PED",
+   "_0xDED5AF5A0EA4B297"
+  ]
+ },
+ "0xa97e30": {
+  "name": "SET_PED_TO_RAGDOLL__guess",
+  "conf": "interp",
+  "proto": "BOOL SET_PED_TO_RAGDOLL(Ped ped, int time1, int time2, int ragdollType, BOOL p4, BOOL p5, BOOL p6)",
+  "hash": "0xAE99FB955581844A",
+  "alt": []
+ },
+ "0xa97ee0": {
+  "name": "SET_PED_RAGDOLL_ON_COLLISION__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_RAGDOLL_ON_COLLISION(Ped ped, BOOL toggle)",
+  "hash": "0xF0A4F1BBF4FA7497",
+  "alt": []
+ },
+ "0xa980f0": {
+  "name": "SET_PED_CAN_RAGDOLL",
+  "conf": "exact",
+  "proto": "void SET_PED_CAN_RAGDOLL(Ped ped, BOOL toggle)",
+  "hash": "0xB128377056A54E2A",
+  "alt": null
+ },
+ "0xa98ab0": {
+  "name": "RESET_PED_VISIBLE_DAMAGE",
+  "conf": "exact",
+  "proto": "void RESET_PED_VISIBLE_DAMAGE(Ped ped)",
+  "hash": "0x3AC1F7B898F30C05",
+  "alt": null
+ },
+ "0xa990e0": {
+  "name": "CLEAR_PED_BLOOD_DAMAGE",
+  "conf": "exact",
+  "proto": "void CLEAR_PED_BLOOD_DAMAGE(Ped ped)",
+  "hash": "0x8FE22675A5A45817",
+  "alt": null
+ },
+ "0xa993c0": {
+  "name": "CLEAR_PED_WETNESS",
+  "conf": "exact",
+  "proto": "void CLEAR_PED_WETNESS(Ped ped)",
+  "hash": "0x9C720776DAA43E7E",
+  "alt": null
+ },
+ "0xa995d0": {
+  "name": "ADD_PED_DECORATION_FROM_HASHES",
+  "conf": "exact",
+  "proto": null,
+  "hash": null,
+  "alt": null
+ },
+ "0xa99730": {
+  "name": "_GET_TATTOO_ZONE__guess",
+  "conf": "interp",
+  "proto": "int _GET_TATTOO_ZONE(Hash collection, Hash overlay)",
+  "hash": "0x9FD452BFBE7A7A8B",
+  "alt": [
+   "SET_PED_SWEAT"
+  ]
+ },
+ "0xa997e0": {
+  "name": "CLEAR_PED_DECORATIONS__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_PED_DECORATIONS(Ped ped)",
+  "hash": "0x0E5173C163976E38",
+  "alt": [
+   "_CLEAR_PED_FACIAL_DECORATIONS",
+   "WAS_PED_SKELETON_UPDATED"
+  ]
+ },
+ "0xa9a7f0": {
+  "name": "SET_PED_CONFIG_FLAG",
+  "conf": "exact",
+  "proto": "void SET_PED_CONFIG_FLAG(Ped ped, int flagId, BOOL value)",
+  "hash": "0x1913FE4CBF41C463",
+  "alt": null
+ },
+ "0xa9acf0": {
+  "name": "SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT",
+  "conf": "exact",
+  "proto": "void SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT(Ped ped, BOOL toggle)",
+  "hash": "0xDF993EE5E90ABA25",
+  "alt": null
+ },
+ "0xa9b430": {
+  "name": "SET_PED_CAN_SWITCH_WEAPON",
+  "conf": "exact",
+  "proto": "void SET_PED_CAN_SWITCH_WEAPON(Ped ped, BOOL toggle)",
+  "hash": "0xED7F7EFE9FABF340",
+  "alt": null
+ },
+ "0xa9b5d0": {
+  "name": "SET_PED_COMBAT_MOVEMENT__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_COMBAT_MOVEMENT(Ped ped, int combatMovement)",
+  "hash": "0x4D9CA1009AFBD057",
+  "alt": [
+   "SET_SCRIPTED_ANIM_SEAT_OFFSET",
+   "_0x1A330D297AAC6BC1"
+  ]
+ },
+ "0xa9b680": {
+  "name": "SET_PED_COMBAT_ABILITY",
+  "conf": "exact",
+  "proto": "void SET_PED_COMBAT_ABILITY(Ped ped, int p1)",
+  "hash": "0xC7622C0D36B2FDA8",
+  "alt": null
+ },
+ "0xa9b6d0": {
+  "name": "SET_PED_COMBAT_RANGE__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_COMBAT_RANGE(Ped ped, int p1)",
+  "hash": "0x3C606747B23E497B",
+  "alt": [
+   "SET_PED_TARGET_LOSS_RESPONSE",
+   "SET_PED_COWER_HASH"
+  ]
+ },
+ "0xa9b780": {
+  "name": "SET_PED_COMBAT_ATTRIBUTES__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_COMBAT_ATTRIBUTES(Ped ped, int attributeIndex, BOOL enabled)",
+  "hash": "0x9F7794730795E019",
+  "alt": [
+   "SET_PED_FLEE_ATTRIBUTES",
+   "_0x2208438012482A1A"
+  ]
+ },
+ "0xa9d220": {
+  "name": "GET_PED_NEARBY_VEHICLES__guess",
+  "conf": "interp",
+  "proto": "int GET_PED_NEARBY_VEHICLES(Ped ped, int* sizeAndVehs)",
+  "hash": "0xCFF869CBFA210D82",
+  "alt": [
+   "_0x46B05BCAE43856B0",
+   "SET_PED_MOVE_RATE_OVERRIDE"
+  ]
+ },
+ "0xa9d250": {
+  "name": "GET_PED_NEARBY_PEDS",
+  "conf": "exact",
+  "proto": "int GET_PED_NEARBY_PEDS(Ped ped, int* sizeAndPeds, int ignore)",
+  "hash": "0x23F8F5FC7E8C4A6B",
+  "alt": null
+ },
+ "0xaa9310": {
+  "name": "GET_PLAYER_PED",
+  "conf": "exact",
+  "proto": "Ped GET_PLAYER_PED(Player playerid)",
+  "hash": "0x43A66C31C68491C0",
+  "alt": null
+ },
+ "0xaa93a0": {
+  "name": "SET_PLAYER_MODEL",
+  "conf": "exact",
+  "proto": "void SET_PLAYER_MODEL(Player player, Hash model)",
+  "hash": "0x00A1CADD00108836",
+  "alt": null
+ },
+ "0xaa95b0": {
+  "name": "GET_PLAYER_NAME",
+  "conf": "exact",
+  "proto": "char* GET_PLAYER_NAME(Player player)",
+  "hash": "0x6D0DE6A7B5DA71F8",
+  "alt": null
+ },
+ "0xaa97a0": {
+  "name": "SET_PLAYER_WANTED_LEVEL__guess",
+  "conf": "interp",
+  "proto": "void SET_PLAYER_WANTED_LEVEL(Player player, int wantedLevel, BOOL disableNoMission)",
+  "hash": "0x39FF19C64EF7DA5B",
+  "alt": [
+   "SET_PLAYER_WANTED_LEVEL_NO_DROP"
+  ]
+ },
+ "0xaa9880": {
+  "name": "SET_PLAYER_WANTED_LEVEL_NOW",
+  "conf": "exact",
+  "proto": "void SET_PLAYER_WANTED_LEVEL_NOW(Player player, BOOL p1)",
+  "hash": "0xE0A7D1E497FFCD6F",
+  "alt": null
+ },
+ "0xaa9a80": {
+  "name": "SET_DISPATCH_COPS_FOR_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void SET_DISPATCH_COPS_FOR_PLAYER(Player player, BOOL toggle)",
+  "hash": "0xDB172424876553F4",
+  "alt": [
+   "IS_PLAYER_WANTED_LEVEL_GREATER"
+  ]
+ },
+ "0xaa9b40": {
+  "name": "CLEAR_PLAYER_WANTED_LEVEL",
+  "conf": "exact",
+  "proto": "void CLEAR_PLAYER_WANTED_LEVEL(Player player)",
+  "hash": "0xB302540597885499",
+  "alt": null
+ },
+ "0xaa9be0": {
+  "name": "IS_PLAYER_DEAD__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PLAYER_DEAD(Player player)",
+  "hash": "0x424D4687FA1E5652",
+  "alt": [
+   "IS_PLAYER_PRESSING_HORN"
+  ]
+ },
+ "0xaa9c60": {
+  "name": "SET_PLAYER_CONTROL__guess",
+  "conf": "interp",
+  "proto": "void SET_PLAYER_CONTROL(Player player, BOOL toggle, int flags)",
+  "hash": "0x8D32347D6D4C40A2",
+  "alt": []
+ },
+ "0xaa9c80": {
+  "name": "GET_PLAYER_WANTED_LEVEL",
+  "conf": "exact",
+  "proto": "int GET_PLAYER_WANTED_LEVEL(Player player)",
+  "hash": "0xE28E54788CE8F12D",
+  "alt": null
+ },
+ "0xaa9cd0": {
+  "name": "SET_MAX_WANTED_LEVEL__guess",
+  "conf": "interp",
+  "proto": "void SET_MAX_WANTED_LEVEL(int maxWantedLevel)",
+  "hash": "0xAA5F02DB48D704B9",
+  "alt": [
+   "SET_POLICE_RADAR_BLIPS"
+  ]
+ },
+ "0xaa9d10": {
+  "name": "SET_POLICE_IGNORE_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void SET_POLICE_IGNORE_PLAYER(Player player, BOOL toggle)",
+  "hash": "0x32C62AA929C2DA6A",
+  "alt": []
+ },
+ "0xaaa5d0": {
+  "name": "GET_PLAYER_TARGET_ENTITY__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_PLAYER_TARGET_ENTITY(Player player, Entity* entity)",
+  "hash": "0x13EDE1A5DBF797C9",
+  "alt": [
+   "IS_PLAYER_TARGETTING_ENTITY",
+   "_SWITCH_CRIME_TYPE"
+  ]
+ },
+ "0xaaa630": {
+  "name": "IS_PLAYER_FREE_AIMING",
+  "conf": "exact",
+  "proto": "BOOL IS_PLAYER_FREE_AIMING(Player player)",
+  "hash": "0x2E397FD2ECD37C87",
+  "alt": null
+ },
+ "0xaaa730": {
+  "name": "GET_ENTITY_PLAYER_IS_FREE_AIMING_AT",
+  "conf": "exact",
+  "proto": "BOOL GET_ENTITY_PLAYER_IS_FREE_AIMING_AT(Player player, Entity* entity)",
+  "hash": "0x2975C866E6713290",
+  "alt": null
+ },
+ "0xaaabb0": {
+  "name": "GET_PLAYER_GROUP",
+  "conf": "exact",
+  "proto": "int GET_PLAYER_GROUP(Player player)",
+  "hash": "0x0D127585F77030AF",
+  "alt": null
+ },
+ "0xaaae00": {
+  "name": "GET_PLAYERS_LAST_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "Vehicle GET_PLAYERS_LAST_VEHICLE()",
+  "hash": "0xB6997A7EB3F5C8C0",
+  "alt": [
+   "GET_PLAYER_INDEX",
+   "_IS_PLAYER_CAM_CONTROL_DISABLED"
+  ]
+ },
+ "0xaaafc0": {
+  "name": "PLAYER_ID",
+  "conf": "exact",
+  "proto": "Player PLAYER_ID()",
+  "hash": "0x4F8644AF03D0E0D6",
+  "alt": null
+ },
+ "0xaab000": {
+  "name": "PLAYER_PED_ID",
+  "conf": "exact",
+  "proto": "Ped PLAYER_PED_ID()",
+  "hash": "0xD80958FC74E988A6",
+  "alt": null
+ },
+ "0xaab040": {
+  "name": "NETWORK_PLAYER_ID_TO_INT__guess",
+  "conf": "interp",
+  "proto": "int NETWORK_PLAYER_ID_TO_INT()",
+  "hash": "0xEE68096F9F37341E",
+  "alt": [
+   "GET_CAUSE_OF_MOST_RECENT_FORCE_CLEANUP",
+   "IS_PLAYER_ONLINE"
+  ]
+ },
+ "0xaab320": {
+  "name": "SET_PLAYER_INVINCIBLE",
+  "conf": "exact",
+  "proto": "void SET_PLAYER_INVINCIBLE(Player player, BOOL toggle)",
+  "hash": "0x239528EACDC3E7DE",
+  "alt": null
+ },
+ "0xaab3a0": {
+  "name": "GET_PLAYER_INVINCIBLE__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_PLAYER_INVINCIBLE(Player player)",
+  "hash": "0xB721981B2B939E07",
+  "alt": [
+   "SET_PLAYER_TARGETING_MODE",
+   "_0x5702B917B99DB1CD"
+  ]
+ },
+ "0xaaba20": {
+  "name": "DISABLE_PLAYER_FIRING__guess",
+  "conf": "interp",
+  "proto": "void DISABLE_PLAYER_FIRING(Player player, BOOL toggle)",
+  "hash": "0x5E6CC07646BBEAB8",
+  "alt": [
+   "SET_PLAYER_FORCE_SKIP_AIM_INTRO",
+   "SET_PLAYER_FORCED_ZOOM"
+  ]
+ },
+ "0xaabad0": {
+  "name": "SET_DISABLE_AMBIENT_MELEE_MOVE__guess",
+  "conf": "interp",
+  "proto": "void SET_DISABLE_AMBIENT_MELEE_MOVE(Player player, BOOL toggle)",
+  "hash": "0x2E8AABFA40A84F8C",
+  "alt": [
+   "SET_PLAYER_MAX_ARMOUR",
+   "DISABLE_PLAYER_FIRING"
+  ]
+ },
+ "0xaabb90": {
+  "name": "SET_PLAYER_MAX_ARMOUR__guess",
+  "conf": "interp",
+  "proto": "void SET_PLAYER_MAX_ARMOUR(Player player, int value)",
+  "hash": "0x77DFCCF5948B8C71",
+  "alt": [
+   "SET_DISABLE_AMBIENT_MELEE_MOVE",
+   "DISABLE_PLAYER_FIRING"
+  ]
+ },
+ "0xaabf50": {
+  "name": "SPECIAL_ABILITY_CHARGE_CONTINUOUS__guess",
+  "conf": "interp",
+  "proto": "void SPECIAL_ABILITY_CHARGE_CONTINUOUS(Player player, Ped p2)",
+  "hash": "0xED481732DFF7E997",
+  "alt": [
+   "SPECIAL_ABILITY_CHARGE_ABSOLUTE",
+   "SPECIAL_ABILITY_CHARGE_LARGE"
+  ]
+ },
+ "0xaac060": {
+  "name": "SPECIAL_ABILITY_FILL_METER",
+  "conf": "exact",
+  "proto": "void SPECIAL_ABILITY_FILL_METER(Player player, BOOL p1)",
+  "hash": "0x3DACA8DDC6FD4980",
+  "alt": null
+ },
+ "0xaac180": {
+  "name": "SPECIAL_ABILITY_DEPLETE_METER__guess",
+  "conf": "interp",
+  "proto": "void SPECIAL_ABILITY_DEPLETE_METER(Player player, BOOL p1)",
+  "hash": "0x1D506DBBBC51E64B",
+  "alt": [
+   "ENABLE_SPECIAL_ABILITY",
+   "_0xF10B44FD479D69F3"
+  ]
+ },
+ "0xaac2b0": {
+  "name": "IS_SPECIAL_ABILITY_ENABLED__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_SPECIAL_ABILITY_ENABLED(Player player)",
+  "hash": "0xB1D200FE26AEF3CB",
+  "alt": [
+   "SET_SPECIAL_ABILITY_MULTIPLIER",
+   "ENABLE_SPECIAL_ABILITY"
+  ]
+ },
+ "0xaac3b0": {
+  "name": "_0xF10B44FD479D69F3__guess",
+  "conf": "interp",
+  "proto": "BOOL _0xF10B44FD479D69F3(Player player, int p1)",
+  "hash": "0xF10B44FD479D69F3",
+  "alt": [
+   "_0xDD2620B7B9D16FF1",
+   "ENABLE_SPECIAL_ABILITY"
+  ]
+ },
+ "0xaad2f0": {
+  "name": "_0x690A61A6D13583F6__guess",
+  "conf": "interp",
+  "proto": "BOOL _0x690A61A6D13583F6(Ped p0)",
+  "hash": "0x690A61A6D13583F6",
+  "alt": [
+   "_0x9EDD76E87D5D51BA",
+   "SET_PLAYER_CLOTH_PACKAGE_INDEX"
+  ]
+ },
+ "0xaad740": {
+  "name": "IS_PLAYER_RIDING_TRAIN__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PLAYER_RIDING_TRAIN(Player player)",
+  "hash": "0x4EC12697209F2196",
+  "alt": [
+   "HAS_PLAYER_LEFT_THE_WORLD",
+   "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE"
+  ]
+ },
+ "0xaad7f0": {
+  "name": "HAS_PLAYER_LEFT_THE_WORLD__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_PLAYER_LEFT_THE_WORLD(Player player)",
+  "hash": "0xD55DDFB47991A294",
+  "alt": [
+   "IS_PLAYER_RIDING_TRAIN",
+   "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE"
+  ]
+ },
+ "0xaad830": {
+  "name": "HAS_PLAYER_LEFT_THE_WORLD__guess_2",
+  "conf": "interp",
+  "proto": "BOOL HAS_PLAYER_LEFT_THE_WORLD(Player player)",
+  "hash": "0xD55DDFB47991A294",
+  "alt": [
+   "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE",
+   "IS_PLAYER_RIDING_TRAIN"
+  ]
+ },
+ "0xaad870": {
+  "name": "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE(Player player)",
+  "hash": "0x0F4CC924CF8C7B21",
+  "alt": [
+   "HAS_PLAYER_LEFT_THE_WORLD",
+   "CLEAR_PLAYER_PARACHUTE_MODEL_OVERRIDE"
+  ]
+ },
+ "0xaad8b0": {
+  "name": "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE__guess_2",
+  "conf": "interp",
+  "proto": "void CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE(Player player)",
+  "hash": "0x0F4CC924CF8C7B21",
+  "alt": [
+   "CLEAR_PLAYER_PARACHUTE_MODEL_OVERRIDE",
+   "HAS_PLAYER_LEFT_THE_WORLD"
+  ]
+ },
+ "0xaad930": {
+  "name": "CLEAR_PLAYER_PARACHUTE_MODEL_OVERRIDE__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_PLAYER_PARACHUTE_MODEL_OVERRIDE(Player player)",
+  "hash": "0x8753997EB5F6EE3F",
+  "alt": [
+   "CLEAR_PLAYER_PARACHUTE_VARIATION_OVERRIDE",
+   "CLEAR_PLAYER_PARACHUTE_PACK_MODEL_OVERRIDE"
+  ]
+ },
+ "0xaaf050": {
+  "name": "DESTROY_MOBILE_PHONE__guess",
+  "conf": "interp",
+  "proto": "void DESTROY_MOBILE_PHONE()",
+  "hash": "0x3BC861DF703E5097",
+  "alt": [
+   "CAN_PHONE_BE_SEEN_ON_SCREEN",
+   "_ACTIVATE_ROCKSTAR_EDITOR"
+  ]
+ },
+ "0xab0e40": {
+  "name": "REQUEST_SCRIPT",
+  "conf": "exact",
+  "proto": "void REQUEST_SCRIPT(char* scriptName)",
+  "hash": "0x6EB5F71AA68F2E8E",
+  "alt": null
+ },
+ "0xab0ec0": {
+  "name": "SET_SCRIPT_AS_NO_LONGER_NEEDED",
+  "conf": "exact",
+  "proto": "void SET_SCRIPT_AS_NO_LONGER_NEEDED(char* scriptName)",
+  "hash": "0xC90D2DCACD56184C",
+  "alt": null
+ },
+ "0xab0f20": {
+  "name": "HAS_SCRIPT_LOADED",
+  "conf": "exact",
+  "proto": "BOOL HAS_SCRIPT_LOADED(char* scriptName)",
+  "hash": "0xE6CC9F3BA0FB9EF1",
+  "alt": null
+ },
+ "0xab11f0": {
+  "name": "_DOES_SCRIPT_WITH_NAME_HASH_EXIST__guess",
+  "conf": "interp",
+  "proto": "BOOL _DOES_SCRIPT_WITH_NAME_HASH_EXIST(Hash scriptHash)",
+  "hash": "0xF86AA3C56BA31381",
+  "alt": [
+   "TERMINATE_THREAD",
+   "HAS_SCRIPT_WITH_NAME_HASH_LOADED"
+  ]
+ },
+ "0xab13c0": {
+  "name": "_GET_NUMBER_OF_INSTANCES_OF_SCRIPT_WITH_NAME_HASH__guess",
+  "conf": "interp",
+  "proto": "int _GET_NUMBER_OF_INSTANCES_OF_SCRIPT_WITH_NAME_HASH(Hash scriptHash)",
+  "hash": "0x2C83A9DA6BFFC4F9",
+  "alt": [
+   "_GET_NAME_OF_THREAD",
+   "IS_THREAD_ACTIVE"
+  ]
+ },
+ "0xab1410": {
+  "name": "GET_HASH_OF_THIS_SCRIPT_NAME__guess",
+  "conf": "interp",
+  "proto": "Hash GET_HASH_OF_THIS_SCRIPT_NAME()",
+  "hash": "0x8A1C8B1738FFE87E",
+  "alt": [
+   "SHUTDOWN_LOADING_SCREEN",
+   "_GET_NO_LOADING_SCREEN"
+  ]
+ },
+ "0xab1430": {
+  "name": "GET_NUMBER_OF_EVENTS__guess",
+  "conf": "interp",
+  "proto": "int GET_NUMBER_OF_EVENTS(int eventGroup)",
+  "hash": "0x5F92A689A06620AA",
+  "alt": [
+   "SET_NO_LOADING_SCREEN"
+  ]
+ },
+ "0xab14b0": {
+  "name": "GET_EVENT_AT_INDEX__guess",
+  "conf": "interp",
+  "proto": "int GET_EVENT_AT_INDEX(int eventGroup, int eventIndex)",
+  "hash": "0xD8F66A3A60C62153",
+  "alt": [
+   "GET_EVENT_EXISTS"
+  ]
+ },
+ "0xab14f0": {
+  "name": "GET_EVENT_DATA__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_EVENT_DATA(int eventGroup, int eventIndex, int* argStruct, int argStructSize)",
+  "hash": "0x2902843FCD2B2D79",
+  "alt": [
+   "TRIGGER_SCRIPT_EVENT"
+  ]
+ },
+ "0xab1540": {
+  "name": "GET_EVENT_DATA__guess_2",
+  "conf": "interp",
+  "proto": "BOOL GET_EVENT_DATA(int eventGroup, int eventIndex, int* argStruct, int argStructSize)",
+  "hash": "0x2902843FCD2B2D79",
+  "alt": [
+   "TRIGGER_SCRIPT_EVENT"
+  ]
+ },
+ "0xab34b0": {
+  "name": "GET_SHAPE_TEST_RESULT",
+  "conf": "exact",
+  "proto": "int GET_SHAPE_TEST_RESULT(int rayHandle, BOOL* hit, Vector3* endCoords, Vector3* surfaceNormal, Entity* entityHit)",
+  "hash": "0x3D87450E15D98694",
+  "alt": null
+ },
+ "0xacf0e0": {
+  "name": "STAT_LOAD_PENDING__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_LOAD_PENDING(Any p0)",
+  "hash": "0xA1750FFAFA181661",
+  "alt": [
+   "_0x5688585E6D563CD8",
+   "STAT_SAVE_PENDING"
+  ]
+ },
+ "0xacf150": {
+  "name": "STAT_DELETE_SLOT__guess",
+  "conf": "interp",
+  "proto": "Any STAT_DELETE_SLOT(Any p0)",
+  "hash": "0x49A49BED12794D70",
+  "alt": [
+   "STAT_LOAD_PENDING",
+   "_0x5688585E6D563CD8"
+  ]
+ },
+ "0xacf180": {
+  "name": "STAT_SAVE_PENDING_OR_REQUESTED__guess",
+  "conf": "interp",
+  "proto": "Any STAT_SAVE_PENDING_OR_REQUESTED()",
+  "hash": "0xBBB6AD006F1BBEA3",
+  "alt": [
+   "STAT_SAVE_PENDING",
+   "_0xECB41AC6AB754401"
+  ]
+ },
+ "0xacf1a0": {
+  "name": "STAT_SAVE_PENDING_OR_REQUESTED__guess_2",
+  "conf": "interp",
+  "proto": "Any STAT_SAVE_PENDING_OR_REQUESTED()",
+  "hash": "0xBBB6AD006F1BBEA3",
+  "alt": [
+   "STAT_SAVE_PENDING",
+   "_0xECB41AC6AB754401"
+  ]
+ },
+ "0xacf300": {
+  "name": "_0xF434A10BA01C37D0__guess",
+  "conf": "interp",
+  "proto": "void _0xF434A10BA01C37D0(BOOL p0)",
+  "hash": "0xF434A10BA01C37D0",
+  "alt": [
+   "_0x7E6946F68A38B74F",
+   "_0xE496A53BA5F50A56"
+  ]
+ },
+ "0xacf480": {
+  "name": "STAT_SAVE__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_SAVE(int p0, BOOL p1, int p2)",
+  "hash": "0xE07BCA305B82D2FD",
+  "alt": [
+   "_0x699E4A5C8C893A18",
+   "_0x8CC469AB4D349B7C"
+  ]
+ },
+ "0xacf4b0": {
+  "name": "STAT_SET_INT",
+  "conf": "exact",
+  "proto": "BOOL STAT_SET_INT(Hash statName, int value, BOOL save)",
+  "hash": "0xB3271D7AB655B441",
+  "alt": null
+ },
+ "0xacf520": {
+  "name": "STAT_SET_BOOL",
+  "conf": "exact",
+  "proto": "BOOL STAT_SET_BOOL(Hash statName, BOOL value, BOOL save)",
+  "hash": "0x4B33C4243DE0C432",
+  "alt": null
+ },
+ "0xacf5a0": {
+  "name": "STAT_SET_DATE__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_SET_DATE(Hash statName, Any* value, int numFields, BOOL save)",
+  "hash": "0x2C29BFB64F4FCBE4",
+  "alt": []
+ },
+ "0xacf710": {
+  "name": "STAT_GET_INT",
+  "conf": "exact",
+  "proto": "BOOL STAT_GET_INT(Hash statHash, int* outValue, int p2)",
+  "hash": "0x767FBC2AC802EF3D",
+  "alt": null
+ },
+ "0xacf7f0": {
+  "name": "STAT_GET_FLOAT__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_GET_FLOAT(Hash statHash, float* outValue, Any p2)",
+  "hash": "0xD7AE6C9C9C6AC54C",
+  "alt": [
+   "STAT_GET_BOOL",
+   "_0xBED9F5693F34ED17"
+  ]
+ },
+ "0xacf850": {
+  "name": "STAT_GET_DATE__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_GET_DATE(Hash statHash, Any* p1, Any p2, Any p3)",
+  "hash": "0x8B0FACEFC36C824B",
+  "alt": [
+   "_GET_PSTAT_BOOL_HASH",
+   "_GET_PSTAT_INT_HASH"
+  ]
+ },
+ "0xacfbc0": {
+  "name": "STAT_GET_LICENSE_PLATE__guess",
+  "conf": "interp",
+  "proto": "char* STAT_GET_LICENSE_PLATE(Hash statName)",
+  "hash": "0x5473D4195058B2E4",
+  "alt": [
+   "STAT_GET_USER_ID",
+   "_0x26D7399B9587FE89"
+  ]
+ },
+ "0xacfbe0": {
+  "name": "STAT_GET_LICENSE_PLATE__guess_2",
+  "conf": "interp",
+  "proto": "char* STAT_GET_LICENSE_PLATE(Hash statName)",
+  "hash": "0x5473D4195058B2E4",
+  "alt": [
+   "STAT_GET_USER_ID",
+   "_0x26D7399B9587FE89"
+  ]
+ },
+ "0xacfc00": {
+  "name": "STAT_GET_LICENSE_PLATE__guess_3",
+  "conf": "interp",
+  "proto": "char* STAT_GET_LICENSE_PLATE(Hash statName)",
+  "hash": "0x5473D4195058B2E4",
+  "alt": [
+   "STAT_GET_USER_ID",
+   "_0x26D7399B9587FE89"
+  ]
+ },
+ "0xacfeb0": {
+  "name": "STAT_GET_MASKED_INT__guess",
+  "conf": "interp",
+  "proto": "BOOL STAT_GET_MASKED_INT(Any p0, Any* p1, Any p2, Any p3, Any p4)",
+  "hash": "0x655185A06D9EEAAB",
+  "alt": [
+   "STAT_GET_POS",
+   "_GET_NGSTAT_BOOL_HASH"
+  ]
+ },
+ "0xacff90": {
+  "name": "_STAT_SET_PROFILE_SETTING__guess",
+  "conf": "interp",
+  "proto": "void _STAT_SET_PROFILE_SETTING(int profileSetting, int value)",
+  "hash": "0x68F01422BE1D838F",
+  "alt": [
+   "STAT_INCREMENT",
+   "STAT_SET_LICENSE_PLATE"
+  ]
+ },
+ "0xad0040": {
+  "name": "_STAT_SET_PROFILE_SETTING__guess_2",
+  "conf": "interp",
+  "proto": "void _STAT_SET_PROFILE_SETTING(int profileSetting, int value)",
+  "hash": "0x68F01422BE1D838F",
+  "alt": [
+   "STAT_INCREMENT",
+   "STAT_SET_LICENSE_PLATE"
+  ]
+ },
+ "0xad00f0": {
+  "name": "_0xBED9F5693F34ED17__guess",
+  "conf": "interp",
+  "proto": "BOOL _0xBED9F5693F34ED17(Hash statName, int p1, float* outValue)",
+  "hash": "0xBED9F5693F34ED17",
+  "alt": [
+   "STAT_GET_BOOL_MASKED",
+   "STAT_GET_BOOL"
+  ]
+ },
+ "0xad0140": {
+  "name": "_0xBED9F5693F34ED17__guess_2",
+  "conf": "interp",
+  "proto": "BOOL _0xBED9F5693F34ED17(Hash statName, int p1, float* outValue)",
+  "hash": "0xBED9F5693F34ED17",
+  "alt": [
+   "STAT_GET_BOOL_MASKED",
+   "PLAYSTATS_AWARD_XP"
+  ]
+ },
+ "0xad22a0": {
+  "name": "_0xA0F93D5465B3094D__guess",
+  "conf": "interp",
+  "proto": "BOOL _0xA0F93D5465B3094D(Any* p0)",
+  "hash": "0xA0F93D5465B3094D",
+  "alt": [
+   "LEADERBOARDS2_WRITE_DATA",
+   "LEADERBOARDS_CACHE_DATA_ROW"
+  ]
+ },
+ "0xad9260": {
+  "name": "SET_INTERIOR_ACTIVE__guess",
+  "conf": "interp",
+  "proto": "void SET_INTERIOR_ACTIVE(int interiorID, BOOL toggle)",
+  "hash": "0xE37B76C387BE28ED",
+  "alt": [
+   "_0xDEAAF77EB3687E97",
+   "_0xC980E62E33DF1D5C"
+  ]
+ },
+ "0xad9290": {
+  "name": "REQUEST_MODEL",
+  "conf": "exact",
+  "proto": "void REQUEST_MODEL(Hash model)",
+  "hash": "0x963D27A58DF860AC",
+  "alt": null
+ },
+ "0xad92c0": {
+  "name": "HAS_MODEL_LOADED",
+  "conf": "exact",
+  "proto": "BOOL HAS_MODEL_LOADED(Hash model)",
+  "hash": "0x98A4EB5D89A0C952",
+  "alt": null
+ },
+ "0xad9400": {
+  "name": "SET_MODEL_AS_NO_LONGER_NEEDED",
+  "conf": "exact",
+  "proto": "void SET_MODEL_AS_NO_LONGER_NEEDED(Hash model)",
+  "hash": "0xE532F5D78798DAAB",
+  "alt": null
+ },
+ "0xad9480": {
+  "name": "IS_MODEL_IN_CDIMAGE",
+  "conf": "exact",
+  "proto": "BOOL IS_MODEL_IN_CDIMAGE(Hash model)",
+  "hash": "0x35B9E0803292B641",
+  "alt": null
+ },
+ "0xad94f0": {
+  "name": "IS_MODEL_VALID",
+  "conf": "exact",
+  "proto": "BOOL IS_MODEL_VALID(Hash model)",
+  "hash": "0xC0296A2EDF545E92",
+  "alt": null
+ },
+ "0xad95d0": {
+  "name": "IS_MODEL_A_VEHICLE",
+  "conf": "exact",
+  "proto": "BOOL IS_MODEL_A_VEHICLE(Hash model)",
+  "hash": "0x19AAC8F07BFEC53E",
+  "alt": null
+ },
+ "0xad97d0": {
+  "name": "REQUEST_ANIM_DICT",
+  "conf": "exact",
+  "proto": "void REQUEST_ANIM_DICT(char* animDict)",
+  "hash": "0xD3BD40951412FEF6",
+  "alt": null
+ },
+ "0xad97e0": {
+  "name": "HAS_ANIM_DICT_LOADED",
+  "conf": "exact",
+  "proto": "BOOL HAS_ANIM_DICT_LOADED(char* animDict)",
+  "hash": "0xD031A9162D01088C",
+  "alt": null
+ },
+ "0xad9a10": {
+  "name": "REQUEST_CLIP_SET__guess",
+  "conf": "interp",
+  "proto": "void REQUEST_CLIP_SET(char* clipSet)",
+  "hash": "0xD2A71E1A77418A49",
+  "alt": [
+   "HAS_CLIP_SET_LOADED",
+   "REMOVE_ANIM_SET"
+  ]
+ },
+ "0xad9a20": {
+  "name": "HAS_CLIP_SET_LOADED__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_CLIP_SET_LOADED(char* clipSet)",
+  "hash": "0x318234F4F3738AF3",
+  "alt": [
+   "REQUEST_CLIP_SET",
+   "REMOVE_CLIP_SET"
+  ]
+ },
+ "0xad9b40": {
+  "name": "REQUEST_IPL",
+  "conf": "exact",
+  "proto": "void REQUEST_IPL(char* iplName)",
+  "hash": "0x41B4893843BBDB74",
+  "alt": null
+ },
+ "0xad9bc0": {
+  "name": "IS_IPL_ACTIVE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_IPL_ACTIVE(char* iplName)",
+  "hash": "0x88A741E44A2B3495",
+  "alt": [
+   "REMOVE_IPL",
+   "SET_STREAMING"
+  ]
+ },
+ "0xad9c40": {
+  "name": "SET_GAME_PAUSES_FOR_STREAMING__guess",
+  "conf": "interp",
+  "proto": "void SET_GAME_PAUSES_FOR_STREAMING(BOOL toggle)",
+  "hash": "0x717CD6E6FAEBBEDC",
+  "alt": [
+   "SET_STREAMING",
+   "SET_REDUCE_PED_MODEL_BUDGET"
+  ]
+ },
+ "0xad9d40": {
+  "name": "REQUEST_NAMED_PTFX_ASSET",
+  "conf": "exact",
+  "proto": "void REQUEST_NAMED_PTFX_ASSET(char* assetName)",
+  "hash": "0xB80D8756B4668AB6",
+  "alt": null
+ },
+ "0xad9d50": {
+  "name": "HAS_NAMED_PTFX_ASSET_LOADED",
+  "conf": "exact",
+  "proto": "BOOL HAS_NAMED_PTFX_ASSET_LOADED(char* assetName)",
+  "hash": "0x8702416E512EC454",
+  "alt": null
+ },
+ "0xad9dd0": {
+  "name": "CLEAR_FOCUS",
+  "conf": "exact",
+  "proto": "void CLEAR_FOCUS()",
+  "hash": "0x31B73D1EA9F01DA2",
+  "alt": null
+ },
+ "0xada420": {
+  "name": "_0x71E7B2E657449AAD__guess",
+  "conf": "interp",
+  "proto": "Any _0x71E7B2E657449AAD()",
+  "hash": "0x71E7B2E657449AAD",
+  "alt": [
+   "IS_NEW_LOAD_SCENE_LOADED",
+   "IS_NEW_LOAD_SCENE_ACTIVE"
+  ]
+ },
+ "0xada430": {
+  "name": "_0x71E7B2E657449AAD__guess_2",
+  "conf": "interp",
+  "proto": "Any _0x71E7B2E657449AAD()",
+  "hash": "0x71E7B2E657449AAD",
+  "alt": [
+   "IS_NEW_LOAD_SCENE_LOADED",
+   "IS_NEW_LOAD_SCENE_ACTIVE"
+  ]
+ },
+ "0xada5c0": {
+  "name": "GET_PLAYER_SWITCH_STATE__guess",
+  "conf": "interp",
+  "proto": "int GET_PLAYER_SWITCH_STATE()",
+  "hash": "0x470555300D10B2A5",
+  "alt": [
+   "GET_PLAYER_SHORT_SWITCH_STATE",
+   "GET_PLAYER_SWITCH_TYPE"
+  ]
+ },
+ "0xadb100": {
+  "name": "_0x95A7DABDDBB78AE7__guess",
+  "conf": "interp",
+  "proto": "void _0x95A7DABDDBB78AE7(Any* p0, Any* p1)",
+  "hash": "0x95A7DABDDBB78AE7",
+  "alt": [
+   "_0xAF12610C644A35C9",
+   "TASK_PAUSE"
+  ]
+ },
+ "0xaf1f50": {
+  "name": "TASK_STAND_STILL",
+  "conf": "exact",
+  "proto": "void TASK_STAND_STILL(Ped ped, int time)",
+  "hash": "0x919BE13EED931959",
+  "alt": null
+ },
+ "0xaf2260": {
+  "name": "TASK_LEAVE_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "void TASK_LEAVE_VEHICLE(Ped ped, Vehicle vehicle, int flags)",
+  "hash": "0xD3DBCE61A490BE02",
+  "alt": []
+ },
+ "0xaf3a90": {
+  "name": "TASK_LEAVE_ANY_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "void TASK_LEAVE_ANY_VEHICLE(Ped ped, int p1, int p2)",
+  "hash": "0x504D54DF3F6F2247",
+  "alt": [
+   "TASK_VEHICLE_PLAY_ANIM",
+   "STOP_ANIM_PLAYBACK"
+  ]
+ },
+ "0xaf3c20": {
+  "name": "CLEAR_PED_TASKS",
+  "conf": "exact",
+  "proto": "void CLEAR_PED_TASKS(Ped ped)",
+  "hash": "0xE1EF3C1216AFF2CD",
+  "alt": null
+ },
+ "0xaf47d0": {
+  "name": "TASK_WARP_PED_INTO_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "void TASK_WARP_PED_INTO_VEHICLE(Ped ped, Vehicle vehicle, int seat)",
+  "hash": "0x9A7D091411C5F684",
+  "alt": [
+   "SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG"
+  ]
+ },
+ "0xaf49d0": {
+  "name": "CLEAR_PED_TASKS_IMMEDIATELY",
+  "conf": "exact",
+  "proto": "void CLEAR_PED_TASKS_IMMEDIATELY(Ped ped)",
+  "hash": "0xAAA34F8A7CB32098",
+  "alt": null
+ },
+ "0xaf4eb0": {
+  "name": "TASK_SEEK_COVER_FROM_PED__guess",
+  "conf": "interp",
+  "proto": "void TASK_SEEK_COVER_FROM_PED(Ped ped, Ped target, int duration, BOOL p3)",
+  "hash": "0x84D32B3BEC531324",
+  "alt": [
+   "TASK_COMBAT_PED_TIMED",
+   "TASK_COMBAT_PED"
+  ]
+ },
+ "0xaf54d0": {
+  "name": "TASK_START_SCENARIO_IN_PLACE",
+  "conf": "exact",
+  "proto": "void TASK_START_SCENARIO_IN_PLACE(Ped ped, char* scenarioName, int unkDelay, BOOL playEnterAnim)",
+  "hash": "0x142A02425FF02BD9",
+  "alt": null
+ },
+ "0xaf5a00": {
+  "name": "SET_SCENARIO_GROUP_ENABLED__guess",
+  "conf": "interp",
+  "proto": "void SET_SCENARIO_GROUP_ENABLED(char* scenarioGroup, BOOL p1)",
+  "hash": "0x02C8E5B49848664E",
+  "alt": [
+   "SET_SCENARIO_TYPE_ENABLED",
+   "TASK_SWAP_WEAPON"
+  ]
+ },
+ "0xb1b000": {
+  "name": "DELETE_VEHICLE",
+  "conf": "exact",
+  "proto": "void DELETE_VEHICLE(Vehicle* vehicle)",
+  "hash": "0xEA386986E786A54F",
+  "alt": null
+ },
+ "0xb1b010": {
+  "name": "_0x7D6F9A3EF26136A0__guess",
+  "conf": "interp",
+  "proto": "void _0x7D6F9A3EF26136A0(Vehicle vehicle, BOOL p1, BOOL p2)",
+  "hash": "0x7D6F9A3EF26136A0",
+  "alt": []
+ },
+ "0xb1b130": {
+  "name": "_0x7D6F9A3EF26136A0__guess_2",
+  "conf": "interp",
+  "proto": "void _0x7D6F9A3EF26136A0(Vehicle vehicle, BOOL p1, BOOL p2)",
+  "hash": "0x7D6F9A3EF26136A0",
+  "alt": []
+ },
+ "0xb1bb90": {
+  "name": "GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS(Vehicle vehicle)",
+  "hash": "0xA7C4F2C6E744A550",
+  "alt": []
+ },
+ "0xb1bf10": {
+  "name": "SET_VEHICLE_DOORS_LOCKED",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_DOORS_LOCKED(Vehicle vehicle, int doorLockStatus)",
+  "hash": "0xB664292EAECF7FA6",
+  "alt": null
+ },
+ "0xb1c090": {
+  "name": "SET_VEHICLE_DOORS_LOCKED_FOR_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player, BOOL toggle)",
+  "hash": "0x517AAF684BB50CD1",
+  "alt": [
+   "SET_PED_TARGETTABLE_VEHICLE_DESTROY",
+   "SET_VEHICLE_DOORS_LOCKED_FOR_TEAM"
+  ]
+ },
+ "0xb1c120": {
+  "name": "GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player)",
+  "hash": "0xF6AF6CB341349015",
+  "alt": [
+   "SET_VEHICLE_DOORS_LOCKED_FOR_ALL_PLAYERS",
+   "_0x9737A37136F07E75"
+  ]
+ },
+ "0xb1c3f0": {
+  "name": "EXPLODE_VEHICLE__guess",
+  "conf": "interp",
+  "proto": "void EXPLODE_VEHICLE(Vehicle vehicle, BOOL isAudible, BOOL isInvisible)",
+  "hash": "0xBA71116ADF5B514C",
+  "alt": [
+   "SET_VEHICLE_OUT_OF_CONTROL",
+   "SET_VEHICLE_TIMED_EXPLOSION"
+  ]
+ },
+ "0xb1c4a0": {
+  "name": "SET_VEHICLE_OUT_OF_CONTROL__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_OUT_OF_CONTROL(Vehicle vehicle, BOOL killDriver, BOOL explodeOnImpact)",
+  "hash": "0xF19D095E42D430CC",
+  "alt": [
+   "SET_VEHICLE_TIMED_EXPLOSION",
+   "EXPLODE_VEHICLE"
+  ]
+ },
+ "0xb1c8b0": {
+  "name": "SET_VEHICLE_COLOURS",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_COLOURS(Vehicle vehicle, int colorPrimary, int colorSecondary)",
+  "hash": "0x4F1D4BE3A7F24601",
+  "alt": null
+ },
+ "0xb1caa0": {
+  "name": "SET_VEHICLE_CUSTOM_PRIMARY_COLOUR",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_CUSTOM_PRIMARY_COLOUR(Vehicle vehicle, int r, int g, int b)",
+  "hash": "0x7141766F91D15BEA",
+  "alt": null
+ },
+ "0xb1cb70": {
+  "name": "GET_VEHICLE_CUSTOM_PRIMARY_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void GET_VEHICLE_CUSTOM_PRIMARY_COLOUR(Vehicle vehicle, int* r, int* g, int* b)",
+  "hash": "0xB64CF2CCA9D95F52",
+  "alt": []
+ },
+ "0xb1cbf0": {
+  "name": "CLEAR_VEHICLE_CUSTOM_PRIMARY_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_VEHICLE_CUSTOM_PRIMARY_COLOUR(Vehicle vehicle)",
+  "hash": "0x55E1D2758F34E437",
+  "alt": [
+   "GET_IS_VEHICLE_PRIMARY_COLOUR_CUSTOM"
+  ]
+ },
+ "0xb1cca0": {
+  "name": "SET_VEHICLE_CUSTOM_SECONDARY_COLOUR",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_CUSTOM_SECONDARY_COLOUR(Vehicle vehicle, int r, int g, int b)",
+  "hash": "0x36CED73BFED89754",
+  "alt": null
+ },
+ "0xb1cd70": {
+  "name": "GET_VEHICLE_CUSTOM_SECONDARY_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void GET_VEHICLE_CUSTOM_SECONDARY_COLOUR(Vehicle vehicle, int* r, int* g, int* b)",
+  "hash": "0x8389CD56CA8072DC",
+  "alt": []
+ },
+ "0xb1cdf0": {
+  "name": "CLEAR_VEHICLE_CUSTOM_SECONDARY_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void CLEAR_VEHICLE_CUSTOM_SECONDARY_COLOUR(Vehicle vehicle)",
+  "hash": "0x5FFBDEEC3E8E2009",
+  "alt": [
+   "GET_IS_VEHICLE_SECONDARY_COLOUR_CUSTOM",
+   "GET_VEHICLE_ENVEFF_SCALE"
+  ]
+ },
+ "0xb1d8b0": {
+  "name": "SET_VEHICLE_STRONG__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_STRONG(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x3E8C8727991A8A0B",
+  "alt": [
+   "SET_VEHICLE_SIREN",
+   "_0x8F719973E1445BA2"
+  ]
+ },
+ "0xb1d970": {
+  "name": "GET_VEHICLE_COLOURS__guess",
+  "conf": "interp",
+  "proto": "void GET_VEHICLE_COLOURS(Vehicle vehicle, int* colorPrimary, int* colorSecondary)",
+  "hash": "0xA19435F193E081AC",
+  "alt": []
+ },
+ "0xb1d9d0": {
+  "name": "IS_VEHICLE_SEAT_FREE",
+  "conf": "exact",
+  "proto": "BOOL IS_VEHICLE_SEAT_FREE(Vehicle vehicle, int seatIndex)",
+  "hash": "0x22AC59A870E6A669",
+  "alt": null
+ },
+ "0xb1da00": {
+  "name": "GET_PED_IN_VEHICLE_SEAT",
+  "conf": "exact",
+  "proto": "Ped GET_PED_IN_VEHICLE_SEAT(Vehicle vehicle, int index)",
+  "hash": "0xBB40DD2270B65366",
+  "alt": null
+ },
+ "0xb1db40": {
+  "name": "IS_VEHICLE_TYRE_BURST__guess",
+  "conf": "interp",
+  "proto": "Vehicle IS_VEHICLE_TYRE_BURST(Vehicle vehicle, Vehicle wheel_rf, BOOL completely)",
+  "hash": "0xBA291848A0815CA9",
+  "alt": [
+   "GET_VEHICLE_LIGHTS_STATE"
+  ]
+ },
+ "0xb1e400": {
+  "name": "SET_VEHICLE_TYRES_CAN_BURST__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_TYRES_CAN_BURST(Vehicle vehicle, BOOL toggle)",
+  "hash": "0xEB9DC3C7D8596C46",
+  "alt": [
+   "SET_VEHICLE_DOORS_SHUT",
+   "SET_VEHICLE_WHEELS_CAN_BREAK"
+  ]
+ },
+ "0xb1e460": {
+  "name": "GET_VEHICLE_TYRES_CAN_BURST__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_VEHICLE_TYRES_CAN_BURST(Vehicle vehicle)",
+  "hash": "0x678B9BB8C3F58FEB",
+  "alt": [
+   "ROLL_DOWN_WINDOWS",
+   "_0x634148744F385576"
+  ]
+ },
+ "0xb1e4c0": {
+  "name": "SET_VEHICLE_WHEELS_CAN_BREAK__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_WHEELS_CAN_BREAK(Vehicle vehicle, BOOL enabled)",
+  "hash": "0x29B18B4FD460CA8F",
+  "alt": [
+   "SET_VEHICLE_TYRES_CAN_BURST",
+   "SET_VEHICLE_DOORS_SHUT"
+  ]
+ },
+ "0xb1e7c0": {
+  "name": "SMASH_VEHICLE_WINDOW__guess",
+  "conf": "interp",
+  "proto": "void SMASH_VEHICLE_WINDOW(Vehicle vehicle, int index)",
+  "hash": "0x9E5B5E4D2CCD2259",
+  "alt": [
+   "ROLL_UP_WINDOW",
+   "FIX_VEHICLE_WINDOW"
+  ]
+ },
+ "0xb1f1a0": {
+  "name": "SET_VEHICLE_TYRE_FIXED__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_TYRE_FIXED(Vehicle vehicle, int tyreIndex)",
+  "hash": "0x6E13FC662B882D1D",
+  "alt": [
+   "_0x2A8F319B392E7B3F",
+   "SET_VEHICLE_LIGHT_MULTIPLIER"
+  ]
+ },
+ "0xb1f230": {
+  "name": "SET_VEHICLE_NUMBER_PLATE_TEXT",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_NUMBER_PLATE_TEXT(Vehicle vehicle, char* plateText)",
+  "hash": "0x95A88F0B409CDA47",
+  "alt": null
+ },
+ "0xb1f280": {
+  "name": "GET_VEHICLE_NUMBER_PLATE_TEXT",
+  "conf": "exact",
+  "proto": "char* GET_VEHICLE_NUMBER_PLATE_TEXT(Vehicle vehicle)",
+  "hash": "0x7CE1CCB9B293020E",
+  "alt": null
+ },
+ "0xb1f2e0": {
+  "name": "GET_NUMBER_OF_VEHICLE_NUMBER_PLATES__guess",
+  "conf": "interp",
+  "proto": "int GET_NUMBER_OF_VEHICLE_NUMBER_PLATES()",
+  "hash": "0x4C4D6B2644F458CB",
+  "alt": []
+ },
+ "0xb1f300": {
+  "name": "SET_VEHICLE_NUMBER_PLATE_TEXT_INDEX",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_NUMBER_PLATE_TEXT_INDEX(Vehicle vehicle, int plateIndex)",
+  "hash": "0x9088EB5A43FFB0A1",
+  "alt": null
+ },
+ "0xb1f350": {
+  "name": "GET_VEHICLE_NUMBER_PLATE_TEXT_INDEX__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_NUMBER_PLATE_TEXT_INDEX(Vehicle elegy)",
+  "hash": "0xF11BC2DD9A3E7195",
+  "alt": [
+   "SET_RANDOM_TRAINS",
+   "SET_RANDOM_BOATS"
+  ]
+ },
+ "0xb20680": {
+  "name": "IS_THIS_MODEL_A_BOAT__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_THIS_MODEL_A_BOAT(Hash model)",
+  "hash": "0x45A9187928F4B9E3",
+  "alt": [
+   "_IS_THIS_MODEL_A_JETSKI",
+   "IS_THIS_MODEL_A_PLANE"
+  ]
+ },
+ "0xb20880": {
+  "name": "IS_THIS_MODEL_A_HELI__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_THIS_MODEL_A_HELI(Hash model)",
+  "hash": "0xDCE4334788AF94EA",
+  "alt": [
+   "IS_THIS_MODEL_A_PLANE",
+   "IS_THIS_MODEL_A_CAR"
+  ]
+ },
+ "0xb20e30": {
+  "name": "SET_VEHICLE_CAN_BE_TARGETTED__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_CAN_BE_TARGETTED(Vehicle vehicle, BOOL state)",
+  "hash": "0x3750146A28097A82",
+  "alt": [
+   "SET_HELI_BLADES_SPEED",
+   "_0xDBC631F109350B8C"
+  ]
+ },
+ "0xb20fd0": {
+  "name": "_0x1AA8A837D2169D94__guess",
+  "conf": "interp",
+  "proto": "void _0x1AA8A837D2169D94(Vehicle vehicle, BOOL p1)",
+  "hash": "0x1AA8A837D2169D94",
+  "alt": [
+   "SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED",
+   "_0xDBC631F109350B8C"
+  ]
+ },
+ "0xb21070": {
+  "name": "_0x2311DD7159F00582__guess",
+  "conf": "interp",
+  "proto": "void _0x2311DD7159F00582(Vehicle vehicle, BOOL p1)",
+  "hash": "0x2311DD7159F00582",
+  "alt": [
+   "_0x1AA8A837D2169D94",
+   "SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED"
+  ]
+ },
+ "0xb21200": {
+  "name": "GET_VEHICLE_DIRT_LEVEL__guess",
+  "conf": "interp",
+  "proto": "float GET_VEHICLE_DIRT_LEVEL(Vehicle vehicle)",
+  "hash": "0x8F17BC8BA08DA62B",
+  "alt": [
+   "_IS_VEHICLE_DAMAGED",
+   "SET_HELI_BLADES_FULL_SPEED"
+  ]
+ },
+ "0xb213b0": {
+  "name": "SET_VEHICLE_ENGINE_ON",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_ENGINE_ON(Vehicle vehicle, BOOL value, BOOL instantly, BOOL otherwise)",
+  "hash": "0x2497C4717C8B881E",
+  "alt": null
+ },
+ "0xb213e0": {
+  "name": "SET_VEHICLE_UNDRIVEABLE",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_UNDRIVEABLE(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x8ABA6AF54B942B95",
+  "alt": null
+ },
+ "0xb216b0": {
+  "name": "SET_VEHICLE_CAN_BREAK__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_CAN_BREAK(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x59BF8C3D52C92F66",
+  "alt": [
+   "_GET_PED_USING_VEHICLE_DOOR",
+   "GET_VEHICLE_DOOR_ANGLE_RATIO"
+  ]
+ },
+ "0xb21940": {
+  "name": "SET_VEHICLE_COLOUR_COMBINATION__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_COLOUR_COMBINATION(Vehicle vehicle, int colorCombination)",
+  "hash": "0x33E8CD3322E2FE31",
+  "alt": [
+   "SET_VEHICLE_IS_CONSIDERED_BY_PLAYER",
+   "_0xBE5C1255A1830FF5"
+  ]
+ },
+ "0xb21990": {
+  "name": "GET_VEHICLE_COLOUR_COMBINATION__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_COLOUR_COMBINATION(Vehicle vehicle)",
+  "hash": "0x6A842D197F845D56",
+  "alt": [
+   "GET_NUMBER_OF_VEHICLE_COLOURS",
+   "IS_BIG_VEHICLE"
+  ]
+ },
+ "0xb22000": {
+  "name": "IS_VEHICLE_ON_ALL_WHEELS",
+  "conf": "exact",
+  "proto": "BOOL IS_VEHICLE_ON_ALL_WHEELS(Vehicle vehicle)",
+  "hash": "0xB104CD1BABF302E2",
+  "alt": null
+ },
+ "0xb22180": {
+  "name": "SET_VEHICLE_EXTRA_COLOURS__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_EXTRA_COLOURS(Vehicle vehicle, int pearlescentColor, int wheelColor)",
+  "hash": "0x2036F561ADD12E33",
+  "alt": [
+   "GET_VEHICLE_EXTRA_COLOURS",
+   "SET_VEHICLE_EXTRA"
+  ]
+ },
+ "0xb22220": {
+  "name": "GET_VEHICLE_EXTRA_COLOURS__guess",
+  "conf": "interp",
+  "proto": "void GET_VEHICLE_EXTRA_COLOURS(Vehicle vehicle, int* pearlescentColor, int* wheelColor)",
+  "hash": "0x3BC4245933A166F7",
+  "alt": [
+   "SET_VEHICLE_EXTRA_COLOURS",
+   "SET_VEHICLE_EXTRA"
+  ]
+ },
+ "0xb22280": {
+  "name": "SET_RENDER_TRAIN_AS_DERAILED__guess",
+  "conf": "interp",
+  "proto": "void SET_RENDER_TRAIN_AS_DERAILED(Vehicle train, BOOL toggle)",
+  "hash": "0x317B11A312DF5534",
+  "alt": [
+   "_0xA01BC64DD4BFBBAC",
+   "_0x206BC5DC9D1AC70A"
+  ]
+ },
+ "0xb222f0": {
+  "name": "SET_RENDER_TRAIN_AS_DERAILED__guess_2",
+  "conf": "interp",
+  "proto": "void SET_RENDER_TRAIN_AS_DERAILED(Vehicle train, BOOL toggle)",
+  "hash": "0x317B11A312DF5534",
+  "alt": [
+   "_0xA01BC64DD4BFBBAC",
+   "_0x206BC5DC9D1AC70A"
+  ]
+ },
+ "0xb22340": {
+  "name": "_0x206BC5DC9D1AC70A__guess",
+  "conf": "interp",
+  "proto": "void _0x206BC5DC9D1AC70A(Vehicle vehicle, BOOL p1)",
+  "hash": "0x206BC5DC9D1AC70A",
+  "alt": [
+   "SET_RENDER_TRAIN_AS_DERAILED",
+   "_0xA01BC64DD4BFBBAC"
+  ]
+ },
+ "0xb223b0": {
+  "name": "_0x206BC5DC9D1AC70A__guess_2",
+  "conf": "interp",
+  "proto": "void _0x206BC5DC9D1AC70A(Vehicle vehicle, BOOL p1)",
+  "hash": "0x206BC5DC9D1AC70A",
+  "alt": [
+   "_0x51BB2D88D31A914B",
+   "SET_RENDER_TRAIN_AS_DERAILED"
+  ]
+ },
+ "0xb22410": {
+  "name": "SET_VEHICLE_FIXED__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_FIXED(Vehicle vehicle)",
+  "hash": "0x115722B1B9C14C1C",
+  "alt": [
+   "SET_VEHICLE_DEFORMATION_FIXED",
+   "GET_VEHICLE_LAYOUT_HASH"
+  ]
+ },
+ "0xb22480": {
+  "name": "SET_VEHICLE_DEFORMATION_FIXED__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_DEFORMATION_FIXED(Vehicle vehicle)",
+  "hash": "0x953DA1E1B12C0491",
+  "alt": [
+   "SET_VEHICLE_FIXED",
+   "GET_VEHICLE_LAYOUT_HASH"
+  ]
+ },
+ "0xb226e0": {
+  "name": "_0x192547247864DFDD__guess",
+  "conf": "interp",
+  "proto": "void _0x192547247864DFDD(Vehicle vehicle, BOOL p1)",
+  "hash": "0x192547247864DFDD",
+  "alt": [
+   "SET_DISABLE_VEHICLE_PETROL_TANK_FIRES",
+   "_0x51BB2D88D31A914B"
+  ]
+ },
+ "0xb22790": {
+  "name": "SET_DISABLE_VEHICLE_PETROL_TANK_FIRES__guess",
+  "conf": "interp",
+  "proto": "void SET_DISABLE_VEHICLE_PETROL_TANK_FIRES(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x465BF26AB9684352",
+  "alt": [
+   "SET_DISABLE_VEHICLE_PETROL_TANK_DAMAGE",
+   "_0x192547247864DFDD"
+  ]
+ },
+ "0xb22b60": {
+  "name": "SET_VEHICLE_STEER_BIAS__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_STEER_BIAS(Vehicle vehicle, float value)",
+  "hash": "0x42A8EC77D5150CBE",
+  "alt": [
+   "IS_VEHICLE_EXTRA_TURNED_ON",
+   "_0x25367DE49D64CF16"
+  ]
+ },
+ "0xb22bd0": {
+  "name": "SET_VEHICLE_EXTRA__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_EXTRA(Vehicle vehicle, int extraId, BOOL disable)",
+  "hash": "0x7EE3A3C5E4A40CC9",
+  "alt": [
+   "GET_VEHICLE_EXTRA_COLOURS",
+   "SET_VEHICLE_EXTRA_COLOURS"
+  ]
+ },
+ "0xb22bf0": {
+  "name": "IS_VEHICLE_EXTRA_TURNED_ON__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_VEHICLE_EXTRA_TURNED_ON(Vehicle vehicle, int extraId)",
+  "hash": "0xD2E6822DBFD6C8BD",
+  "alt": [
+   "SET_VEHICLE_STEER_BIAS",
+   "DOES_EXTRA_EXIST"
+  ]
+ },
+ "0xb23140": {
+  "name": "GET_VEHICLE_ENGINE_HEALTH",
+  "conf": "exact",
+  "proto": "float GET_VEHICLE_ENGINE_HEALTH(Vehicle vehicle)",
+  "hash": "0xC45D23BAF168AAB8",
+  "alt": null
+ },
+ "0xb23340": {
+  "name": "GET_VEHICLE_PETROL_TANK_HEALTH__guess",
+  "conf": "interp",
+  "proto": "float GET_VEHICLE_PETROL_TANK_HEALTH(Vehicle vehicle)",
+  "hash": "0x7D5DABE888D2D074",
+  "alt": []
+ },
+ "0xb234d0": {
+  "name": "IS_VEHICLE_DRIVEABLE__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_VEHICLE_DRIVEABLE(Vehicle vehicle, BOOL isOnFireCheck)",
+  "hash": "0x4C241E39B23DF959",
+  "alt": [
+   "RESET_VEHICLE_STUCK_TIMER",
+   "SET_VEHICLE_HAS_BEEN_OWNED_BY_PLAYER"
+  ]
+ },
+ "0xb23560": {
+  "name": "SET_VEHICLE_HAS_BEEN_OWNED_BY_PLAYER__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_HAS_BEEN_OWNED_BY_PLAYER(Vehicle vehicle, BOOL owned)",
+  "hash": "0x2B5F9D2AF1F1722D",
+  "alt": [
+   "IS_VEHICLE_DRIVEABLE",
+   "SET_VEHICLE_NEEDS_TO_BE_HOTWIRED"
+  ]
+ },
+ "0xb23600": {
+  "name": "SET_VEHICLE_NEEDS_TO_BE_HOTWIRED__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_NEEDS_TO_BE_HOTWIRED(Vehicle vehicle, BOOL toggle)",
+  "hash": "0xFBA550EA44404EE6",
+  "alt": [
+   "SET_VEHICLE_HAS_BEEN_OWNED_BY_PLAYER",
+   "_0x9F3F689B814F2599"
+  ]
+ },
+ "0xb238b0": {
+  "name": "_SET_VEHICLE_SILENT__guess",
+  "conf": "interp",
+  "proto": "void _SET_VEHICLE_SILENT(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x9D44FCCE98450843",
+  "alt": [
+   "SET_VEHICLE_HAS_STRONG_AXLES",
+   "_0x4E74E62E0A97E901"
+  ]
+ },
+ "0xb239b0": {
+  "name": "GET_DISPLAY_NAME_FROM_VEHICLE_MODEL",
+  "conf": "exact",
+  "proto": "char* GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(Hash modelHash)",
+  "hash": "0xB215AAC32D25D019",
+  "alt": null
+ },
+ "0xb23e40": {
+  "name": "ARE_ANY_VEHICLE_SEATS_FREE__guess",
+  "conf": "interp",
+  "proto": "BOOL ARE_ANY_VEHICLE_SEATS_FREE(Vehicle vehicle)",
+  "hash": "0x2D34FC3BC4ADB780",
+  "alt": [
+   "ARE_ALL_VEHICLE_WINDOWS_INTACT",
+   "_GET_HELI_MAIN_ROTOR_HEALTH"
+  ]
+ },
+ "0xb242e0": {
+  "name": "SET_VEHICLE_NAME_DEBUG__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_NAME_DEBUG(Vehicle vehicle, char* name)",
+  "hash": "0xBFDF984E2C22B94F",
+  "alt": [
+   "WAS_COUNTER_ACTIVATED",
+   "SET_VEHICLE_EXPLODES_ON_HIGH_EXPLOSION_DAMAGE"
+  ]
+ },
+ "0xb24380": {
+  "name": "SET_VEHICLE_EXPLODES_ON_HIGH_EXPLOSION_DAMAGE__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_EXPLODES_ON_HIGH_EXPLOSION_DAMAGE(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x71B0892EC081D60A",
+  "alt": [
+   "SET_VEHICLE_NAME_DEBUG",
+   "_0x3441CAD2F2231923"
+  ]
+ },
+ "0xb24770": {
+  "name": "REQUEST_VEHICLE_HIGH_DETAIL_MODEL__guess",
+  "conf": "interp",
+  "proto": "void REQUEST_VEHICLE_HIGH_DETAIL_MODEL(Vehicle vehicle)",
+  "hash": "0xA6E9FDCB2C76785E",
+  "alt": [
+   "GET_LANDING_GEAR_STATE",
+   "REMOVE_VEHICLE_HIGH_DETAIL_MODEL"
+  ]
+ },
+ "0xb24980": {
+  "name": "HAS_VEHICLE_ASSET_LOADED__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_VEHICLE_ASSET_LOADED(int vehicleAsset)",
+  "hash": "0x1BBE0523B8DB9A21",
+  "alt": [
+   "REMOVE_VEHICLE_ASSET",
+   "IS_VEHICLE_HIGH_DETAIL"
+  ]
+ },
+ "0xb26830": {
+  "name": "SET_VEHICLE_MOD_KIT",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_MOD_KIT(Vehicle vehicle, int modKit)",
+  "hash": "0x1F2AA07F00B3217A",
+  "alt": null
+ },
+ "0xb26970": {
+  "name": "GET_VEHICLE_WHEEL_TYPE__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_WHEEL_TYPE(Vehicle vehicle)",
+  "hash": "0xB3ED1BFB4BE636DC",
+  "alt": [
+   "GET_VEHICLE_MOD_KIT_TYPE",
+   "GET_VEHICLE_MOD_KIT"
+  ]
+ },
+ "0xb269d0": {
+  "name": "SET_VEHICLE_WHEEL_TYPE",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_WHEEL_TYPE(Vehicle vehicle, int WheelType)",
+  "hash": "0x487EB21CC7295BA1",
+  "alt": null
+ },
+ "0xb26f80": {
+  "name": "SET_VEHICLE_MOD",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_MOD(Vehicle vehicle, int modType, int modIndex, BOOL customTires)",
+  "hash": "0x6AF0636DDEDCB6DD",
+  "alt": null
+ },
+ "0xb27060": {
+  "name": "GET_VEHICLE_MOD__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_MOD(Vehicle vehicle, int modType)",
+  "hash": "0x772960298DA26FDB",
+  "alt": [
+   "GET_VEHICLE_MOD_VARIATION",
+   "GET_NUM_VEHICLE_MODS"
+  ]
+ },
+ "0xb27140": {
+  "name": "GET_VEHICLE_MOD_VARIATION__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_VEHICLE_MOD_VARIATION(Vehicle vehicle, int modType)",
+  "hash": "0xB3924ECD70E095DC",
+  "alt": [
+   "GET_NUM_VEHICLE_MODS",
+   "GET_VEHICLE_MOD"
+  ]
+ },
+ "0xb27210": {
+  "name": "GET_NUM_VEHICLE_MODS__guess",
+  "conf": "interp",
+  "proto": "int GET_NUM_VEHICLE_MODS(Vehicle vehicle, int modType)",
+  "hash": "0xE38E9162A2500646",
+  "alt": [
+   "REMOVE_VEHICLE_MOD",
+   "GET_VEHICLE_MOD_VARIATION"
+  ]
+ },
+ "0xb272b0": {
+  "name": "REMOVE_VEHICLE_MOD__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_VEHICLE_MOD(Vehicle vehicle, int modType)",
+  "hash": "0x92D619E420858204",
+  "alt": [
+   "GET_NUM_VEHICLE_MODS",
+   "GET_VEHICLE_MOD_VARIATION"
+  ]
+ },
+ "0xb27380": {
+  "name": "TOGGLE_VEHICLE_MOD",
+  "conf": "exact",
+  "proto": "void TOGGLE_VEHICLE_MOD(Vehicle vehicle, int modType, BOOL toggle)",
+  "hash": "0x2A1F4F37F95BAD08",
+  "alt": null
+ },
+ "0xb27410": {
+  "name": "IS_TOGGLE_MOD_ON__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_TOGGLE_MOD_ON(Vehicle vehicle, int modType)",
+  "hash": "0x84B233A8C8FC8AE7",
+  "alt": [
+   "GET_MOD_SLOT_NAME",
+   "GET_LIVERY_NAME"
+  ]
+ },
+ "0xb27490": {
+  "name": "GET_MOD_TEXT_LABEL__guess",
+  "conf": "interp",
+  "proto": "char* GET_MOD_TEXT_LABEL(Vehicle vehicle, int modType, int modValue)",
+  "hash": "0x8935624F8C5592CC",
+  "alt": [
+   "GET_VEHICLE_MOD_MODIFIER_VALUE",
+   "_GET_VEHICLE_MOD_DATA"
+  ]
+ },
+ "0xb27810": {
+  "name": "SET_VEHICLE_TYRE_SMOKE_COLOR",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_TYRE_SMOKE_COLOR(Vehicle vehicle, int r, int g, int b)",
+  "hash": "0xB5BA80F839791C0F",
+  "alt": null
+ },
+ "0xb27870": {
+  "name": "GET_VEHICLE_TYRE_SMOKE_COLOR__guess",
+  "conf": "interp",
+  "proto": "void GET_VEHICLE_TYRE_SMOKE_COLOR(Vehicle vehicle, int* r, int* g, int* b)",
+  "hash": "0xB635392A4938B3C3",
+  "alt": []
+ },
+ "0xb278e0": {
+  "name": "SET_VEHICLE_WINDOW_TINT",
+  "conf": "exact",
+  "proto": "void SET_VEHICLE_WINDOW_TINT(Vehicle vehicle, int tint)",
+  "hash": "0x57C51E6BAD752696",
+  "alt": null
+ },
+ "0xb27930": {
+  "name": "GET_VEHICLE_WINDOW_TINT__guess",
+  "conf": "interp",
+  "proto": "int GET_VEHICLE_WINDOW_TINT(Vehicle vehicle)",
+  "hash": "0x0EE21293DAD47C95",
+  "alt": [
+   "_0xEEBFC7A7EFDC35B4",
+   "GET_VEHICLE_CAUSE_OF_DESTRUCTION"
+  ]
+ },
+ "0xb28510": {
+  "name": "GET_IS_VEHICLE_ENGINE_RUNNING",
+  "conf": "exact",
+  "proto": "BOOL GET_IS_VEHICLE_ENGINE_RUNNING(Vehicle vehicle)",
+  "hash": "0xAE31E7DF9B5B132E",
+  "alt": null
+ },
+ "0xb28930": {
+  "name": "_0x428BACCDF5E26EAD__guess",
+  "conf": "interp",
+  "proto": "void _0x428BACCDF5E26EAD(Vehicle vehicle, BOOL p1)",
+  "hash": "0x428BACCDF5E26EAD",
+  "alt": [
+   "SET_VEHICLE_LOD_MULTIPLIER",
+   "_SET_PLANE_MIN_HEIGHT_ABOVE_TERRAIN"
+  ]
+ },
+ "0xb28d20": {
+  "name": "_GET_VEHICLE_OWNER__guess",
+  "conf": "interp",
+  "proto": "BOOL _GET_VEHICLE_OWNER(Vehicle vehicle, Entity* entity)",
+  "hash": "0x8F5EBAB1F260CFCE",
+  "alt": [
+   "SET_FORCE_HD_VEHICLE",
+   "_0x182F266C2D9E2BEB"
+  ]
+ },
+ "0xb29290": {
+  "name": "SET_VEHICLE_ENGINE_CAN_DEGRADE__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_ENGINE_CAN_DEGRADE(Vehicle vehicle, BOOL toggle)",
+  "hash": "0x983765856F2564F9",
+  "alt": [
+   "_0xDFFCEF48E511DB48",
+   "_0x06582AFF74894C75"
+  ]
+ },
+ "0xb29670": {
+  "name": "_0x0CDDA42F9E360CA6__guess",
+  "conf": "interp",
+  "proto": "void _0x0CDDA42F9E360CA6(Vehicle vehicle, BOOL p1)",
+  "hash": "0x0CDDA42F9E360CA6",
+  "alt": [
+   "SET_VEHICLE_IS_STOLEN",
+   "_0xAD2D28A1AFDFF131"
+  ]
+ },
+ "0xb2aac0": {
+  "name": "SET_VEHICLE_FRICTION_OVERRIDE__guess",
+  "conf": "interp",
+  "proto": "void SET_VEHICLE_FRICTION_OVERRIDE(Vehicle vehicle, float friction)",
+  "hash": "0x1837AF7C627009BA",
+  "alt": [
+   "SET_VEHICLE_WHEELS_CAN_BREAK_OFF_WHEN_BLOW_UP",
+   "_SET_HELICOPTER_ROLL_PITCH_YAW_MULT"
+  ]
+ },
+ "0xb2b190": {
+  "name": "_SET_VEHICLE_NEON_LIGHTS_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void _SET_VEHICLE_NEON_LIGHTS_COLOUR(Vehicle vehicle, int r, int g, int b)",
+  "hash": "0x8E0A582209A62695",
+  "alt": [
+   "_GET_VEHICLE_NEON_LIGHTS_COLOUR"
+  ]
+ },
+ "0xb2b2e0": {
+  "name": "_GET_VEHICLE_NEON_LIGHTS_COLOUR__guess",
+  "conf": "interp",
+  "proto": "void _GET_VEHICLE_NEON_LIGHTS_COLOUR(Vehicle vehicle, int* r, int* g, int* b)",
+  "hash": "0x7619EEE8C886757F",
+  "alt": [
+   "_SET_VEHICLE_NEON_LIGHTS_COLOUR"
+  ]
+ },
+ "0xb2b360": {
+  "name": "_SET_VEHICLE_NEON_LIGHT_ENABLED__guess",
+  "conf": "interp",
+  "proto": "void _SET_VEHICLE_NEON_LIGHT_ENABLED(Vehicle vehicle, int index, BOOL toggle)",
+  "hash": "0x2AA720E4287BF269",
+  "alt": [
+   "_SET_VEHICLE_EXCLUSIVE_DRIVER_2"
+  ]
+ },
+ "0xb2b410": {
+  "name": "_IS_VEHICLE_NEON_LIGHT_ENABLED__guess",
+  "conf": "interp",
+  "proto": "BOOL _IS_VEHICLE_NEON_LIGHT_ENABLED(Vehicle vehicle, int index)",
+  "hash": "0x8C4B92553E4766A5",
+  "alt": [
+   "_0xB088E9A47AE6EDD5",
+   "_0xB055A34527CB8FD7"
+  ]
+ },
+ "0xb2b610": {
+  "name": "GET_VEHICLE_BODY_HEALTH",
+  "conf": "exact",
+  "proto": "float GET_VEHICLE_BODY_HEALTH(Vehicle vehicle)",
+  "hash": "0xF271147EB7B40F12",
+  "alt": null
+ },
+ "0xb2fdb0": {
+  "name": "_RESET_CURRENT_INTENSITY__guess",
+  "conf": "interp",
+  "proto": "void _RESET_CURRENT_INTENSITY()",
+  "hash": "0x5E5E99285AE812DB",
+  "alt": [
+   "_GET_CURRENT_INTENSITY"
+  ]
+ },
+ "0xb38660": {
+  "name": "GET_WEAPONTYPE_MODEL__guess",
+  "conf": "interp",
+  "proto": "Hash GET_WEAPONTYPE_MODEL(Hash weaponHash)",
+  "hash": "0xF46CDC33180FDA94",
+  "alt": [
+   "GET_WEAPONTYPE_SLOT",
+   "GET_WEAPON_COMPONENT_TYPE_MODEL"
+  ]
+ },
+ "0xb387a0": {
+  "name": "GET_WEAPONTYPE_GROUP__guess",
+  "conf": "interp",
+  "proto": "Hash GET_WEAPONTYPE_GROUP(Hash weaponHash)",
+  "hash": "0xC3287EE3050FB74C",
+  "alt": [
+   "GET_WEAPONTYPE_SLOT",
+   "GET_WEAPONTYPE_MODEL"
+  ]
+ },
+ "0xb38980": {
+  "name": "SET_CURRENT_PED_WEAPON",
+  "conf": "exact",
+  "proto": "void SET_CURRENT_PED_WEAPON(Ped ped, Hash weaponHash, BOOL equipNow)",
+  "hash": "0xADF692B254977C0C",
+  "alt": null
+ },
+ "0xb389a0": {
+  "name": "GET_CURRENT_PED_WEAPON",
+  "conf": "exact",
+  "proto": "BOOL GET_CURRENT_PED_WEAPON(Ped ped, Hash* weaponHash, BOOL p2)",
+  "hash": "0x3A87E44BB9A01D54",
+  "alt": null
+ },
+ "0xb38a40": {
+  "name": "GET_BEST_PED_WEAPON__guess",
+  "conf": "interp",
+  "proto": "Hash GET_BEST_PED_WEAPON(Ped ped, BOOL p1)",
+  "hash": "0x8483E98E8B888AE2",
+  "alt": [
+   "SET_CURRENT_PED_VEHICLE_WEAPON",
+   "GET_CURRENT_PED_VEHICLE_WEAPON"
+  ]
+ },
+ "0xb38c10": {
+  "name": "IS_PED_ARMED__guess",
+  "conf": "interp",
+  "proto": "BOOL IS_PED_ARMED(Ped ped, int p1)",
+  "hash": "0x475768A975D5AD17",
+  "alt": [
+   "GET_CURRENT_PED_VEHICLE_WEAPON",
+   "SET_CURRENT_PED_VEHICLE_WEAPON"
+  ]
+ },
+ "0xb38c40": {
+  "name": "IS_WEAPON_VALID",
+  "conf": "exact",
+  "proto": "BOOL IS_WEAPON_VALID(Hash weaponHash)",
+  "hash": "0x937C71165CF334B3",
+  "alt": null
+ },
+ "0xb38cb0": {
+  "name": "HAS_PED_GOT_WEAPON",
+  "conf": "exact",
+  "proto": "BOOL HAS_PED_GOT_WEAPON(Ped ped, Hash weaponHash, BOOL p2)",
+  "hash": "0x8DECB02F88F428BC",
+  "alt": null
+ },
+ "0xb38e00": {
+  "name": "GET_AMMO_IN_PED_WEAPON",
+  "conf": "exact",
+  "proto": "int GET_AMMO_IN_PED_WEAPON(Ped ped, Hash weaponhash)",
+  "hash": "0x015A522136D7F951",
+  "alt": null
+ },
+ "0xb38ea0": {
+  "name": "SET_PED_AMMO",
+  "conf": "exact",
+  "proto": "void SET_PED_AMMO(Ped ped, Hash weaponHash, int ammo)",
+  "hash": "0x14E56BC5B5DB6A19",
+  "alt": null
+ },
+ "0xb38ee0": {
+  "name": "SET_PED_INFINITE_AMMO_CLIP",
+  "conf": "exact",
+  "proto": "void SET_PED_INFINITE_AMMO_CLIP(Ped ped, BOOL toggle)",
+  "hash": "0x183DADC6AA953186",
+  "alt": null
+ },
+ "0xb38fd0": {
+  "name": "GIVE_WEAPON_TO_PED",
+  "conf": "exact",
+  "proto": "void GIVE_WEAPON_TO_PED(Ped ped, Hash weaponHash, int ammoCount, BOOL isHidden, BOOL equipNow)",
+  "hash": "0xBF0FD6E56C964FCB",
+  "alt": null
+ },
+ "0xb39020": {
+  "name": "REMOVE_ALL_PED_WEAPONS",
+  "conf": "exact",
+  "proto": "void REMOVE_ALL_PED_WEAPONS(Ped ped, BOOL p1)",
+  "hash": "0xF25DF915FA38C5F3",
+  "alt": null
+ },
+ "0xb390a0": {
+  "name": "REMOVE_WEAPON_FROM_PED",
+  "conf": "exact",
+  "proto": "void REMOVE_WEAPON_FROM_PED(Ped ped, Hash weaponHash)",
+  "hash": "0x4899CB088EDF59B8",
+  "alt": null
+ },
+ "0xb39120": {
+  "name": "HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE__guess",
+  "conf": "interp",
+  "proto": "void HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(Ped ped, BOOL toggle)",
+  "hash": "0x6F6981D2253C208F",
+  "alt": [
+   "SET_PED_DROPS_WEAPONS_WHEN_DEAD"
+  ]
+ },
+ "0xb391b0": {
+  "name": "SET_PED_CURRENT_WEAPON_VISIBLE__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_CURRENT_WEAPON_VISIBLE(Ped ped, BOOL visible, BOOL deselectWeapon, BOOL p3, BOOL p4)",
+  "hash": "0x0725A4CCFDED9A70",
+  "alt": []
+ },
+ "0xb39250": {
+  "name": "HAS_PED_BEEN_DAMAGED_BY_WEAPON__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_PED_BEEN_DAMAGED_BY_WEAPON(Ped ped, Hash weaponHash, int weaponType)",
+  "hash": "0x2D343D2219CD027A",
+  "alt": [
+   "HAS_ENTITY_BEEN_DAMAGED_BY_WEAPON"
+  ]
+ },
+ "0xb39430": {
+  "name": "GET_MAX_AMMO_IN_CLIP",
+  "conf": "exact",
+  "proto": "int GET_MAX_AMMO_IN_CLIP(Ped ped, Hash weaponHash, BOOL p2)",
+  "hash": "0xA38DCFFCEA8962FA",
+  "alt": null
+ },
+ "0xb396d0": {
+  "name": "GET_AMMO_IN_CLIP__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_AMMO_IN_CLIP(Ped ped, Hash weaponHash, int* ammo)",
+  "hash": "0x2E1202248937775C",
+  "alt": []
+ },
+ "0xb397b0": {
+  "name": "SET_AMMO_IN_CLIP",
+  "conf": "exact",
+  "proto": "BOOL SET_AMMO_IN_CLIP(Ped ped, Hash weaponHash, int ammo)",
+  "hash": "0xDCD2A934D65CB497",
+  "alt": null
+ },
+ "0xb397e0": {
+  "name": "GET_MAX_AMMO",
+  "conf": "exact",
+  "proto": "BOOL GET_MAX_AMMO(Ped ped, Hash weaponHash, int* ammo)",
+  "hash": "0xDC16122C7A20C933",
+  "alt": null
+ },
+ "0xb398a0": {
+  "name": "SET_PED_AMMO_BY_TYPE__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_AMMO_BY_TYPE(Ped ped, Any ammoType, int ammo)",
+  "hash": "0x5FD1E1F011E76D7E",
+  "alt": []
+ },
+ "0xb399d0": {
+  "name": "SET_PED_AMMO_BY_TYPE__guess_2",
+  "conf": "interp",
+  "proto": "void SET_PED_AMMO_BY_TYPE(Ped ped, Any ammoType, int ammo)",
+  "hash": "0x5FD1E1F011E76D7E",
+  "alt": []
+ },
+ "0xb39a40": {
+  "name": "GET_PED_AMMO_BY_TYPE__guess",
+  "conf": "interp",
+  "proto": "int GET_PED_AMMO_BY_TYPE(Ped ped, Any ammoType)",
+  "hash": "0x39D22031557946C1",
+  "alt": [
+   "SET_PED_AMMO_TO_DROP",
+   "GET_PED_AMMO_TYPE_FROM_WEAPON"
+  ]
+ },
+ "0xb39b20": {
+  "name": "GET_PED_AMMO_TYPE_FROM_WEAPON__guess",
+  "conf": "interp",
+  "proto": "Hash GET_PED_AMMO_TYPE_FROM_WEAPON(Ped ped, Hash weaponHash)",
+  "hash": "0x7FEAD38B326B9F74",
+  "alt": [
+   "SET_PED_AMMO_TO_DROP",
+   "GET_PED_AMMO_BY_TYPE"
+  ]
+ },
+ "0xb39b50": {
+  "name": "GET_PED_AMMO_TYPE_FROM_WEAPON__guess_2",
+  "conf": "interp",
+  "proto": "Hash GET_PED_AMMO_TYPE_FROM_WEAPON(Ped ped, Hash weaponHash)",
+  "hash": "0x7FEAD38B326B9F74",
+  "alt": [
+   "SET_PED_AMMO_TO_DROP",
+   "GET_PED_AMMO_BY_TYPE"
+  ]
+ },
+ "0xb39c00": {
+  "name": "GET_PED_LAST_WEAPON_IMPACT_COORD",
+  "conf": "exact",
+  "proto": "BOOL GET_PED_LAST_WEAPON_IMPACT_COORD(Ped ped, Vector3* coords)",
+  "hash": "0x6C4D0409BA1A2BC2",
+  "alt": null
+ },
+ "0xb39f30": {
+  "name": "GIVE_WEAPON_COMPONENT_TO_PED__guess",
+  "conf": "interp",
+  "proto": "void GIVE_WEAPON_COMPONENT_TO_PED(Ped ped, Hash weaponHash, Hash componentHash)",
+  "hash": "0xD966D51AA5B28BB9",
+  "alt": [
+   "REMOVE_WEAPON_COMPONENT_FROM_PED",
+   "HAS_PED_GOT_WEAPON_COMPONENT"
+  ]
+ },
+ "0xb39fa0": {
+  "name": "REMOVE_WEAPON_COMPONENT_FROM_PED__guess",
+  "conf": "interp",
+  "proto": "void REMOVE_WEAPON_COMPONENT_FROM_PED(Ped ped, Hash weaponHash, Hash componentHash)",
+  "hash": "0x1E8BE90C74FB4C09",
+  "alt": [
+   "GIVE_WEAPON_COMPONENT_TO_PED",
+   "HAS_PED_GOT_WEAPON_COMPONENT"
+  ]
+ },
+ "0xb3a010": {
+  "name": "HAS_PED_GOT_WEAPON_COMPONENT__guess",
+  "conf": "interp",
+  "proto": "BOOL HAS_PED_GOT_WEAPON_COMPONENT(Ped ped, Hash weaponHash, Hash componentHash)",
+  "hash": "0xC593212475FAE340",
+  "alt": [
+   "IS_PED_WEAPON_COMPONENT_ACTIVE",
+   "REMOVE_WEAPON_COMPONENT_FROM_PED"
+  ]
+ },
+ "0xb3a070": {
+  "name": "_PED_SKIP_NEXT_RELOADING__guess",
+  "conf": "interp",
+  "proto": "BOOL _PED_SKIP_NEXT_RELOADING(Ped ped)",
+  "hash": "0x8C0D57EA686FAD87",
+  "alt": [
+   "MAKE_PED_RELOAD",
+   "GET_MAX_RANGE_OF_CURRENT_PED_WEAPON"
+  ]
+ },
+ "0xb3a180": {
+  "name": "REQUEST_WEAPON_ASSET",
+  "conf": "exact",
+  "proto": "void REQUEST_WEAPON_ASSET(Hash weaponHash, int p1, int p2)",
+  "hash": "0x5443438F033E29C3",
+  "alt": null
+ },
+ "0xb3a240": {
+  "name": "HAS_WEAPON_ASSET_LOADED",
+  "conf": "exact",
+  "proto": "BOOL HAS_WEAPON_ASSET_LOADED(Hash weaponHash)",
+  "hash": "0x36E353271F0E90EE",
+  "alt": null
+ },
+ "0xb3a530": {
+  "name": "DOES_WEAPON_TAKE_WEAPON_COMPONENT__guess",
+  "conf": "interp",
+  "proto": "BOOL DOES_WEAPON_TAKE_WEAPON_COMPONENT(Hash weaponHash, Hash componentHash)",
+  "hash": "0x5CEE3DF569CECAB0",
+  "alt": [
+   "GIVE_WEAPON_OBJECT_TO_PED",
+   "GET_WEAPON_OBJECT_FROM_PED"
+  ]
+ },
+ "0xb3a5e0": {
+  "name": "SET_PED_WEAPON_TINT_INDEX",
+  "conf": "exact",
+  "proto": "void SET_PED_WEAPON_TINT_INDEX(Ped ped, Hash weaponHash, int tintIndex)",
+  "hash": "0x50969B9B89ED5738",
+  "alt": null
+ },
+ "0xb3a600": {
+  "name": "GET_PED_WEAPON_TINT_INDEX",
+  "conf": "exact",
+  "proto": "int GET_PED_WEAPON_TINT_INDEX(Ped ped, Hash weaponHash)",
+  "hash": "0x2B9EEDC07BD06B9F",
+  "alt": null
+ },
+ "0xb3a6e0": {
+  "name": "GET_WEAPON_TINT_COUNT",
+  "conf": "exact",
+  "proto": "int GET_WEAPON_TINT_COUNT(Hash weaponHash)",
+  "hash": "0x5DCF6C5CAB2E9BF7",
+  "alt": null
+ },
+ "0xb3a750": {
+  "name": "GET_WEAPON_HUD_STATS__guess",
+  "conf": "interp",
+  "proto": "BOOL GET_WEAPON_HUD_STATS(Hash weaponHash, Any* outData)",
+  "hash": "0xD92C739EE34C9EBA",
+  "alt": [
+   "GET_WEAPON_COMPONENT_HUD_STATS",
+   "_0x3133B907D8B32053"
+  ]
+ },
+ "0xb3a770": {
+  "name": "SET_PED_CHANCE_OF_FIRING_BLANKS__guess",
+  "conf": "interp",
+  "proto": "void SET_PED_CHANCE_OF_FIRING_BLANKS(Ped ped, float xBias, float yBias)",
+  "hash": "0x8378627201D5497D",
+  "alt": [
+   "GET_ZONE_AT_COORDS"
+  ]
+ },
+ "0xb3b580": {
+  "name": "SET_WEAPON_ANIMATION_OVERRIDE__guess",
+  "conf": "interp",
+  "proto": "void SET_WEAPON_ANIMATION_OVERRIDE(Ped ped, Hash animStyle)",
+  "hash": "0x1055AC3A667F09D9",
+  "alt": [
+   "_0xB4C8D77C80C0421E",
+   "_0x3133B907D8B32053"
+  ]
+ },
+ "0xb3c590": {
+  "name": "GET_ZONE_FROM_NAME_ID__guess",
+  "conf": "interp",
+  "proto": "int GET_ZONE_FROM_NAME_ID(char* zoneName)",
+  "hash": "0x98CD1D2934B76CC1",
+  "alt": [
+   "GET_ZONE_POPSCHEDULE",
+   "CAN_USE_WEAPON_ON_PARACHUTE"
+  ]
+ },
+ "0xb3c6d0": {
+  "name": "SET_ZONE_ENABLED__guess",
+  "conf": "interp",
+  "proto": "void SET_ZONE_ENABLED(int zoneId, BOOL toggle)",
+  "hash": "0xBA5ECEEA120E5611",
+  "alt": [
+   "OVERRIDE_POPSCHEDULE_VEHICLE_MODEL"
+  ]
+ },
+ "0x1e24a20": {
+  "name": "WAIT__guess",
+  "conf": "interp",
+  "proto": "void WAIT(int* ms)",
+  "hash": "0x4EDE34FBADD967A6",
+  "alt": [
+   "CLEAR_POPSCHEDULE_OVERRIDE_VEHICLE_MODEL",
+   "GET_ZONE_SCUMMINESS"
+  ]
+ },
+ "0x1e24d50": {
+  "name": "START_NEW_SCRIPT",
+  "conf": "exact",
+  "proto": "int START_NEW_SCRIPT(char* scriptName, int stackSize)",
+  "hash": "0xE81651AD79516E48",
+  "alt": null
+ }
+}
