@@ -120,3 +120,28 @@ test -s src/vulkan/util/vk_struct_type_cast.h
 ```
 
 This follows the pinned Mesa build definition; the new Actions run must still confirm that the generator and subsequent compiler build succeed. Continue fixing only the next observed failure, and avoid adding generated files to the repository unless the compiler build requires tracked sources.
+
+
+## Follow-up AMD packet-header failure — 2026-12-31
+
+The next run (`52950273615`) passed all five explicit generated-header checks, including `vk_struct_type_cast.h`. The compiler advanced further and then stopped because `src/amd/common/sid.h` includes the generated `amd_cp_packets_gfx11.h` and `amd_cp_packets_gfx12.h` headers.
+
+The pinned revision's `src/amd/common/meson.build` defines these as custom targets. It invokes `src/amd/packets/parse_cp_pm4_table_data_json.py` with both GFX11 and GFX12 packet JSON/opcode inputs, then the target architecture and `packets_h` mode. The workflow now mirrors that generator contract for both outputs:
+
+```sh
+python3 src/amd/packets/parse_cp_pm4_table_data_json.py \\
+  src/amd/packets/cp_pm4_table_data_gfx11.json \\
+  src/amd/packets/pm4_it_opcodes_gfx11.h \\
+  src/amd/packets/cp_pm4_table_data_gfx12.json \\
+  src/amd/packets/pm4_it_opcodes_gfx12.h \\
+  gfx11 packets_h > src/amd/common/amd_cp_packets_gfx11.h
+
+python3 src/amd/packets/parse_cp_pm4_table_data_json.py \\
+  src/amd/packets/cp_pm4_table_data_gfx11.json \\
+  src/amd/packets/pm4_it_opcodes_gfx11.h \\
+  src/amd/packets/cp_pm4_table_data_gfx12.json \\
+  src/amd/packets/pm4_it_opcodes_gfx12.h \\
+  gfx12 packets_h > src/amd/common/amd_cp_packets_gfx12.h
+```
+
+The workflow addition is commit `336da87e74cdd0c0e8b32387f8577a436dad2888`. These commands mirror the pinned Mesa build definition; the next Actions run must still validate them and reveal whether further generated build inputs are missing.
