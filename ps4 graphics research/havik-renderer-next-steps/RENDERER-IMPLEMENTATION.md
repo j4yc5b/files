@@ -208,3 +208,18 @@ Run #13 confirmed the RADV pointer correction worked: the compiler passed the pr
 
 The workflow now adds `-D_GNU_SOURCE=1` to the shared host compiler flags while retaining the existing feature macro. This is a host-build compatibility setting only. Run #14 must verify whether compilation proceeds and expose any subsequent independent issue.
 Fix commit: `d8955461e2644f98caa6a5f8beeedbac46304fa5` on `shader-build-fixes`.
+
+
+## Follow-up: Linux sysconf feature detection in host compiler (2026-12-31)
+
+Run #14 passed the generated-header steps and the guarded RADV pointer patch, then failed while compiling Mesa utility code:
+
+```text
+src/util/os_misc.c:410: error: #error unexpected platform in os_misc.c
+src/util/os_misc.c:510: error: #error unexpected platform in os_sysinfo.c
+```
+
+The pinned utility sources use the `HAVE_SYSCONF` feature macro to select the POSIX `sysconf(_SC_PHYS_PAGES)` and `sysconf(_SC_PAGESIZE)` paths. The Ubuntu Actions runner provides these POSIX interfaces, but this hand-written host `config.mak` had not defined the feature macro, leaving the source to its unsupported-platform fallback. The workflow now adds `-DHAVE_SYSCONF=1` to the shared host compiler flags. This is appropriate for the Ubuntu host build only; it does not define a PS4 target capability or modify the runtime PRX.
+
+Run #15 must verify that the compiler passes these utility files, then check the shader conversion, GFX8/NEO header validation, and artifact upload.
+Fix commit: `637f163f196cd9cb900c395ce8c91e7273b752de` on `shader-build-fixes`.
