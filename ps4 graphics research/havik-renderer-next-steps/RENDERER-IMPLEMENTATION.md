@@ -190,3 +190,13 @@ The workflow now adds `-include strings.h` to `SHARED_FLAGS`, which are included
 HAVIK workflow branch: `shader-build-fixes`
 Fix commit: `133054cf6616127a232657bb5dee171992c6de51`
 Validation still required: confirm the next Actions run gets past the host compiler build, then inspect shader conversion and GNM header verification. A successful host compiler build alone does not establish PS4 runtime rendering.
+
+
+## Follow-up: RADV compiler-info pointer mismatch (2026-12-31)
+
+The host compiler progressed beyond the POSIX declaration fixes and then failed in `src/amd/vulkan/radv_shader.c`. The pinned source declares `radv_device::compiler_info` as `const struct radv_compiler_info *`, but 14 uses in that translation unit took its address again (`&device->compiler_info`), producing a pointer-to-pointer where APIs expect a pointer. This also affected three local pointer initializations and several compiler helper calls.
+
+The HAVIK shader workflow now applies an exact-count guarded build-time patch replacing all 14 occurrences with `device->compiler_info`. It only changes the temporary pinned compiler checkout in CI; it does not alter the upstream repository or HAVIK runtime code.
+
+Fix commit: `e6d4706645eb43cd4836953dbca2fd63a34c8560` on `shader-build-fixes`.
+Validation remains pending: the next Actions run must compile the host compiler, convert both shaders for PS4 Pro GFX8/NEO, and pass header verification before artifacts are considered valid.
