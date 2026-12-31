@@ -5,8 +5,10 @@ Local archives already present at the repository root:
 - `GoldHEN_Plugins_Repository-main.zip`
 
 Upstream:
-- https://github.com/GoldHEN/GoldHEN_Plugins_SDK
-- https://github.com/GoldHEN/GoldHEN_Plugins_Repository
+- https://github.com/GoldHEN/GoldHEN_Plugins_SDK (repository license: MIT)
+- https://github.com/GoldHEN/GoldHEN_Plugins_Repository (repository license: GPL-3.0)
+
+Keep the licenses separate: the SDK is MIT, while the plugin collection repository is GPL-3.0. Do not copy plugin-collection implementation files into HAVIK on the assumption that they share the SDK's MIT license. Review the specific file and its applicable license before reuse.
 
 ## Why this matters to HAVIK
 
