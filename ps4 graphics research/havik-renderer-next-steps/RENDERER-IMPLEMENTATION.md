@@ -145,3 +145,8 @@ python3 src/amd/packets/parse_cp_pm4_table_data_json.py \\
 ```
 
 The workflow addition is commit `336da87e74cdd0c0e8b32387f8577a436dad2888`. These commands mirror the pinned Mesa build definition; the next Actions run must still validate them and reveal whether further generated build inputs are missing.
+
+
+## POSIX feature-test macro failure — 2026-12-31
+
+Run `52950575505` compiled past the AMD packet-header stage and failed in `src/util/u_thread.h` because `pthread_barrier_t` was not exposed while the compiler flags defined `_XOPEN_SOURCE=500`. On glibc, the XSI/POSIX barrier declaration is exposed with the newer XSI feature level. The workflow now sets `-D_XOPEN_SOURCE=700` in the host compiler's shared flags. This is a host-build feature-test setting; it does not alter PS4 runtime code. Change commit: `ef6dc88312b00a2ad6d84f13711fe625b9d51cd3`. Await the next Actions run to validate the fix.
