@@ -493,3 +493,10 @@ The PRX artifact is
 [HAVIK-Stage1-PRX](https://github.com/j4yc5b/HAVIK/actions/runs/52964147903/artifacts/18329147118).
 This verifies the PRX build and host-side draw-data validation only. The
 standalone ImGui GNM package is still a separate build and hardware test.
+
+
+The standalone ImGui smoke package compiles the pinned FreeGNM helper sources
+for memory allocation, shader loading, and VideoOut/render-target setup. The
+FreeGNM MIT license is now included in the HAVIK repository at
+`smoke/FREEGNM-LICENSE.txt` and packaged inside the app at
+`assets/misc/FREEGNM-LICENSE.txt`.
