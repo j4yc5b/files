@@ -1,0 +1,57 @@
+name: Import VansOverlay source archive
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "VansOverlay-Plugin-Base.7z"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-vansoverlay-source
+  cancel-in-progress: false
+
+jobs:
+  extract-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install 7-Zip
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y p7zip-full
+
+      - name: Extract archive while preserving its directory structure
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="VansOverlay-Plugin-Base.7z"
+          target="ps4 graphics research/vansoverlay-plugin-base/source-archive"
+
+          if [[ ! -f "$archive" ]]; then
+            echo "::error::Upload VansOverlay-Plugin-Base.7z to the repository root first."
+            exit 1
+          fi
+
+          mkdir -p "$target"
+          7z x "$archive" "-o$target" -y
+
+          mkdir -p "$target/original-archive"
+          mv "$archive" "$target/original-archive/VansOverlay-Plugin-Base.7z"
+
+          echo "Extracted file count:"
+          find "$target" -type f ! -path "$target/original-archive/*" | wc -l
+          echo "Extracted size:"
+          du -sh "$target"
+
+      - name: Commit extracted files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Import complete VansOverlay source archive"
+          file_pattern: "ps4 graphics research/vansoverlay-plugin-base/source-archive/**"
