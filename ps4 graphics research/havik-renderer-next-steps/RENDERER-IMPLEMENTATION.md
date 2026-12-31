@@ -325,3 +325,20 @@ Commits:
 - Fragment shader: `00b2f0c94841982f90ac72c6266c169718a67a99`
 
 Runs #22 and #23 were queued from those two pushes. They must confirm both GLSL files compile and convert to PS4 Pro GFX8/NEO shader binaries. These are initial shader interfaces; they still need to be matched against the eventual HAVIK renderer's actual vertex attribute, descriptor, and push-constant bindings before runtime use.
+
+## Run #22 and Run #23 — PS4 Pro shader prototypes successfully built (2026-12-31)
+
+Run #22 (52958552624, commit a7b5abf78d8699a2d7a925b83d50ab8628d6ddfe) failed at the shader compilation step because its checkout contained the vertex shader but not yet the fragment shader. This was a timing/order issue from two separate commits triggering two workflows; it was not a host compiler regression.
+
+Run #23 (52958557571, commit 00b2f0c94841982f90ac72c6266c169718a67a99) checked out the commit containing both shader sources and passed every workflow step:
+- Pinned opengnm-psbc host compiler built successfully.
+- Both GLSL sources compiled to SPIR-V.
+- Both SPIR-V modules converted to GNM shader binaries.
+- Header verification confirmed GNM shader magic, vertex stage value 1, fragment stage value 2, and target mode 2 (GFX8/NEO).
+- Artifact upload completed successfully with exactly two files: imgui.vert.sb (240 bytes) and imgui.frag.sb (356 bytes).
+
+Artifact: https://github.com/j4yc5b/HAVIK/actions/runs/52958557571/artifacts/18326682710
+
+The compiler emitted a warning that the pinned SPIR-V-to-NIR path reports SpvCapabilityShader as unsupported. Despite that warning, conversion returned success and the resulting GNM headers passed the workflow checks. Investigate this against the pinned compiler and actual shader behavior; it is not proof that the shaders execute correctly on hardware.
+
+Scope limitation: this validates the host compiler, conversion pipeline, binary headers, and artifact upload only. It does not validate that shader interfaces match a live HAVIK renderer, that the GPU accepts or executes them, or that any menu appears in GTA V. Before runtime integration, match vertex formats, descriptor bindings, push constants, texture/sampler setup, and render-target expectations to the actual backend.
