@@ -268,3 +268,12 @@ It adds the generated C translation unit to `AMD_COMMON_SRCS`. This generator pr
 HAVIK workflow commit: `0a55a737c3e3412c272489dde2d6154398e28117` on `shader-build-fixes`.
 
 The next run must confirm the host compiler link and then complete shader conversion, GFX8/NEO header validation, and artifact upload.
+
+
+## Run #17 — AMD generated format-table object omission
+
+Run #17 (HAVIK commit b714089) passed dependency setup, Mesa generation, the generated-source patch step, and the compile of the previously missing GLSL builtin and sRGB sources. The final link still failed with undefined references to `gfx10_format_table` and `gfx11_format_table` from `ac_descriptors.o`.
+
+The generated file `src/amd/common/gfx10_format_table.c` contains both tables. The build log's archive object list did not contain `gfx10_format_table.o`, so the failure is source/object-list inclusion, not a missing generator or missing table definitions. The workflow patch was hardened to append `src/amd/common/gfx10_format_table.o` directly to `AMD_COMMON_OBJS` after that object list is computed. This avoids relying on a late source-list append and wildcard expansion order.
+
+The follow-up workflow change is on `shader-build-fixes` in HAVIK commit `4a7544d6899cb833a3e11d3d6dcdc02b803a1abd`. Verify the next run's archive command includes `src/amd/common/gfx10_format_table.o` and that the compile command creates it before treating this fix as validated.
