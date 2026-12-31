@@ -500,3 +500,29 @@ for memory allocation, shader loading, and VideoOut/render-target setup. The
 FreeGNM MIT license is now included in the HAVIK repository at
 `smoke/FREEGNM-LICENSE.txt` and packaged inside the app at
 `assets/misc/FREEGNM-LICENSE.txt`.
+
+
+## Standalone Dear ImGui renderer — CI compile/link/package passed
+
+Workflow run
+[52964147901](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901)
+completed successfully on `renderer-foundation`.
+
+The `build-imgui-gnm-smoke` job passed all stages:
+- FreeGNM support objects compiled.
+- Dear ImGui v1.92.9 and HAVIK renderer sources compiled for `x86_64-ps4-elf`.
+- The standalone renderer linked against the pinned OpenGNM Orbis backend.
+- The app package was assembled and uploaded.
+
+Artifact:
+[HAVIK-PS4Pro-ImGui-GNM-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901/artifacts/18330006351)
+
+The same run also passed the standalone triangle package build and uploaded
+[HAVIK-PS4Pro-GNM-Triangle-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901/artifacts/18329693183).
+
+This confirms the code compiles, links, and packages; it does not establish
+that the app has been installed or rendered successfully on the PS4 Pro.
+The follow-up commit `07411161a4b927dda94134dd2349ec74ea6813c3` narrows the
+graphics-write wait to color target 0, because the ImGui smoke app does not
+bind a depth target. That newer revision is being rebuilt before treating its
+package as the current test candidate.
