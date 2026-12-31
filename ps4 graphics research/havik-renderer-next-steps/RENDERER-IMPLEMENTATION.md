@@ -235,3 +235,17 @@ The pinned Mesa BLAKE3 Meson definition also shows that x86_64 builds normally i
 
 Fix commit: `15a8ed1e4d4f31f66bb359913bc1842cf35ef4e7` on `shader-build-fixes`.
 The next Actions run must validate the Makefile patch, host link, GFX8/NEO shader conversions, binary header checks, and artifact upload.
+
+
+## Follow-up: generated GLSL builtin definitions and sRGB tables (2026-12-31)
+
+Run #16 (`52955977970`) passed the generated-source inclusion step and compiled the static library, but the final link still failed. The remaining unresolved symbols identify two more generated translation units that were not included in the hand-maintained Makefile source lists:
+
+- `glsl_type_builtin_*` definitions are emitted by `src/compiler/builtin_types_c.py` into `src/compiler/builtin_types.c`. The earlier workflow generated only the matching header, so declarations existed without their definitions.
+- `util_format_*srgb*` tables are emitted by `src/util/format_srgb.py` into `src/util/format_srgb.c`. The workflow generated `u_format_table.c`, but that generator does not emit the separate sRGB conversion tables.
+
+The workflow now runs both generators and adds their outputs explicitly to the Makefile's `COMPILER_COMMON_SRCS` and `UTIL_SRCS` lists. This follows the pinned source tree's generator scripts and keeps the generated files in the temporary CI checkout.
+
+HAVIK workflow commit: `b71408952e11d8a25e5d8ed4a7b40d0f5d0f7105` on `shader-build-fixes`.
+
+Run #17 must confirm the host compiler links, then validate both GFX8/NEO shader conversions, header checks, and artifact upload. No PS4 runtime rendering claim follows from a successful host build.
