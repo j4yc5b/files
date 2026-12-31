@@ -593,3 +593,20 @@ is running in
 The diagnostic app reports errors through PS4 notifications, so hardware
 testing can identify which initialization/render stage failed without needing
 a PC-side debug console.
+
+
+## License-complete ImGui GNM smoke package built (2026-12-31)
+
+Final workflow run
+[52965081475](https://github.com/j4yc5b/HAVIK/actions/runs/52965081475)
+passed all three jobs: PS4 Pro GFX8 shader compilation/validation, standalone
+ImGui GNM package build, and standalone GNM triangle package build. The ImGui
+package compiled all support objects and renderer sources, linked successfully,
+packaged successfully, and uploaded as artifact
+[HAVIK-PS4Pro-ImGui-GNM-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52965081475/artifacts/18328998450)
+(6,058,274 bytes). The package manifest now includes both the FreeGNM and Dear
+ImGui MIT license files.
+
+This is the current package to use for the first PS4 Pro hardware test. It is
+a standalone renderer app, not the GTA V PRX overlay. The PS4 has not yet been
+tested with it, so visible output remains unconfirmed.
