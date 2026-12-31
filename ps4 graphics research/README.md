@@ -23,7 +23,7 @@ Curated research for the HAVIK PS4 Dear ImGui renderer. This is a reference libr
 6. freegnm-examples provides useful isolated tests, especially VideoOut-only presentation and basic GNM triangle rendering.
 7. liborbisrender contains a relevant ImGui GNM renderer and Orbis platform backend, but its repository does not expose a clear standard license file. Treat it as read-only research until licensing is clarified.
 8. Keep graphics initialization, synchronization, input polling, and rendering out of unrelated high-frequency game-native callbacks.
-9. The GTA V 1.57 offset reference remains static-analysis data; see [GTA5_PS4_157_Offset_Validation_Notes.md](../GTA5_PS4_157_Offset_Validation_Notes.md) before treating any address as verified.
+9. The GTA V 1.57 offset reference remains static-analysis data; see [GTA V Offsets/Validation Notes.md](../GTA%20V%20Offsets/Validation%20Notes.md) before treating any address as verified.
 
 ## Upstream repositories
 

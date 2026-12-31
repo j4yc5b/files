@@ -1,6 +1,6 @@
 # GTA V PS4 1.57 offset reference — validation notes
 
-Related source file: [GTA5_PS4_157_Offset_Reference.md](GTA5_PS4_157_Offset_Reference.md)
+Related source file: [Reference.md](Reference.md)
 
 The offset reference is a static-analysis research document. Its own header says it has not been tested on-console. Treat every address as a research lead until the exact binary and runtime behavior are independently verified.
 
