@@ -15,6 +15,20 @@ It has two backends:
 
 The generic backend is useful for CI, but it does not prove actual PS4 GPU output.
 
+## Upstream hardware validation reported in PS4_PACKAGING.md
+
+The inspected upstream packaging runbook documents more than a compile-only result:
+- A link-smoke ELF checks that the OpenGNM archive resolves with OpenOrbis kernel, GNM-driver, and VideoOut libraries.
+- A hardware-smoke ELF submits a small draw command buffer, calls submit-done, and waits for an EOP label write.
+- The runbook reports a visible triangle sample and a textured cube at 60 FPS on its test PS4, plus additional composition/presentation samples at lower frame rates.
+- It also documents package creation, validation, staging, and failure-status diagnostics.
+
+These are upstream-reported results from the dates recorded in that runbook. They have not been reproduced by HAVIK, do not establish compatibility with every firmware, and do not demonstrate an overlay inside GTA V. Use the standalone smoke tests to validate the graphics stack before game integration.
+
+## Shader compiler companion
+
+See [opengnm-psbc](../opengnm-psbc/ANALYSIS.md). It converts SPIR-V into GNM shader binaries. For a base PS4 renderer, explicitly select the documented GFX7 target; PS4 Pro uses the separate GFX8/NEO target. The compiler does not replace the renderer backend.
+
 ## Critical compatibility boundary
 
 OpenGNM exposes the GNM C-style API and helper layer. It does not automatically provide Sony GNMX C++ classes such as sce::Gnmx::LightweightGfxContext, Gnmx::VsShader, or Gnmx::PsShader. XeMoFX and liborbisrender use GNMX-style classes. Adding OpenGNM include paths will not make those source files compile. A port must replace those calls with OpenGNM GNM APIs or another compatible backend.
