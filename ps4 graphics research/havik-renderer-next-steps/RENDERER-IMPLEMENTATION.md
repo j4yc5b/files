@@ -307,3 +307,21 @@ AMD_COMMON_OBJS += src/amd/common/gfx10_format_table.o
 HAVIK correction commit: `aff89de6a1c6a649ca25df28579c66f15c72b7fa` on `shader-build-fixes`.
 
 The next run must confirm the Makefile parses, that `gfx10_format_table.o` is actually compiled and included in the archive, and whether the host compiler links. Shader conversion, GFX8/NEO validation, and artifact upload remain unverified.
+
+## Run #21 — Host compiler succeeds; shader source files were absent
+
+Run #21 (HAVIK commit `aff89de6a1c6a649ca25df28579c66f15c72b7fa`) successfully built the pinned `opengnm-psbc` host compiler. The next step failed immediately because this branch contained only the workflow and no `shaders/imgui.vert` or `shaders/imgui.frag` files:
+
+```text
+glslangValidator: Error: unable to open input file
+```
+
+Added initial standalone Dear ImGui-style GLSL sources on `shader-build-fixes`:
+- `shaders/imgui.vert`: position/UV/color vertex inputs, projection-matrix push constant, UV/color outputs.
+- `shaders/imgui.frag`: sampled font texture multiplied by vertex color.
+
+Commits:
+- Vertex shader: `a7b5abf78d8699a2d7a925b83d50ab8628d6ddfe`
+- Fragment shader: `00b2f0c94841982f90ac72c6266c169718a67a99`
+
+Runs #22 and #23 were queued from those two pushes. They must confirm both GLSL files compile and convert to PS4 Pro GFX8/NEO shader binaries. These are initial shader interfaces; they still need to be matched against the eventual HAVIK renderer's actual vertex attribute, descriptor, and push-constant bindings before runtime use.
