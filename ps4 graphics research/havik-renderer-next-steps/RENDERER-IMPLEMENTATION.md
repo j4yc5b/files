@@ -172,3 +172,10 @@ The next run, #8 (`52951850656`), stopped in the workflow's patch step before bu
 Corrected the workflow in HAVIK branch `shader-build-fixes` with commit `23f54d97250337e053593da7f17d4352725718d5`. The patch now splits the source into lines, finds exactly one `#include <stdio.h>` line, and inserts `#include <strings.h>` immediately after it. It retains the exact-match assertion and avoids brittle newline escaping.
 
 Validation is pending in the newly triggered GitHub Actions run. No claim is made that the compiler or shader outputs now build successfully.
+
+
+## Follow-up: shared POSIX string declarations (2026-12-31)
+
+Run #9 (`52952107353`) passed the targeted include-insertion step and progressed into the host compiler build. It then failed in a second source file, `src/amd/common/ac_spm_config.c:82`, because `strcasecmp()` was also undeclared there. This confirms the missing declaration is not isolated to `spirv_to_nir.c`.
+
+Updated HAVIK branch `shader-build-fixes` in commit `50f1bced9cfed74f385ef06eb39f5ba06a77c922`: the workflow now adds `-include strings.h` to the host C compiler flags, making the POSIX declaration available across all C translation units. Removed the one-file source patch step because the shared compiler flag supersedes it. This affects only the Linux-hosted shader compiler build, not the PS4 runtime binary. Validation is pending.
