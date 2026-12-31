@@ -1,67 +1,26 @@
-# HAVIK PS4 controller input integration
+# HAVIK PS4 controller input mapping
 
-Research date: 2026-12-31
+Research/update date: 2026-12-31
 
-## Verified OpenOrbis API
+## Agreed controls
 
-The OpenOrbis toolchain exposes the DualShock 4 input API through:
-
-- `<orbis/Pad.h>`
-- `<orbis/UserService.h>`
-- `scePadInit()`
-- `sceUserServiceGetInitialUser(&userId)`
-- `scePadOpen(userId, ORBIS_PAD_PORT_TYPE_STANDARD, 0, nullptr)`
-- `scePadReadState(handle, &padData)`
-- `scePadClose(handle)`
-
-Relevant references:
-
-- [OpenOrbis Pad.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/master/include/orbis/Pad.h)
-- [OpenOrbis pad data structures and button masks](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/master/include/orbis/_types/pad.h)
-- [OpenOrbis Pad library documentation](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/master/docs/MD/PS4%20Libraries/Pad.md)
-- [OpenOrbis UserService.h](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/master/include/orbis/UserService.h)
-
-## Button masks
-
-The SDK maps the DualShock 4 button bits as follows:
-
-| Button | Mask |
-|---|---:|
-| Up | `0x0010` |
-| Right | `0x0020` |
-| Down | `0x0040` |
-| Left | `0x0080` |
-| L1 | `0x0400` |
-| R1 | `0x0800` |
-| Triangle | `0x1000` |
-| Circle | `0x2000` |
-| Cross | `0x4000` |
-| Square | `0x8000` |
-| Options | `0x0008` |
-
-## Current HAVIK adapter
-
-The `renderer-foundation` branch now contains:
-
-- `source/havik_input.h`
-- `source/havik_input.cpp`
-
-The adapter opens the active user's standard controller, polls it, converts SDK button masks into HAVIK's own bitmask, and computes edge-triggered button presses. Its menu toggle is **D-pad Up + Cross**. D-pad directions, Cross, Circle, Square, Triangle, L1 and R1 are forwarded as ImGui keyboard navigation events. L1/R1 also change the selected HAVIK category.
-
-The PRX worker waits briefly for GTA V startup, then initializes the input adapter and reports controller initialization, toggle detection, and read failures through PS4 notifications. The worker can be stopped and joined during plugin unload.
-
-The PRX Makefile links `-lScePad` and `-lSceUserService`.
-
-## Important limitation
-
-This is controller polling and UI-frame input integration only. The current PRX still does not submit the generated ImGui draw data to GTA V's live presentation/framebuffer path. A successful compile or a notification confirming the toggle combo only proves input detection; it does not prove that the menu is visible in-game. Verify on the PS4 Pro before treating the input path as hardware-tested.
-
-## Input behavior target
-
-- **D-pad Up + Cross:** toggle menu open/closed.
-- **D-pad:** navigate ImGui keyboard navigation.
-- **Cross:** activate focused item.
-- **Circle:** Escape/back behavior for focused ImGui popup/navigation.
-- **Square:** Backspace.
-- **Triangle:** Tab.
+- **D-pad Down + Cross:** open the menu. This is an open-only command; it does not toggle the menu closed.
+- **D-pad:** move through menu items.
+- **Cross:** select/activate.
+- **Circle tap:** go back / Escape.
+- **Circle hold (~720 ms):** close the entire menu.
+- **Square:** reserved for opening the PS4 system on-screen keyboard when a text field is active. The current PRX does not yet implement the PS4 IME dialog bridge; do not treat Square-as-Backspace as keyboard support.
 - **L1 / R1:** previous / next category.
+- **Triangle:** currently unused. It is not mapped to Tab.
+
+## Implementation
+
+`source/havik_input.cpp` edge-detects Down+Cross and only raises the open event when the menu is closed. Circle duration is counted in the 16 ms controller polling loop; at 45 polls it raises a one-shot close event. Circle remains mapped to ImGui Escape so a short press navigates backward. The PRX worker separately handles the full-menu close event.
+
+## Square / system keyboard limitation
+
+The PS4 on-screen keyboard requires an Orbis IME dialog integration and a way to return the entered UTF-8 text to the active ImGui text widget. A controller button mapping alone cannot summon the system keyboard. Implement and test that dialog bridge separately before advertising Square text entry as working.
+
+## Triangle
+
+Triangle has no assigned action and is intentionally ignored until a useful menu action is agreed.
