@@ -223,3 +223,15 @@ The pinned utility sources use the `HAVE_SYSCONF` feature macro to select the PO
 
 Run #15 must verify that the compiler passes these utility files, then check the shader conversion, GFX8/NEO header validation, and artifact upload.
 Fix commit: `637f163f196cd9cb900c395ce8c91e7273b752de` on `shader-build-fixes`.
+
+
+## Follow-up: generated translation units and BLAKE3 host link (2026-12-31)
+
+Run #15 passed all generated-header setup and compiled the static library, but the final host executable link failed. The key unresolved symbols were `nir_op_infos`, `nir_intrinsic_infos`, and BLAKE3 SIMD entry points (`*_sse2`, `*_avx2`, and `*_avx512`). This is a link-input problem rather than another compiler diagnostic.
+
+Inspection of the pinned `src/compiler/nir/meson.build` confirms that NIR opcode and intrinsic metadata are generated C translation units and included in the NIR library. The hand-maintained Makefile calculates wildcard source lists before its generated sources exist, so those generated C files are absent from the object lists even though the generation rules run. The workflow now adds the generated NIR sources (`nir_opcodes.c`, `nir_intrinsics.c`, `nir_constant_expressions.c`, `nir_opt_algebraic.c`), SPIR-V sources (`spirv_info.c`, `vtn_gather_types.c`), and ACO source (`aco_opcodes.cpp`) explicitly to their corresponding source lists.
+
+The pinned Mesa BLAKE3 Meson definition also shows that x86_64 builds normally include four Unix assembly sources. The custom Makefile included only the dispatch and portable C files, while the dispatch code still referenced SIMD routines. For this host-only compiler build, the workflow now defines `BLAKE3_NO_SSE2`, `BLAKE3_NO_SSE41`, `BLAKE3_NO_AVX2`, and `BLAKE3_NO_AVX512` in CFLAGS so dispatch uses the portable implementation instead of unresolved assembly symbols. This trades host compiler speed for a simpler, correctly linked portable build; it does not change PS4 runtime code or shader target selection.
+
+Fix commit: `15a8ed1e4d4f31f66bb359913bc1842cf35ef4e7` on `shader-build-fixes`.
+The next Actions run must validate the Makefile patch, host link, GFX8/NEO shader conversions, binary header checks, and artifact upload.
