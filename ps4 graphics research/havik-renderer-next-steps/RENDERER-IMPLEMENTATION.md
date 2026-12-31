@@ -99,3 +99,24 @@ This is a targeted generator fix. It is not yet validated by a completed subsequ
 - Existing HAVIK integration plan: ../HAVIK-INTEGRATION-PLAN.md
 
 Research date: 2026-12-31. Upstream documentation and hardware claims should be rechecked against the exact pinned revisions before implementation.
+
+
+## Follow-up shader compiler failure — 2026-12-31
+
+The next Actions run, `52950023876`, passed the format-table, shader-statistics, and GLSL builtin-type generation steps. Compilation then stopped at:
+
+```text
+src/vulkan/util/vk_util.h:35:10: fatal error: vk_struct_type_cast.h: No such file or directory
+```
+
+The pinned Mesa-derived compiler revision contains `src/vulkan/util/vk_struct_type_cast_gen.py`. Its `src/vulkan/util/meson.build` declares a custom target that runs this generator against `vk_api_xml`, writes `vk_struct_type_cast.h`, and passes the beta setting. The pinned tree contains both `src/vulkan/registry/vk.xml` and the generator script. The workflow was updated in commit `af75ebf57de124f6b4882f721e543332e3f794b0` to run the equivalent explicit command:
+
+```sh
+python3 src/vulkan/util/vk_struct_type_cast_gen.py \\
+  --xml src/vulkan/registry/vk.xml \\
+  --out src/vulkan/util/vk_struct_type_cast.h \\
+  --beta false
+test -s src/vulkan/util/vk_struct_type_cast.h
+```
+
+This follows the pinned Mesa build definition; the new Actions run must still confirm that the generator and subsequent compiler build succeed. Continue fixing only the next observed failure, and avoid adding generated files to the repository unless the compiler build requires tracked sources.
