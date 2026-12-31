@@ -365,3 +365,47 @@ The renderer branch's shader workflow applies a narrow build-time patch to set o
 The renderer contract is not a live GNM renderer. It validates the CPU-side interface between ImGui draw vertices, the GLSL shader inputs, and the projection constant. The existing GNM smoke source remains a compile/link API probe only. No game framebuffer, VideoOut registration, GPU command submission, or GTA V presentation hook has been added, because those require a separately validated ownership and synchronization path. Do not interpret a passing host test or PRX build as on-console rendering success.
 
 Next hardware step: build and test an isolated standalone GNM triangle/presentation sample on the PS4 Pro before connecting any renderer to GTA V's existing presentation lifecycle.
+
+
+## Standalone hardware smoke packages — build verified (2026-12-31)
+
+The renderer-foundation branch now has two independently packaged hardware
+diagnostics from successful workflow run
+[52961995565](https://github.com/j4yc5b/HAVIK/actions/runs/52961995565):
+
+- VideoOut linear smoke package artifact:
+  [HAVIK-VideoOut-Linear-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52961995565/artifacts/18328772186)
+- OpenGNM submit/EOP smoke package artifact:
+  [HAVIK-GNM-Hardware-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52961995565/artifacts/18328366960)
+
+Both package jobs completed successfully. The GNM test compiles and links
+against the pinned OpenGNM Orbis backend, allocates GPU-visible memory, submits
+a command buffer containing a zero-count draw and EOP label write, and
+packages the executable. This is build evidence only; neither package has
+been confirmed running on the user's PS4 Pro.
+
+### Triangle test package correction
+
+The first triangle workflow draft manually assembled a package with only the
+executable and runtime modules. Inspection of the pinned FreeGNM triangle
+Makefile and source showed that this would omit the shader binaries and app
+assets loaded from `/app0`. The workflow was corrected to let the upstream
+sample Makefile assemble the package and to assert that the three shader
+binaries, icon, and app rights module exist before artifact upload.
+
+The shader compile step now enables shell `pipefail` so failures from PSBC
+cannot be hidden by a successful `tee`. The updated workflow at commit
+`fc783e48bdf94c31956b53f3766cd5caaec42d99` is running as
+[shader validation run 52962359153](https://github.com/j4yc5b/HAVIK/actions/runs/52962359153).
+Its dependent triangle package job will only run if all shader compile,
+conversion, and header checks pass.
+
+### Current boundary
+
+The GNM submit/EOP test is not a triangle renderer. The triangle package is
+the first isolated test intended to exercise actual render-target setup,
+shader loading, draw submission, synchronization, and presentation. A
+successful CI package build still does not prove GPU execution or a visible
+triangle on the PS4 Pro. After the triangle test is confirmed on hardware,
+implement a dedicated ImGui GNM renderer backend and only then plan integration
+with GTA V's existing frame lifecycle.
