@@ -12,6 +12,7 @@ Curated research for the HAVIK PS4 Dear ImGui renderer. This is a reference libr
 - [liborbisrender](liborbisrender/ANALYSIS.md) — Dear ImGui + GNM/GNMX renderer architecture; licensing needs review.
 - [openorbis-toolchain](openorbis-toolchain/ANALYSIS.md) — toolchain, VideoOut, and controller references.
 - [xemofx](xemofx/ANALYSIS.md) — XeMoFX architecture and copied baseline notes.
+- [vansoverlay-plugin-base](vansoverlay-plugin-base/ANALYSIS.md) — static analysis of the supplied GoldHEN/OpenGNM ImGui overlay base, including its DCB-splice renderer, hook assumptions, synchronization issues, and HAVIK integration checklist.
 - [HAVIK-INTEGRATION-PLAN.md](HAVIK-INTEGRATION-PLAN.md) — recommended implementation sequence.
 - [havik-renderer-next-steps/RENDERER-IMPLEMENTATION.md](havik-renderer-next-steps/RENDERER-IMPLEMENTATION.md) — verified GNM draw path, missing shader generator, renderer responsibilities, and safe implementation order.
 
