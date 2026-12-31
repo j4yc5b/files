@@ -477,3 +477,19 @@ Do not treat source completion or successful compilation as proof of visible
 pixels. The package must build, then be tested on the PS4 Pro. Only after
 that hardware test should the standalone backend be adapted to GTA V's
 existing frame lifecycle.
+
+
+## Latest PRX and draw-data validation (2026-12-31)
+
+PRX workflow run
+[52964147903](https://github.com/j4yc5b/HAVIK/actions/runs/52964147903)
+completed successfully: the PRX build, OpenGNM link test, and UI host smoke
+test all passed. The UI test reported 8 draw lists, 2,828 vertices, 5,568
+indices, and 15 draw packets. It also passed the malformed-index, invalid
+scale, total-count mismatch, invalid clip rectangle, missing backing-buffer,
+and visitor-abort rejection cases.
+
+The PRX artifact is
+[HAVIK-Stage1-PRX](https://github.com/j4yc5b/HAVIK/actions/runs/52964147903/artifacts/18329147118).
+This verifies the PRX build and host-side draw-data validation only. The
+standalone ImGui GNM package is still a separate build and hardware test.
