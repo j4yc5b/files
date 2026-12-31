@@ -277,3 +277,14 @@ Run #17 (HAVIK commit b714089) passed dependency setup, Mesa generation, the gen
 The generated file `src/amd/common/gfx10_format_table.c` contains both tables. The build log's archive object list did not contain `gfx10_format_table.o`, so the failure is source/object-list inclusion, not a missing generator or missing table definitions. The workflow patch was hardened to append `src/amd/common/gfx10_format_table.o` directly to `AMD_COMMON_OBJS` after that object list is computed. This avoids relying on a late source-list append and wildcard expansion order.
 
 The follow-up workflow change is on `shader-build-fixes` in HAVIK commit `4a7544d6899cb833a3e11d3d6dcdc02b803a1abd`. Verify the next run's archive command includes `src/amd/common/gfx10_format_table.o` and that the compile command creates it before treating this fix as validated.
+
+
+### Run #19 — patch anchor mismatch and correction
+
+Run #19 did not reach compilation. The workflow's generated-source patch failed because the pinned Makefile's AMD object assignment did not match the exact string expected by the patch (the anchor included a newline representation that did not match the fetched file). The generator itself succeeded. The workflow was corrected to append the generated object assignment at the end of the Makefile patch instead of relying on a fragile internal anchor:
+
+```make
+AMD_COMMON_OBJS += src/amd/common/gfx10_format_table.o
+```
+
+This append occurs after the Makefile's object-list definitions, so the variable is included when `LIBPSBC_OBJS` is expanded. Follow-up commit: `1385fbb571fd295f86e78638afe76e78e004144f`. Verify the next archive command includes `gfx10_format_table.o`.
