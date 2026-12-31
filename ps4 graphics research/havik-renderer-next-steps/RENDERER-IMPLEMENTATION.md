@@ -288,3 +288,22 @@ AMD_COMMON_OBJS += src/amd/common/gfx10_format_table.o
 ```
 
 This append occurs after the Makefile's object-list definitions, so the variable is included when `LIBPSBC_OBJS` is expanded. Follow-up commit: `1385fbb571fd295f86e78638afe76e78e004144f`. Verify the next archive command includes `gfx10_format_table.o`.
+
+## Run #20 — Makefile newline escaping regression
+
+Run #20 (HAVIK commit `1385fbb571fd295f86e78638afe76e78e004144f`) passed dependency setup, generated Mesa inputs, the generated-source patch, and the guarded RADV patch. The host compiler did not start: GNU Make stopped at line 334 with:
+
+```text
+Makefile:334: *** missing separator. Stop.
+```
+
+The appended AMD object rule had been written with escaped backslash-n sequences in the Python string, so the temporary Makefile received literal `\n` text instead of actual line breaks. The workflow patch now uses real newline escapes in the Python source string, preserving the intended Makefile assignment:
+
+```make
+# Include the generated dual-GFX10/GFX11 format table in the AMD archive.
+AMD_COMMON_OBJS += src/amd/common/gfx10_format_table.o
+```
+
+HAVIK correction commit: `aff89de6a1c6a649ca25df28579c66f15c72b7fa` on `shader-build-fixes`.
+
+The next run must confirm the Makefile parses, that `gfx10_format_table.o` is actually compiled and included in the archive, and whether the host compiler links. Shader conversion, GFX8/NEO validation, and artifact upload remain unverified.
