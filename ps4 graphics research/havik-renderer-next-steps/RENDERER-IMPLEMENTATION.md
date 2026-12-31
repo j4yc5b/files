@@ -150,3 +150,16 @@ The workflow addition is commit `336da87e74cdd0c0e8b32387f8577a436dad2888`. Thes
 ## POSIX feature-test macro failure — 2026-12-31
 
 Run `52950575505` compiled past the AMD packet-header stage and failed in `src/util/u_thread.h` because `pthread_barrier_t` was not exposed while the compiler flags defined `_XOPEN_SOURCE=500`. On glibc, the XSI/POSIX barrier declaration is exposed with the newer XSI feature level. The workflow now sets `-D_XOPEN_SOURCE=700` in the host compiler's shared flags. This is a host-build feature-test setting; it does not alter PS4 runtime code. Change commit: `ef6dc88312b00a2ad6d84f13711fe625b9d51cd3`. Await the next Actions run to validate the fix.
+
+
+## POSIX string declaration failure — 2026-12-31
+
+Run `52951203390` confirmed that changing `_XOPEN_SOURCE=500` to `700` resolved the earlier `pthread_barrier_t` error: the host compiler proceeded through many NIR translation units. It then stopped in `src/compiler/spirv/spirv_to_nir.c:265`:
+
+```text
+error: implicit declaration of function ‘strcasecmp’
+```
+
+The pinned source uses `strcasecmp()` but includes `<stdio.h>`, not the POSIX declaration header `<strings.h>`. The workflow's next targeted build-only patch inserts `#include <strings.h>` immediately after `#include <stdio.h>` in the checked-out pinned source, guarded by an exact-anchor assertion. This avoids globally forcing an unrelated header into every translation unit and does not modify the upstream repository or PS4 runtime code.
+
+Fix commit: `d312567816691182d5e89c4f0a9e883f0fc93f44` on branch `shader-build-fixes`. The resulting Actions run must validate this patch; further failures should be addressed only from their actual compiler diagnostics.
