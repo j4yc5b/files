@@ -570,3 +570,9 @@ This revision fixes the graphics-write wait to target only color attachment 0,
 because the app has no depth target. The package is ready for a PS4 Pro
 hardware test. It has not yet been confirmed visible on the console and does
 not render inside GTA V.
+
+
+The standalone renderer package also contains the Dear ImGui MIT license
+from the pinned v1.92.9 source tag. Both the FreeGNM and Dear ImGui licenses
+are stored in `HAVIK/smoke/` and copied into the app package under
+`assets/misc/`.
