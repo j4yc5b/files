@@ -576,3 +576,20 @@ The standalone renderer package also contains the Dear ImGui MIT license
 from the pinned v1.92.9 source tag. Both the FreeGNM and Dear ImGui licenses
 are stored in `HAVIK/smoke/` and copied into the app package under
 `assets/misc/`.
+
+
+## Console-visible diagnostic package built (2026-12-31)
+
+Workflow run
+[52964856747](https://github.com/j4yc5b/HAVIK/actions/runs/52964856747)
+successfully rebuilt the ImGui GNM app with startup, failure-stage, and
+success PS4 notifications. The app package is
+[HAVIK-PS4Pro-ImGui-GNM-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964856747/artifacts/18330136562),
+6.4 MB. This package includes the FreeGNM license but predates adding the
+Dear ImGui license to the package manifest. The final license-complete build
+is running in
+[52965081475](https://github.com/j4yc5b/HAVIK/actions/runs/52965081475).
+
+The diagnostic app reports errors through PS4 notifications, so hardware
+testing can identify which initialization/render stage failed without needing
+a PC-side debug console.
