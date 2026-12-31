@@ -163,3 +163,12 @@ error: implicit declaration of function ‘strcasecmp’
 The pinned source uses `strcasecmp()` but includes `<stdio.h>`, not the POSIX declaration header `<strings.h>`. The workflow's next targeted build-only patch inserts `#include <strings.h>` immediately after `#include <stdio.h>` in the checked-out pinned source, guarded by an exact-anchor assertion. This avoids globally forcing an unrelated header into every translation unit and does not modify the upstream repository or PS4 runtime code.
 
 Fix commit: `d312567816691182d5e89c4f0a9e883f0fc93f44` on branch `shader-build-fixes`. The resulting Actions run must validate this patch; further failures should be addressed only from their actual compiler diagnostics.
+
+
+## Follow-up: workflow patch escaping correction (2026-12-31)
+
+The next run, #8 (`52951850656`), stopped in the workflow's patch step before building the compiler. The Python script had encoded the newline in its include anchor as a literal backslash-n, so the exact-match assertion failed. The generated Mesa headers and other dependency-generation steps still passed.
+
+Corrected the workflow in HAVIK branch `shader-build-fixes` with commit `23f54d97250337e053593da7f17d4352725718d5`. The patch now splits the source into lines, finds exactly one `#include <stdio.h>` line, and inserts `#include <strings.h>` immediately after it. It retains the exact-match assertion and avoids brittle newline escaping.
+
+Validation is pending in the newly triggered GitHub Actions run. No claim is made that the compiler or shader outputs now build successfully.
