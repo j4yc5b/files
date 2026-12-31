@@ -179,3 +179,14 @@ Validation is pending in the newly triggered GitHub Actions run. No claim is mad
 Run #9 (`52952107353`) passed the targeted include-insertion step and progressed into the host compiler build. It then failed in a second source file, `src/amd/common/ac_spm_config.c:82`, because `strcasecmp()` was also undeclared there. This confirms the missing declaration is not isolated to `spirv_to_nir.c`.
 
 Updated HAVIK branch `shader-build-fixes` in commit `50f1bced9cfed74f385ef06eb39f5ba06a77c922`: the workflow now adds `-include strings.h` to the host C compiler flags, making the POSIX declaration available across all C translation units. Removed the one-file source patch step because the shared compiler flag supersedes it. This affects only the Linux-hosted shader compiler build, not the PS4 runtime binary. Validation is pending.
+
+
+## Follow-up: global POSIX string declarations (2026-12-31)
+
+The next compiler run passed the targeted source patch but failed in another translation unit, `src/amd/common/ac_spm_config.c`, which also calls `strcasecmp` without including `strings.h`. The earlier CFLAGS-level forced include was not present in the emitted compiler command, so it did not protect all translation units.
+
+The workflow now adds `-include strings.h` to `SHARED_FLAGS`, which are included directly in the compiler command line for the pinned host compiler. This makes the POSIX declarations available consistently across C translation units (and harmlessly to the C++ units). The targeted source patch remains as a local source-level safeguard.
+
+HAVIK workflow branch: `shader-build-fixes`
+Fix commit: `133054cf6616127a232657bb5dee171992c6de51`
+Validation still required: confirm the next Actions run gets past the host compiler build, then inspect shader conversion and GNM header verification. A successful host compiler build alone does not establish PS4 runtime rendering.
