@@ -317,7 +317,7 @@ glslangValidator: Error: unable to open input file
 ```
 
 Added initial standalone Dear ImGui-style GLSL sources on `shader-build-fixes`:
-- `shaders/imgui.vert`: position/UV/color vertex inputs, projection-matrix push constant, UV/color outputs.
+- `shaders/imgui.vert`: position/UV/color vertex inputs, projection uniform block at binding 0, UV/color outputs.
 - `shaders/imgui.frag`: sampled font texture multiplied by vertex color.
 
 Commits:
@@ -341,7 +341,7 @@ Artifact: https://github.com/j4yc5b/HAVIK/actions/runs/52958557571/artifacts/183
 
 The compiler emitted a warning that the pinned SPIR-V-to-NIR path reports SpvCapabilityShader as unsupported. Despite that warning, conversion returned success and the resulting GNM headers passed the workflow checks. Investigate this against the pinned compiler and actual shader behavior; it is not proof that the shaders execute correctly on hardware.
 
-Scope limitation: this validates the host compiler, conversion pipeline, binary headers, and artifact upload only. It does not validate that shader interfaces match a live HAVIK renderer, that the GPU accepts or executes them, or that any menu appears in GTA V. Before runtime integration, match vertex formats, descriptor bindings, push constants, texture/sampler setup, and render-target expectations to the actual backend.
+Scope limitation: this validates the host compiler, conversion pipeline, binary headers, and artifact upload only. It does not validate that shader interfaces match a live HAVIK renderer, that the GPU accepts or executes them, or that any menu appears in GTA V. Before runtime integration, match vertex formats, constant-buffer and texture descriptor bindings, texture/sampler setup, and render-target expectations to the actual backend.
 
 ## Renderer foundation branch — 2026-12-31
 
@@ -358,7 +358,7 @@ The renderer foundation branch now contains:
 
 At pinned PSBC revision `28697f007862427ebec54388ec972ce6e3545912`, Mesa's `spirv_to_nir.c` distinguishes between capabilities implemented by the translator and capabilities advertised by the device. `SpvCapabilityShader` passes the implemented-capability check, but PSBC's standalone `radv_compiler_info` is zero-initialized and the wrapper did not populate `compiler_info.spirv_caps`. RADV passes that zeroed list to SPIR-V-to-NIR, which emits the warning and still marks the capability enabled. This explains why compilation succeeded despite the warning.
 
-The renderer branch's shader workflow applies a narrow build-time patch to set only `compiler_info.spirv_caps.Shader = true`. It does not advertise optional capabilities. The workflow also validates SPIR-V modules and checks that the vertex locations, projection push constant, and fragment set-0/binding-0 sampler match the renderer contract. The next Actions result must confirm that the patch compiles and the warning disappears; until then, this remains a pending validation.
+The renderer branch's shader workflow applies a narrow build-time patch to set only `compiler_info.spirv_caps.Shader = true`. It does not advertise optional capabilities. The workflow also validates SPIR-V modules and checks that the vertex locations, projection constant buffer at binding 0, and fragment set-0/binding-0 sampler match the renderer contract. The next Actions result must confirm that the patch compiles and the warning disappears; until then, this remains a pending validation.
 
 ### Current implementation boundary
 
@@ -409,3 +409,26 @@ successful CI package build still does not prove GPU execution or a visible
 triangle on the PS4 Pro. After the triangle test is confirmed on hardware,
 implement a dedicated ImGui GNM renderer backend and only then plan integration
 with GTA V's existing frame lifecycle.
+
+
+## GNM shader binding correction (2026-12-31)
+
+A review of the pinned FreeGNM GNM UI renderer showed that its vertex shader
+uses a uniform constant buffer at binding 0, supplied through the VS user-data
+constant-buffer descriptor. The initial HAVIK ImGui vertex shader used a
+Vulkan-style push-constant block instead. That was not the interface used by
+the demonstrated GNM path.
+
+The shader was corrected to:
+
+- Keep vertex inputs at locations 0/1/2 (position, UV, packed color).
+- Declare the projection matrix as a uniform block at binding 0.
+- Keep the fragment sampler at set 0 / binding 0.
+- Use the existing CPU orthographic matrix builder; the future renderer will
+  upload that matrix through a GNM constant-buffer descriptor at the VS user
+  data slot established by the pinned FreeGNM example.
+
+The shader workflow now validates the projection constant-buffer binding
+instead of looking for a push constant. This is an interface correction, not
+yet a live renderer implementation; the new shader compile run must pass
+before the corrected binary is used.
