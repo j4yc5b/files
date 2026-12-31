@@ -200,3 +200,11 @@ The HAVIK shader workflow now applies an exact-count guarded build-time patch re
 
 Fix commit: `e6d4706645eb43cd4836953dbca2fd63a34c8560` on `shader-build-fixes`.
 Validation remains pending: the next Actions run must compile the host compiler, convert both shaders for PS4 Pro GFX8/NEO, and pass header verification before artifacts are considered valid.
+
+
+## Follow-up: GNU asprintf declaration in host compiler build (2026-12-31)
+
+Run #13 confirmed the RADV pointer correction worked: the compiler passed the previous `radv_shader.c` failure and compiled further. It then stopped in `src/util/anon_file.c:122` because `asprintf` was implicitly declared. The host build defined `_XOPEN_SOURCE=700`, which did not expose this GNU extension declaration in the runner's libc headers.
+
+The workflow now adds `-D_GNU_SOURCE=1` to the shared host compiler flags while retaining the existing feature macro. This is a host-build compatibility setting only. Run #14 must verify whether compilation proceeds and expose any subsequent independent issue.
+Fix commit: `d8955461e2644f98caa6a5f8beeedbac46304fa5` on `shader-build-fixes`.
