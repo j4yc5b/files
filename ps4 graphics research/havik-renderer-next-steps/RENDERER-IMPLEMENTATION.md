@@ -1,0 +1,101 @@
+# HAVIK renderer implementation notes — 2026-12-31
+
+This document records findings checked against the HAVIK repository, the library references, and the pinned OpenGNM documentation. It is an engineering plan, not a claim that an in-game renderer is already working.
+
+## Current verified state
+
+- The PRX build workflow has a successful run at commit `bd628f2407220d868c67d25f4c5fb4ea16e3635f`.
+- That build success verifies compilation and packaging only. It does not verify on-screen rendering.
+- The source baseline on branch `ci-fix-stage1-link` contains the stage-1 ImGui UI, draw-data adapter, and OpenGNM link probe.
+- The current `main` tree was inspected on 2026-12-31 and contains only `.github/workflows/shader-prototype.yml`. The source baseline is therefore not present on main at this point. Do not silently force-push or overwrite either branch; restore or transplant the source files in a reviewed change.
+- The UI source is currently a scaffold. It builds a Dear ImGui frame and panels, but does not have a connected game presentation backend.
+- The user's console target is PS4 Pro, so shader binaries must target GFX8/NEO.
+
+## Confirmed OpenGNM rendering API path
+
+The pinned OpenGNM documentation describes the following pipeline:
+
+1. Initialize GPU default state.
+2. Set render target, viewport, and scissor.
+3. Bind vertex and pixel shader stage registers.
+4. Configure primitive and resource bindings.
+5. Emit draw commands.
+6. Submit command buffers through the GNM driver.
+7. Synchronize GPU work and present through the appropriate VideoOut/game presentation path.
+
+Relevant API families include:
+- `sceGnmDrawCmdInitDefaultHardwareState`
+- `sceGnmDrawCmdSetRenderTarget`
+- `sceGnmDrawCmdSetScreenScissor`
+- `sceGnmDrawCmdSetViewport`
+- `sceGnmDrawCmdSetVsShader`
+- `sceGnmDrawCmdSetPsShader`
+- `sceGnmDrawCmdSetPrimitiveType`
+- `sceGnmDrawCmdDrawIndexAuto`
+- GNM command submission and completion APIs
+
+The generic OpenGNM backend is useful for host tests but does not prove PS4 GPU output. The Orbis backend forwards to firmware libraries. Keep these test claims separate.
+
+## Required ImGui backend responsibilities
+
+A proper renderer backend must, at minimum:
+
+- Convert ImGui vertex/index data into GPU-visible buffers with correct alignment and lifetime.
+- Load and validate the GNM vertex and pixel shader binaries.
+- Create and bind the font-atlas texture and sampler.
+- Set a correct orthographic projection and viewport.
+- Apply per-command clip rectangles through scissor state.
+- Configure alpha blending and the render-target format correctly.
+- Preserve/restore or correctly compose with the game's graphics state.
+- Avoid reusing GPU buffers before completion is signalled.
+- Handle multiple draw lists and command offsets, not just the first list.
+- Have explicit initialization, frame, failure, and shutdown states.
+
+Do not infer the correct framebuffer, buffer registration, flip timing, or synchronization from a successful link test. Those require isolated validation and target-hardware testing.
+
+## Shader workflow failure found on 2026-12-31
+
+The latest failed run at that point was:
+https://github.com/j4yc5b/HAVIK/actions/runs/52949106485
+
+The format-table and shader-statistics generation steps passed. The compiler then failed because `src/compiler/glsl_types.h` includes the generated `builtin_types.h`, which the workflow had not created.
+
+The pinned compiler contains `src/compiler/builtin_types_h.py`; its CLI accepts the output path and imports `builtin_types.py` from the same directory. The workflow was updated in commit `813744ec5899f570ec9a0e256440ee81a7f1905d` to run:
+
+```sh
+python3 src/compiler/builtin_types_h.py src/compiler/builtin_types.h
+test -s src/compiler/builtin_types.h
+```
+
+This is a targeted generator fix. It is not yet validated by a completed subsequent Actions run.
+
+## Safe implementation order
+
+1. Restore or transplant the actual PRX source baseline into the active development line without deleting the shader workflow.
+2. Finish the pinned host shader-compiler build and validate the GFX8/NEO vertex and fragment binaries.
+3. Build an isolated, minimal GNM presentation test from the upstream triangle/videoout examples.
+4. Validate that test on the PS4 Pro before adding the Dear ImGui backend.
+5. Implement the ImGui renderer as a separate module with host-side tests for draw-list traversal, clipping, offsets, and buffer sizing.
+6. Integrate controller navigation into the per-frame coordinator only after the renderer has a stable frame lifecycle.
+7. Integrate with GTA V's presentation lifecycle last, preserving original game state and providing a fallback when initialization fails.
+
+## UI design constraints to preserve
+
+- HAVIK branding, not reference-project branding.
+- Compact landscape menu with left navigation rail, centered/top header, and two content columns.
+- Dark translucent panels, restrained purple accent, compact typography, subtle borders.
+- Controller-first navigation and modular category panels.
+- No fake toggles: display only controls backed by verified implementations.
+- Keep renderer, UI, controller, and feature modules separate.
+
+## Sources
+
+- OpenGNM shader binding guide: https://ps4-opengnm.github.io/opengnm/guides/shaders/
+- OpenGNM rendering pipeline: https://ps4-opengnm.github.io/opengnm/guides/rendering-pipeline/
+- OpenGNM backend comparison: https://ps4-opengnm.github.io/opengnm/backends/
+- OpenGNM draw command buffer reference: https://ps4-opengnm.github.io/opengnm/reference/drawcommandbuffer/
+- OpenGNM driver submission reference: https://ps4-opengnm.github.io/opengnm/reference/driver/
+- opengnm-psbc: https://github.com/PS4-OpenGNM/opengnm-psbc
+- Existing HAVIK integration plan: ../HAVIK-INTEGRATION-PLAN.md
+
+Research date: 2026-12-31. Upstream documentation and hardware claims should be rechecked against the exact pinned revisions before implementation.
