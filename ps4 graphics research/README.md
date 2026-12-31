@@ -6,6 +6,7 @@ Curated research for the HAVIK PS4 Dear ImGui renderer. This is a reference libr
 
 - [opengnm](opengnm/ANALYSIS.md) — OpenOrbis-compatible GNM API, hardware smoke tests, and GPU command helpers.
 - [opengnm-psbc](opengnm-psbc/ANALYSIS.md) — SPIR-V to PS4/PS5 GNM shader-binary compiler.
+- [ps4-pro-neo](ps4-pro-neo/README.md) — PS4 Pro GFX8/NEO shader target details and hardware validation checklist.
 - [goldhen-plugins](goldhen-plugins/ANALYSIS.md) — PRX SDK lifecycle, build, and plugin-project references.
 - [freegnm-examples](freegnm-examples/ANALYSIS.md) — isolated PS4 graphics and presentation examples.
 - [liborbisrender](liborbisrender/ANALYSIS.md) — Dear ImGui + GNM/GNMX renderer architecture; licensing needs review.
