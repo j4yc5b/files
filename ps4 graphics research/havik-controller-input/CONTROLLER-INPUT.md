@@ -24,3 +24,12 @@ The PS4 on-screen keyboard requires an Orbis IME dialog integration and a way to
 ## Triangle
 
 Triangle has no assigned action and is intentionally ignored until a useful menu action is agreed.
+
+
+## GTA V controller-open conflict (2026-12-31)
+
+The PS4 notification captured during GTA V startup reported `0x80920004`. OpenOrbis defines this as `ORBIS_PAD_ERROR_ALREADY_OPENED`, which identifies the failure as the `scePadOpen()` call returning an already-open port error, rather than a disconnected controller.
+
+The HAVIK input branch now handles that specific result by trying `scePadGetHandle(userId, ORBIS_PAD_PORT_TYPE_STANDARD, 0)` to retrieve the existing standard-controller handle. It tracks whether the handle was opened by HAVIK; a borrowed handle is not closed during shutdown, avoiding accidental closure of a handle owned by the host game.
+
+This fallback is a hypothesis to validate on the PS4: OpenOrbis documents `scePadGetHandle`, but notes that its exact relationship to `scePadOpen()` is not fully reversed. The change is committed to `renderer-foundation`; it is not yet confirmed by a new Actions build or an in-game test.
