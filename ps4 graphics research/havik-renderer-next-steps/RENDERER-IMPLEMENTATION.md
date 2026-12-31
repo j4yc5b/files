@@ -342,3 +342,26 @@ Artifact: https://github.com/j4yc5b/HAVIK/actions/runs/52958557571/artifacts/183
 The compiler emitted a warning that the pinned SPIR-V-to-NIR path reports SpvCapabilityShader as unsupported. Despite that warning, conversion returned success and the resulting GNM headers passed the workflow checks. Investigate this against the pinned compiler and actual shader behavior; it is not proof that the shaders execute correctly on hardware.
 
 Scope limitation: this validates the host compiler, conversion pipeline, binary headers, and artifact upload only. It does not validate that shader interfaces match a live HAVIK renderer, that the GPU accepts or executes them, or that any menu appears in GTA V. Before runtime integration, match vertex formats, descriptor bindings, push constants, texture/sampler setup, and render-target expectations to the actual backend.
+
+## Renderer foundation branch — 2026-12-31
+
+A separate development branch, `renderer-foundation`, was created from the known PRX source baseline `ci-fix-stage1-link`. This preserves the user's intentionally minimal `main` branch and keeps the experimental shader-only branch separate.
+
+The renderer foundation branch now contains:
+- The existing PRX source, UI, draw-data adapter, build workflow, OpenGNM API link probe, and host UI smoke test from the baseline.
+- The PS4 Pro GFX8/NEO ImGui vertex and fragment shader sources.
+- `source/havik_renderer_contract.h/.cpp`, which explicitly describes the ImDrawVert vertex layout expected by the shaders and builds the column-major orthographic projection matrix.
+- `tests/renderer_contract_smoke.cpp`, which checks vertex offsets/stride, attribute formats, projection corner mapping, and invalid input handling.
+- The PRX Makefile and host test workflow now compile and test the renderer contract module.
+
+### SPIR-V Shader capability warning investigation
+
+At pinned PSBC revision `28697f007862427ebec54388ec972ce6e3545912`, Mesa's `spirv_to_nir.c` distinguishes between capabilities implemented by the translator and capabilities advertised by the device. `SpvCapabilityShader` passes the implemented-capability check, but PSBC's standalone `radv_compiler_info` is zero-initialized and the wrapper did not populate `compiler_info.spirv_caps`. RADV passes that zeroed list to SPIR-V-to-NIR, which emits the warning and still marks the capability enabled. This explains why compilation succeeded despite the warning.
+
+The renderer branch's shader workflow applies a narrow build-time patch to set only `compiler_info.spirv_caps.Shader = true`. It does not advertise optional capabilities. The workflow also validates SPIR-V modules and checks that the vertex locations, projection push constant, and fragment set-0/binding-0 sampler match the renderer contract. The next Actions result must confirm that the patch compiles and the warning disappears; until then, this remains a pending validation.
+
+### Current implementation boundary
+
+The renderer contract is not a live GNM renderer. It validates the CPU-side interface between ImGui draw vertices, the GLSL shader inputs, and the projection constant. The existing GNM smoke source remains a compile/link API probe only. No game framebuffer, VideoOut registration, GPU command submission, or GTA V presentation hook has been added, because those require a separately validated ownership and synchronization path. Do not interpret a passing host test or PRX build as on-console rendering success.
+
+Next hardware step: build and test an isolated standalone GNM triangle/presentation sample on the PS4 Pro before connecting any renderer to GTA V's existing presentation lifecycle.
