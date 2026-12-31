@@ -549,3 +549,24 @@ The same successful run also produced the standalone GNM triangle package:
 
 Neither package has been run on the PS4 Pro yet. A successful build confirms
 compilation, linking, and packaging—not visible GPU output.
+
+
+## Current color-target-only ImGui smoke build — CI passed
+
+The newer workflow run
+[52964262278](https://github.com/j4yc5b/HAVIK/actions/runs/52964262278)
+completed successfully on commit
+`07411161a4b927dda94134dd2349ec74ea6813c3`.
+
+All three jobs passed:
+- PS4 Pro GFX8/NEO shader compiler, SPIR-V validation, and GNM header checks.
+- Standalone GNM triangle package build.
+- Standalone Dear ImGui renderer compile, link, package assembly, and artifact upload.
+
+Current ImGui package artifact:
+[HAVIK-PS4Pro-ImGui-GNM-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964262278/artifacts/18329882601)
+
+This revision fixes the graphics-write wait to target only color attachment 0,
+because the app has no depth target. The package is ready for a PS4 Pro
+hardware test. It has not yet been confirmed visible on the console and does
+not render inside GTA V.
