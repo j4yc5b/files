@@ -27,3 +27,12 @@ In shader validation run #55, the PS4 Pro GFX8/NEO shader compiler job completed
 ## Important interpretation
 
 A successful PRX build and host-side renderer tests verify compilation/linking and CPU-side UI draw-packet behavior. They do not prove that the menu renders in GTA V or that the standalone GNM package has been tested on a physical PS4 Pro.
+## Newly completed smoke packages
+
+Shader validation run #55 completed successfully for all three jobs. Verified artifacts:
+
+- ImGui GNM smoke PKG: run 52967208474, artifact 18331465898 (6,058,271 bytes).
+- PS4 Pro GNM triangle smoke PKG: run 52967208474, artifact 18330348106 (6,058,284 bytes).
+- PS4 Pro shader prototypes: run 52967208474, artifact 18331425892 (6,784 bytes).
+
+These packages were built and uploaded successfully; physical-console execution has not been confirmed.
