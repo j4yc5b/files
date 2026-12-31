@@ -526,3 +526,26 @@ The follow-up commit `07411161a4b927dda94134dd2349ec74ea6813c3` narrows the
 graphics-write wait to color target 0, because the ImGui smoke app does not
 bind a depth target. That newer revision is being rebuilt before treating its
 package as the current test candidate.
+
+
+## First standalone ImGui GNM package built (2026-12-31)
+
+Workflow run
+[52964147901](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901)
+completed successfully for shader compilation, the triangle package, and the
+standalone ImGui GNM renderer package. The ImGui app compiled all FreeGNM
+support objects, Dear ImGui sources, HAVIK UI/draw-data sources, and the new
+GNM backend; linked against OpenGNM; and produced a 6.4 MB PS4 package.
+
+The first package artifact was
+[HAVIK-PS4Pro-ImGui-GNM-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901/artifacts/18330006351).
+It was a successful build proof but did not yet include the FreeGNM MIT
+license file. A license copy was added to the repo and package manifest; the
+compliant rebuild is running as
+[shader workflow run 52964745823](https://github.com/j4yc5b/HAVIK/actions/runs/52964745823).
+
+The same successful run also produced the standalone GNM triangle package:
+[HAVIK-PS4Pro-GNM-Triangle-Smoke-PKG](https://github.com/j4yc5b/HAVIK/actions/runs/52964147901/artifacts/18329693183).
+
+Neither package has been run on the PS4 Pro yet. A successful build confirms
+compilation, linking, and packaging—not visible GPU output.
