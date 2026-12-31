@@ -432,3 +432,48 @@ The shader workflow now validates the projection constant-buffer binding
 instead of looking for a push constant. This is an interface correction, not
 yet a live renderer implementation; the new shader compile run must pass
 before the corrected binary is used.
+
+
+## Standalone Dear ImGui GNM renderer implementation (2026-12-31)
+
+A first standalone GNM renderer implementation has been added at
+`j4yc5b/HAVIK/smoke/imgui_gnm_smoke.cpp`. It uses the existing HAVIK
+`HavikUI::Render`, `BuildProjection`, and `VisitDrawData` path and the
+pinned FreeGNM helper routines for VideoOut/render-target setup and shader
+binary loading.
+
+The backend currently:
+
+- Builds and uploads the ImGui RGBA font atlas as a linear GNM texture.
+- Splits ImDrawVert position, UV, and packed color into three GPU-visible
+  streams. Each list's base is padded so the R32G32 vertex streams remain
+  eight-byte aligned even when a draw command uses a nonzero VtxOffset.
+- Creates the GNM fetch shader from the compiled vertex shader's input
+  semantics and binds the three vertex buffer descriptors.
+- Uploads the orthographic matrix through the vertex constant buffer at
+  binding 0 / VS user-data slot 6.
+- Binds the font texture and sampler at fragment set 0 / binding 0 / PS
+  user-data slot 0.
+- Applies alpha blending, per-command scissor rectangles, 16-bit indices,
+  render-target setup, an EOP completion label, and a VideoOut flip.
+
+This is a standalone diagnostic app only. It does not hook GTA V, replace
+GTA V's framebuffer, or submit flips over the game's buffers. It currently
+supports the HAVIK font atlas texture and skips arbitrary custom texture IDs
+and non-reset user callbacks.
+
+### Build attempt and correction
+
+Shader compilation and the independent triangle package both succeeded in
+workflow run
+[52963277173](https://github.com/j4yc5b/HAVIK/actions/runs/52963277173).
+The new ImGui app compile then exposed two C++ API type mismatches: the
+combined GNM acquire flags needed an explicit enum cast, and the submit
+address arrays needed `void*` rather than `const uint32_t*`. Both are
+corrected in the current branch. The corrected source is being rebuilt in
+[run 52963951433](https://github.com/j4yc5b/HAVIK/actions/runs/52963951433).
+
+Do not treat source completion or successful compilation as proof of visible
+pixels. The package must build, then be tested on the PS4 Pro. Only after
+that hardware test should the standalone backend be adapted to GTA V's
+existing frame lifecycle.
