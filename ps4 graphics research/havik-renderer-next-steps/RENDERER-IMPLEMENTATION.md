@@ -249,3 +249,22 @@ The workflow now runs both generators and adds their outputs explicitly to the M
 HAVIK workflow commit: `b71408952e11d8a25e5d8ed4a7b40d0f5d0f7105` on `shader-build-fixes`.
 
 Run #17 must confirm the host compiler links, then validate both GFX8/NEO shader conversions, header checks, and artifact upload. No PS4 runtime rendering claim follows from a successful host build.
+
+
+## Follow-up: AMD GFX10/GFX11 format-table link failure (2026-12-31)
+
+Run #17 (`52956584973`) compiled the newly added GLSL builtin and sRGB translation units, but the final executable link failed on `gfx10_format_table` and `gfx11_format_table`. The symbols are emitted together by the pinned Mesa generator `src/amd/common/gfx10_format_table.py`; the matching Meson custom target supplies the format YAML and GFX10/GFX11 resource-register JSON files.
+
+The workflow now mirrors that target:
+```sh
+python3 src/amd/common/gfx10_format_table.py \
+  src/util/format/u_format.yaml \
+  src/amd/registers/gfx10-rsrc.json \
+  src/amd/registers/gfx11-rsrc.json \
+  > src/amd/common/gfx10_format_table.c
+```
+It adds the generated C translation unit to `AMD_COMMON_SRCS`. This generator produces both required tables in one source file, so no separate GFX11 generator is needed.
+
+HAVIK workflow commit: `0a55a737c3e3412c272489dde2d6154398e28117` on `shader-build-fixes`.
+
+The next run must confirm the host compiler link and then complete shader conversion, GFX8/NEO header validation, and artifact upload.
