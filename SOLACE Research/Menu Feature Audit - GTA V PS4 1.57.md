@@ -115,3 +115,32 @@ A later change can calculate a position slightly ahead of the player, after the 
 - Artifact: `SOLACE-SPRX`, 1,667,680 bytes.
 - SPRX SHA-256 from the build log: `49ad263cc7490b909ef8e1718f01139e216925cb20392959d799e6fb40ef6545`.
 - Runtime behavior has not been tested on-console in this pass.
+
+
+## 8. Follow-up source audit — 2027-01-02
+
+**Audited live SOLACE main branch:** commit `60593e95efc7e698e9a1d2a4bca2b1a9df74b0fe`  
+**Follow-up code change:** commit `c0082fd77bdb912538f72fb2aaca34d14c092bbe` (build verification pending at time of note).
+
+### Confirmed source structure
+
+The live `source/menu.cpp` contains both legacy seven-page presentation state (`PAGE_COUNT`, `kLabels`, `g_values`) and the active 12-category `MenuItem` tree (`kVisualCategories`, `RootMenuItems`, `CurrentMenuItems`). The active controller path in `OvMenu::OnPad` navigates the 12-category tree. Keep this distinction in future audits; do not mistake the legacy seven-page arrays for the active root menu.
+
+### Verified defects fixed in follow-up commit
+
+1. **Configuration load path mismatch:** `SaveConfig()` writes to `/data/Solace/Configs/Solace_N.cfg`, while `LoadConfig()` previously attempted `/data/Solace/Solace_N.cfg` twice and then `/data/Solace_N.cfg`. It never attempted the path written by SaveConfig. The follow-up changes LoadConfig to read the matching `/data/Solace/Configs/Solace_N.cfg` path first, then preserves the legacy `/data/Solace_N.cfg` fallback. This is source-verified; runtime save/load still requires console testing.
+2. **Repeated vehicle class submenu:** `Vehicle -> Vehicle Spawner -> Browse Vehicle Classes` reused the exact `kSpawnerVehicle` list already exposed by `Spawner -> Vehicles`. The repeated branch was removed from Vehicle Spawner. Vehicle class browsing remains under Spawner -> Vehicles; Vehicle -> Vehicle Spawner now contains its distinct spawn workflow actions/toggles.
+
+### Remaining wiring blockers
+
+- The action dispatcher still only handles the explicit local configuration/notification actions. Other gameplay actions remain unconnected.
+- Menu toggles and sliders in the active tree still use local menu state; they do not imply GTA game-state changes.
+- The source still has no confirmed GTA native invocation/registration layer.
+- The offset reference remains static-analysis research. No address or function should be called from SOLACE until the exact eboot identity, ABI/signature, runtime context, and pointer checks are independently established.
+- Several action labels are still feature placeholders (vehicle model search/random/favorite/last spawn, ped/object categories, teleport, weather, vehicle maintenance/customization, network actions, and script management). Do not convert them to fake success notifications.
+
+### Regression boundaries
+
+- Follow-up commit changes only `source/menu.cpp`.
+- No renderer, GNM, flip hook, submit hook, video-out buffer registration, or controller hook source was modified.
+- Build and on-console runtime validation must be recorded separately. Successful compilation does not establish gameplay behavior.
