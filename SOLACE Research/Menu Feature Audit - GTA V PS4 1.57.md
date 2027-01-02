@@ -106,3 +106,12 @@ A later change can calculate a position slightly ahead of the player, after the 
 5. Keep renderer and controller hook changes out of gameplay feature commits.
 6. Build after each focused batch and inspect Actions logs before testing on-console.
 
+
+## 7. Build verification for this audit pass
+
+- SOLACE source commit: `60593e95efc7e698e9a1d2a4bca2b1a9df74b0fe`
+- GitHub Actions run: [#173](https://github.com/j4yc5b/SOLACE/actions/runs/53308762534)
+- Result: **completed successfully**; the `build-solace` job and all listed steps succeeded, including compilation, SPRX packaging, artifact upload, and prerelease creation.
+- Artifact: `SOLACE-SPRX`, 1,667,680 bytes.
+- SPRX SHA-256 from the build log: `49ad263cc7490b909ef8e1718f01139e216925cb20392959d799e6fb40ef6545`.
+- Runtime behavior has not been tested on-console in this pass.
