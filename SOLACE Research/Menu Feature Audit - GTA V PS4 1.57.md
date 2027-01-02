@@ -177,3 +177,42 @@ Important distinction: user-reported testing of approximately 100 offsets does n
 ### Native invocation / code integration
 
 The research repository includes a prior native-call reference draft in the user's library, including PS4 GTA V 1.57 hash constants and example vehicle spawn routines. Do not assume that draft is integrated into the current SOLACE source. Before using it, inspect the exact file and compare the ABI, vector layout, argument widths, return conventions, script-thread requirements, and native registration/lookup mechanism against the current source and the user's PS4-tested implementation. Never rewrite known-good tested code merely to make it look different.
+
+
+## 6. Native connection investigation — 2027-01-02
+
+### What is actually disconnected
+
+SOLACE is already loaded as a GoldHEN PRX inside the game process: `module_start` creates the plugin hook thread, and the current renderer/controller imports are patched from inside that process. This is not an external PC-to-console attach problem.
+
+The missing layer is a **gameplay-call bridge**. In `source/menu.cpp`, controller selection reaches `HandleSafeMenuAction`; that function currently handles configuration/UI actions only. Other action labels return `not connected yet`. The menu's controller callback is reached from the pad import hooks in `source/ov_hooks.cpp`, while drawing occurs from the flip path. Neither path should directly execute GTA gameplay calls.
+
+### Additional GTA V 1.57 research leads
+
+The existing `GTA V Offsets/Reference.md` contains the following candidate RVAs and structures:
+
+- `0x03E0F910`: native-registration bucket table (`ptr[256]`).
+- `0x03E0F8D8`: script-thread array pointer; `0x03E0F8E0` is the count and `0x03E0F8E2` the capacity.
+- `0x03E102A0`: active script-thread pointer during dispatch.
+- `0x01E220D0`: script-thread dispatch routine; `0x01E221E0`: bytecode interpreter.
+- `0x01E248E0`: native identifier/handler registration wrapper; `0x025B0050`: native-registry insertion routine.
+- Native-call context research describes return storage at +0x00, argument count at +0x08, eight-byte argument slots at +0x10, vector-output count at +0x18, vector destinations at +0x20, and vector scratch at +0x40.
+- The reference points to a CSV containing 6,743 native-handler records.
+
+These are **RESEARCH-ONLY** until the exact CUSA00419 1.57 executable, segment mapping, runtime pointers, and relevant handler ABI are confirmed. The user has reported extensive PS4 testing of offsets/natives generally; do not automatically mark these specific entries USER-REPORTED PS4 TESTED without a specific test report.
+
+### Required implementation shape
+
+1. Keep the current GNM renderer and flip hooks unchanged.
+2. Treat menu input as a request only: enqueue a typed, bounded action request from the controller callback.
+3. Execute queued work only from a separately verified GTA script-runtime context. First inspect the target dispatch routine's exact ABI and call timing; do not assume the active-thread pointer is valid at arbitrary times.
+4. Start with a read-only runtime probe. Identify the actual game module and segment ranges, confirm the candidate RVA maps into the expected readable/writable segment, and log only validated pointers/counts. Never dereference a candidate RVA before range checks.
+5. After the probe is confirmed on the target console, add a narrowly allowlisted vehicle-appearance API. Do not expose arbitrary native-hash calls to menu items.
+6. Each visual customization action must validate the current vehicle handle, check native prerequisites and supported mod slots, apply only supported appearance changes, and report actual success/failure.
+7. Build and inspect Actions logs at each milestone. A successful compile is not proof of runtime native connectivity.
+
+### Important correction to the earlier audit
+
+The earlier statement that the research repository had no native-dispatch information was incomplete. It contains substantial static analysis of the native registry, script-thread runtime, and call-context layout. However, it does **not** supply a complete drop-in native invoker, verified runtime address mapping, or a verified script-thread hook ABI for SOLACE. The `NativeCall` template declaration in the Library `message.txt` draft has no definition and cannot be linked as-is.
+
+**Current implementation status:** research path identified; no native bridge or source-code change has been made in this investigation.
