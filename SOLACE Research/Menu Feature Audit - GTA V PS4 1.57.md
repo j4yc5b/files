@@ -1,0 +1,108 @@
+# SOLACE menu feature audit — GTA V PS4 1.57
+
+**Audit date:** 2027-01-02  
+**SOLACE repository:** https://github.com/j4yc5b/SOLACE  
+**Audited source:** [source/menu.cpp](https://github.com/j4yc5b/SOLACE/blob/main/source/menu.cpp)  
+**Game target reported by project:** GTA V, CUSA00419, version 1.57, PS4 Pro  
+**Status:** Source audit completed; gameplay feature handlers are not yet connected.
+
+## 1. Important findings
+
+### Verified in SOLACE source
+
+- The current menu is a static tree of `MenuItem` arrays in `source/menu.cpp`.
+- Menu item types are `MENU_BRANCH`, `MENU_TOGGLE`, `MENU_SLIDER`, and `MENU_ACTION`.
+- The generic action dispatcher currently recognizes only a small set of UI/configuration actions. Other action entries show a `not connected yet` notification.
+- Submenu toggles and sliders currently change menu-local storage; they do not automatically change GTA gameplay state.
+- The current navigation supports a maximum menu depth of two submenu levels after the root category (the root category plus two nested menu levels is the practical limit).
+- The current project source has no discovered GTA native invocation/registration layer, and code searches for `GET_ENTITY_COORDS`, `PLAYER_PED_ID`, `NativeHandler`, `RegisterNative`, and `CallNative` returned no matches.
+- The existing menu definitions contain many action labels for which no corresponding implementation exists yet.
+
+### Static research only — not runtime validated
+
+The [GTA V Offsets reference](https://github.com/j4yc5b/files/tree/main/GTA%20V%20Offsets) describes PS4 GTA V structures and internal functions. Its own validation notes state that the data is static-analysis research and has not been tested on-console. It must not be treated as a ready-made native wrapper library.
+
+In particular, the reference includes research on:
+- Local ped ownership and entity handles.
+- Entity position and transform fields.
+- Vehicle and ped structure fields.
+- Model information and model hashes.
+- Native registration/context structures.
+
+These findings may guide future research, but they do not by themselves establish a safe callable API, correct runtime pointer chain, or complete model-loading/spawn lifecycle.
+
+## 2. Menu inventory and implementation status
+
+| Root category | Current submenu groups | Current implementation status |
+|---|---|---|
+| Player | Character, Model Changer, Animals, Movement, Health, Appearance, Animations, Scenarios, Activities, Player Options | Mostly menu definitions; actions are not connected to verified GTA handlers. |
+| Network | Players, Session, Display, Connection Information | Primarily UI display toggles/actions; no verified network feature handlers. |
+| Spawner | Vehicles, Peds, Objects | Category entries exist, but spawn actions are not connected. |
+| Vehicle | Vehicle Spawner, Performance Upgrades, Handling Editor, Body Customization, Wheels and Tires, Paint and Colors, Lights and Neon, Plates and Windows, Doors and Windows, Maintenance, Garage and Presets, Movement, Damage and Protection | Menu definitions only until each operation has verified requirements and a handler. |
+| Teleport | Waypoint, Saved Locations, Last Location, Map Marker, Interiors | Actions are not connected to verified coordinate/teleport handlers. |
+| World | Time, Weather, Environment Effects, Map Information | Menu definitions only; no verified world/time/weather handlers. |
+| Miscellaneous | FPS, Coordinates, Notifications, HUD, Camera Hints | Menu-local toggles unless a dedicated implementation is added. |
+| Scripts | Installed Scripts, Script Settings, Reload Script List, Enable Scripts | Script manager backend not established in this source. |
+| Settings | Interface, Controller, Notifications, Save/Load Configuration, Reset All Settings | Configuration actions and selected reset actions are UI-side; other toggles need explicit behavior. |
+| Search | Search Menu Options, Clear Search | Search view state exists, but search entry/keyboard path needs a full input-flow review. |
+| Favorites | Favorite Options | Favorite storage exists; the root action is not yet connected to a working view action. |
+| Recent | Recently Used Options | Recent history storage exists; the root action is not yet connected to a working view action. |
+
+## 3. Changes made in the audit pass
+
+Commit: `60593e95efc7e698e9d1a2d4bca2b1a9df74b0fe`
+
+- Removed the duplicate `Clear Notifications` action from Miscellaneous. The action remains in Settings → Notifications, where it belongs.
+- Fixed the reset handler so the actual `Reset All Settings` menu label reaches the existing reset routine.
+- Connected `Reset Interface Layout` to reset menu positioning, drag mode, and submenu scroll/selection visuals.
+- Connected `Reset Controller Settings` to clear the controller submenu's stored option state and reset navigation/hold tracking.
+- No renderer, GNM, flip-hook, pad-hook, or rendering code was changed.
+
+These changes are source edits, not proof that every gameplay feature is implemented.
+
+## 4. Required implementation checklist for every gameplay button
+
+Before coding a button, record:
+
+1. **Exact game identity:** title ID, version, executable/module hash, firmware context, and platform mode.
+2. **Native/function evidence:** exact hash or function RVA, expected signature, calling convention, argument/return types, and evidence source.
+3. **Data requirements:** required globals, offsets, pointer chains, structure fields, model hashes, and validity checks.
+4. **Dependencies:** native registration/invocation mechanism, model streaming, script-thread context, entity ownership, permissions, and cleanup requirements as applicable.
+5. **Preconditions:** verify player/entity/model handles, pointer validity, finite coordinates, model validity, and any game-state constraints.
+6. **Failure behavior:** fail closed, release resources, do not dereference unvalidated pointers, and report a concise error.
+7. **Runtime validation:** test only against the exact target build; record the test result and logs.
+8. **Regression review:** inspect adjacent code and keep renderer/input hooks untouched unless the feature truly requires a separately reviewed change.
+
+### Spawn-specific sequence
+
+For a future vehicle, pedestrian, or prop spawn implementation:
+
+1. Validate the requested model identifier and model type.
+2. Capture the local player's coordinates immediately before the spawn operation.
+3. Confirm the coordinate result is valid and finite.
+4. Request/load the model using a verified streaming mechanism and bounded timeout.
+5. Spawn at the captured player coordinates for the initial implementation.
+6. Validate the returned entity handle and entity existence.
+7. Release the model streaming reference as required.
+8. Log and notify success/failure without blocking the render/flip path.
+
+A later change can calculate a position slightly ahead of the player, after the initial spawn path is confirmed stable.
+
+## 5. Known blockers — do not guess
+
+- No native invoker/registration implementation was found in the current SOLACE source audit.
+- The static offset reference is not a substitute for verified function signatures, native hashes, or a tested invocation path.
+- Model loading, entity creation, and entity cleanup are not implemented in the current menu source.
+- The existing `MenuItem` actions dispatch by label string. As the feature set grows, consider stable action identifiers instead of relying on display labels; do this as a separate, compile-tested refactor.
+- The submenu tree currently has a fixed maximum depth. Any additional nested category must respect that limit or be accompanied by a separately tested navigation/data-model change.
+- Search/favorites/recent state has code present, but the root menu actions and their view/navigation integration require a focused audit.
+
+## 6. Next work order
+
+1. Inspect and document the native invocation mechanism from a trustworthy PS4 GTA V source or implement one only after its ABI and context requirements are verified.
+2. Start with low-risk local read-only features (for example, player coordinates and current vehicle information) before entity creation or mutation.
+3. Add model streaming and spawn lifecycle only after the exact functions, signatures, and model validation path are proven.
+4. Wire each menu action to a stable action ID and a dedicated handler with explicit precondition checks.
+5. Keep renderer and controller hook changes out of gameplay feature commits.
+6. Build after each focused batch and inspect Actions logs before testing on-console.
+
