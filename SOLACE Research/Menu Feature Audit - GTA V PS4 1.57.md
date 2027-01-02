@@ -144,3 +144,16 @@ The live `source/menu.cpp` contains both legacy seven-page presentation state (`
 - Follow-up commit changes only `source/menu.cpp`.
 - No renderer, GNM, flip hook, submit hook, video-out buffer registration, or controller hook source was modified.
 - Build and on-console runtime validation must be recorded separately. Successful compilation does not establish gameplay behavior.
+
+
+### Follow-up build verification — run #174
+
+- SOLACE source commit: `c0082fd77bdb912538f72fb2aaca34d14c092bbe`
+- GitHub Actions run: https://github.com/j4yc5b/SOLACE/actions/runs/53309350262
+- Result: **completed successfully**.
+- Build job: `build-solace`, all steps succeeded, including project layout validation, toolchain/SDK setup, compile/package, artifact upload, and prerelease creation.
+- SPRX size: 1,667,632 bytes.
+- SPRX SHA-256: `e1ecc56fa2981fb7c5b825dfa89a4a61d96b5112db798ca93ca48318bdb43562`.
+- No `error:` or `warning:` strings were present in the retrieved job log.
+- Renderer and hook source files were not changed.
+- **Not runtime validated:** configuration save/load and the revised submenu still require PS4 testing.
