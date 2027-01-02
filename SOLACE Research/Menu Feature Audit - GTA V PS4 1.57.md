@@ -157,3 +157,23 @@ The live `source/menu.cpp` contains both legacy seven-page presentation state (`
 - No `error:` or `warning:` strings were present in the retrieved job log.
 - Renderer and hook source files were not changed.
 - **Not runtime validated:** configuration save/load and the revised submenu still require PS4 testing.
+
+
+## User-reported PS4 validation status — 2027-01-02
+
+**Correction to earlier wording:** The phrase "static research, not console-verified" was too broad and should not be used as a blanket description of the user's GTA V 1.57 research.
+
+The user reports extensive personal testing on their PS4 and believes the researched offsets/natives work; prior project context records that the user tested approximately 100 offsets from `j4yc5b/files` and reported that they worked. Treat this as **USER-REPORTED PS4 TESTED** evidence, not as untested static-only research.
+
+Use these evidence labels going forward:
+
+- **USER-REPORTED PS4 TESTED:** The user says they personally tested the item on their PS4. Preserve their claim and do not downgrade it to "untested" merely because the repository file itself is a static reference.
+- **SOURCE-VERIFIED:** The current SOLACE source contains the relevant implementation and its definitions/signatures can be traced.
+- **RESEARCH-ONLY:** Present in reference material, but the user has not reported testing that particular item.
+- **RUNTIME-RETEST NEEDED:** The specific item or integration has not yet been confirmed in the current SOLACE build, or a changed implementation needs a fresh test.
+
+Important distinction: user-reported testing of approximately 100 offsets does not establish that every row in every CSV/archive was tested, nor that every menu action in the current SOLACE build is wired to those offsets/natives. Do not infer coverage beyond what the user reports. Where possible, annotate individual entries with the user's test evidence and keep exact implementation/integration status separate.
+
+### Native invocation / code integration
+
+The research repository includes a prior native-call reference draft in the user's library, including PS4 GTA V 1.57 hash constants and example vehicle spawn routines. Do not assume that draft is integrated into the current SOLACE source. Before using it, inspect the exact file and compare the ABI, vector layout, argument widths, return conventions, script-thread requirements, and native registration/lookup mechanism against the current source and the user's PS4-tested implementation. Never rewrite known-good tested code merely to make it look different.
